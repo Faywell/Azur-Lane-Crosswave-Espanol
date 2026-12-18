@@ -37,7 +37,10 @@ El respaldo se guarda en `Respaldo Azur Lane Crosswave ES`, dentro de la carpeta
 
 ## ⬇️ Archivo de entrega
 
-El instalador autónomo se llama **`AzurLaneCrosswave-ES.exe`**.
+**Versión 1.0.0** · `AzurLaneCrosswave-ES.exe`
+
+- [Descargar en GitHub Releases](https://github.com/Faywell/Azur-Lane-Crosswave-Espanol/releases/tag/v1.0.0)
+- [Descargar en MediaFire](https://www.mediafire.com/file/yw1wupishj37l7f/AzurLaneCrosswave-ES.exe/file)
 
 ## ✨ Créditos
 
