@@ -1,10 +1,12 @@
 """Vuelve a enlazar el instalador con los recursos de la entrega verificada."""
 
+import argparse
 import json
 import os
 import shutil
 import subprocess
 import sys
+from pathlib import Path
 from time import perf_counter
 
 from reconstruir import FUENTE, HUELLA_PRIMERA_ENTREGA, PROYECTO, TEMPORALES
@@ -13,7 +15,11 @@ from recursos_pe import recursos_del_exe
 
 def main():
     inicio = perf_counter()
-    entrega = (PROYECTO / "Producto terminado/AzurLaneCrosswave-ES.exe").resolve(strict=True)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--entrega", type=Path, help="Ruta al instalador verificado")
+    opciones = parser.parse_args()
+    entrega = opciones.entrega or PROYECTO / "Producto terminado/AzurLaneCrosswave-ES.exe"
+    entrega = entrega.resolve(strict=True)
     referencia = FUENTE / "Insumos de reconstrucción/Manifiesto de la entrega.json"
     manifiesto = json.loads(referencia.read_text(encoding="utf-8-sig"))
     config = json.loads((FUENTE / "Traducción/Rótulos de videos.json").read_text(encoding="utf-8-sig"))

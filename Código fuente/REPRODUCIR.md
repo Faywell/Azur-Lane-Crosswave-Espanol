@@ -20,7 +20,7 @@ Start-Process -FilePath '.\AzurLaneCrosswave-ES.exe' -ArgumentList '--restaurar 
 
 - `Código fuente` contiene los scripts, el instalador C++, el remapeador de Unreal en C# y la localización editable. Las escenas están en `Traducción/ev*.json`. Los archivos de tablas, voces, subtítulos y textos de interfaz están en esa misma carpeta. `Rótulos de atlas.json` y `Rótulos de videos.json` definen texto, posiciones y tiempos. El glosario y las decisiones editoriales sirven de referencia.
 - `Código fuente/Insumos de reconstrucción` contiene los índices, las huellas y los extractos mínimos de la edición inglesa. Incluye los pares `.uasset` o `.umap` y `.uexp`, los mapas de celdas de los atlas y el inventario de interfaz y tablas. Conserva esta carpeta junto a los scripts. Solo la recuperación de un extracto perdido requiere volver al PAK inglés de Steam. En ese caso, usa el índice para recuperar la ruta interna exacta con repak, conserva la estructura `Azurlane/Content` y coteja la huella cuando figure en el lote editable.
-- `Producto terminado` guarda el EXE verificado. La ruta rápida lo usa para reproducir la entrega exacta. La reconstrucción de la traducción desde las fuentes usa los insumos de `Código fuente`. `Temporales` se puede vaciar después de verificar una entrega.
+- La ruta rápida usa el EXE de la entrega verificada. La reconstrucción completa usa los insumos de `Código fuente`. `Temporales` se puede vaciar después de verificar una entrega.
 
 ## Preparación en Windows
 
@@ -53,7 +53,7 @@ Si Pillow ya está instalado en el Python de arte, puedes omitir `--pillow`. El 
 Para volver a enlazar el instalador con la traducción publicada, ejecuta desde la raíz con el mismo Python de 64 bits y las herramientas C++ de Visual Studio.
 
 ```powershell
-& $python -B 'Código fuente/recompilar_entrega.py'
+& $python -B 'Código fuente/recompilar_entrega.py' --entrega 'D:\Descargas\AzurLaneCrosswave-ES.exe'
 ```
 
 El script extrae del EXE publicado los recursos RCDATA 101, 102 y 201–203. Recupera el PAK, el convertidor integrado y los tres ASS sin ejecutar el instalador. Coteja el PAK con `Insumos de reconstrucción/Manifiesto de la entrega.json` y compara los cinco recursos del EXE recompilado con los de la entrega. El resultado queda en `Temporales/Instalador integrado`. Para aplicar cambios a guiones, tablas, interfaz o rótulos desde las fuentes editables, ejecuta la reconstrucción desde cero. Usa una carpeta temporal vacía para que la vía rápida y la completa tengan comprobantes independientes.
@@ -76,7 +76,7 @@ El script extrae del EXE publicado los recursos RCDATA 101, 102 y 201–203. Rec
 
 El candidato queda en `Temporales/Instalador integrado`. El PAK y su manifiesto quedan en `Temporales/Paquete acumulado`. El verificador vuelve a leer el PAK, valida las escenas contra las fuentes y comprueba los recursos incrustados en el EXE. Escribe `Temporales/Verificación independiente del EXE.json`.
 
-Para reproducir la entrega archivada, coteja las entradas con [el manifiesto de la entrega](Insumos%20de%20reconstrucción/Manifiesto%20de%20la%20entrega.json). Para comparar los cinco recursos incrustados byte a byte, usa la recompilación rápida con el EXE publicado. Las huellas de los archivos internos y de los ASS permiten distinguir cambios de contenido de diferencias de empaquetado o de enlace. Si editas textos o arte, revisa las diferencias esperadas. Para publicar un candidato, aplica y restaura en una copia aislada de la edición inglesa. Comprueba las huellas del PAK y los tres videos originales, el audio y la carga del español antes de sustituir el EXE de `Producto terminado`.
+Para reproducir la entrega archivada, coteja las entradas con [el manifiesto de la entrega](Insumos%20de%20reconstrucción/Manifiesto%20de%20la%20entrega.json). Para comparar los cinco recursos incrustados byte a byte, usa la recompilación rápida con el EXE publicado. Las huellas de los archivos internos y de los ASS permiten distinguir cambios de contenido de diferencias de empaquetado o de enlace. Si editas textos o arte, revisa las diferencias esperadas. Para publicar un candidato, aplica y restaura en una copia aislada de la edición inglesa. Comprueba las huellas del PAK y los tres videos originales, el audio y la carga del español antes de sustituir la entrega.
 
 La edición verificada usa el PAK español SHA-256 `3e8b0a6eaeacf812c794538dc32bdfc5001e2def8c956dd4bae946921a1c6eaa` y el ejecutable SHA-256 `df8817465f13353f0bfe38ddf3a6951943b434ca5583c3954a1079049318c6cf`. El PAK inglés admitido tiene SHA-256 `0a5427bb1d99622d5d8f6fc25ee93d572683b490031610a77ad6f4112ee16ad1`. Para reconstruir solo el instalador cuando ya existe un PAK válido y están los tres ASS, ejecuta `compilar_instalador_integrado.py` con `--convertidor` y con la huella del PAK de la primera entrega, `--actualiza-desde c7e77b5fb90a2f700c8794e6b008c060da8aa027a9ad045536838becdd815b62`. [Arquitectura del parche](ARQUITECTURA.md)
 

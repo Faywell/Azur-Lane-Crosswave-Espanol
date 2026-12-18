@@ -15,15 +15,15 @@ Proyecto de fans para la edición inglesa de Steam. Incluye diálogos, tutoriale
 5. Abre el juego desde Steam. El español se carga automáticamente.
 
 <a href="capturas/instalador.jpg"><img src="capturas/instalador.jpg" alt="Instalador náutico del parche con sus controles y créditos visibles" width="460"></a>
-<a href="capturas/carpeta-de-steam.jpg"><img src="capturas/carpeta-de-steam.jpg" alt="Selector abierto en la carpeta de Steam que contiene Azurlane.exe" width="460"></a>
+<a href="capturas/carpeta-de-steam.jpg"><img src="capturas/carpeta-de-steam.jpg" alt="Carpeta de Steam con Azurlane.exe seleccionado" width="460"></a>
 
 ## 🖼️ El juego en español
 
 Puedes abrir cada captura para verla ampliada.
 
 <a href="capturas/titulo-en-espanol.jpg"><img src="capturas/titulo-en-espanol.jpg" alt="Menú de título con las opciones en español" width="460"></a>
-<a href="capturas/introduccion-en-espanol.jpg"><img src="capturas/introduccion-en-espanol.jpg" alt="Menú principal e introducción de Shimakaze en español" width="460"></a>
-<a href="capturas/aviso-dlc.jpg"><img src="capturas/aviso-dlc.jpg" alt="Aviso y lista de equipo del contenido adicional en español" width="460"></a>
+<a href="capturas/dialogo-en-campana.jpg"><img src="capturas/dialogo-en-campana.jpg" alt="Diálogo de Takao durante la campaña en español" width="460"></a>
+<a href="capturas/mapa-de-campana.jpg"><img src="capturas/mapa-de-campana.jpg" alt="Mapa marítimo jugable con la interfaz en español" width="460"></a>
 
 ## ↩️ Actualizar o restaurar
 
@@ -37,7 +37,7 @@ El respaldo se guarda en `Respaldo Azur Lane Crosswave ES`, dentro de la carpeta
 
 ## ⬇️ Archivo de entrega
 
-El instalador autónomo se llama **`AzurLaneCrosswave-ES.exe`**. En una distribución local se encuentra en `Producto terminado`.
+El instalador autónomo se llama **`AzurLaneCrosswave-ES.exe`**.
 
 ## ✨ Créditos
 
