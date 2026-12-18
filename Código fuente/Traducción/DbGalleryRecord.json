@@ -1,0 +1,24 @@
+{
+  "sha256_uexp": "cca28cda0a43279f34a055ad5f56abf7d579cd69cb6f8b7f197c56c0b6726dfe",
+  "textos": {
+    "Total Playtime": "Tiempo total de juego",
+    "Number of Cognitive Awakenings": "Despertares cognitivos",
+    "Number of Destroyers defeated": "Destructores derrotados",
+    "Number of Light Cruisers defeated": "Cruceros ligeros derrotados",
+    "Number of Heavy Cruisers defeated": "Cruceros pesados derrotados",
+    "Number of Battleships defeated": "Acorazados derrotados",
+    "Number of Aircraft Carriers defeated": "Portaaviones derrotados",
+    "Number of Mass-Produced Kansen defeated": "Kansen de producción en serie derrotadas",
+    "Number of Mass-Produced Aircraft defeated": "Aviones de producción en serie derribados",
+    "Total enemies defeated": "Total de enemigos derrotados",
+    "Kansen Scouted": "Kansen reclutadas",
+    "Number of Equipment Items found": "Piezas de equipo encontradas",
+    "Number of Battles in Story": "Combates del modo Historia disputados",
+    "Number of Extreme Battles Fought": "Combates extremos disputados",
+    "Victories in Story": "Victorias en el modo Historia",
+    "Victories in Extreme Battle mode": "Victorias en Combate extremo",
+    "Photo Mode playtime": "Tiempo en el modo Foto",
+    "Episode Mode Release Rate": "Proporción de episodios desbloqueados",
+    "Total funds spent at shop": "Fondos gastados en la tienda"
+  }
+}

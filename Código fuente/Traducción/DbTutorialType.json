@@ -1,0 +1,13 @@
+{
+  "sha256_uexp": "4b50d18bd675772c63af27568bf2f07f84ba72af808fc6b7dc578c9d95a05b25",
+  "textos": {
+    "Tutorial: Beginner": "Tutorial: Nivel inicial",
+    "Tutorial: Intermediate": "Tutorial: Nivel intermedio",
+    "Tutorial: Advanced": "Tutorial: Nivel avanzado",
+    "Tutorial: Battle": "Tutorial: Combate",
+    "Tutorial: Hint": "Tutorial: Consejos",
+    "Tutorial: Character": "Tutorial: Personajes",
+    "Tutorial: Save Data": "Tutorial: Partidas guardadas",
+    "Tutorial: Shop": "Tutorial: Tienda"
+  }
+}

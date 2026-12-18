@@ -1,0 +1,30 @@
+{
+  "sha256_uexp": "8ccb97d826c872d465b487d20233712a19c30840696874884922a6162a351882",
+  "textos": {
+    "Normal Bullets・Small Scale Fleet": "Munición normal · Flota pequeña",
+    "Armor Piercing・Small Scale Fleet": "Munición perforante · Flota pequeña",
+    "HE・Small Scale Fleet": "Munición explosiva · Flota pequeña",
+    "Mid Scale Main Fleet": "Flota principal mediana",
+    "Mid Scale Fleet": "Flota mediana",
+    "Small Scale Fleet": "Flota pequeña",
+    "HE・Mid Scale Fleet": "Munición explosiva · Flota mediana",
+    "Small Scale Main Fleet": "Flota principal pequeña",
+    "Central Fleet": "Flota central",
+    "Large Scale Fleet": "Flota grande",
+    "Small Scale Aviation Fleet": "Flota aérea pequeña",
+    "Large Scale Main Fleet": "Flota principal grande",
+    "Sakura Empire Special Small Scale Fleet": "Flota especial pequeña de Sakura Empire",
+    "Average Bullets・Small Scale Fleet": "Munición estándar · Flota pequeña",
+    "Large Scale Aviation Fleet": "Flota aérea grande",
+    "Armor Piercing・Mid Scale Fleet": "Munición perforante · Flota mediana",
+    "Sakura Empire Special Large Scale Fleet": "Flota especial grande de Sakura Empire",
+    "Mid Scale Aviation Fleet": "Flota aérea mediana",
+    "Siren Fleet": "Flota de las Sirenas",
+    "Special Duty Small Scale Fleet": "Flota pequeña de operaciones especiales",
+    "Special Duty Small Scale Aviation Fleet": "Flota aérea pequeña de operaciones especiales",
+    "High Explosive・Special Duty Small Scale Fleet": "Munición explosiva · Flota pequeña de operaciones especiales",
+    "Special Duty Large Scale Main Fleet": "Flota principal grande de operaciones especiales",
+    "Special Duty Large Scale Fleet": "Flota grande de operaciones especiales",
+    "Siren Super Large Scale Fleet": "Flota de las Sirenas de gran envergadura"
+  }
+}

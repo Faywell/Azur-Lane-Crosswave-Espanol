@@ -1,0 +1,8 @@
+*.uasset binary
+*.uexp binary
+*.umap binary
+*.ubulk binary
+*.uptnl binary
+*.ufont binary
+*.ico binary
+*.jpg binary

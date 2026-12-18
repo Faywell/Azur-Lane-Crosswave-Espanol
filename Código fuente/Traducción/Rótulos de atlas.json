@@ -1,0 +1,4095 @@
+{
+  "Azurlane/Content/System/Menu/MainMenu/SsProject/SS_menu_parts_01/T_menu_parts_01.uasset": {
+    "sprite": "Azurlane/Content/System/Menu/MainMenu/SsProject/SS_menu_parts_01/SS_menu_parts_01.uasset",
+    "rotulos": {
+      "NewCell_1": {
+        "texto": "Tienda",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#1855bb"
+      },
+      "NewCell_2": {
+        "texto": "Almacén",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#1855bb"
+      },
+      "NewCell_3": {
+        "texto": "Muelle",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#1855bb"
+      },
+      "NewCell_4": {
+        "texto": "Episodios",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#1855bb"
+      },
+      "NewCell_5": {
+        "texto": "Galería",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#1855bb"
+      },
+      "NewCell_6": {
+        "texto": "Sistema",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#1855bb"
+      },
+      "NewCell_7": {
+        "texto": "Menú principal",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#1855bb"
+      },
+      "NewCell_8": {
+        "texto": "Combate\nextremo",
+        "banda": [
+          9,
+          8,
+          191,
+          63
+        ],
+        "puntos": 28,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#1855bb"
+      },
+      "NewCell_9": {
+        "texto": "Historia",
+        "banda": [
+          9,
+          8,
+          191,
+          52
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#1855bb"
+      },
+      "NewCell_10": {
+        "texto": "Fotos",
+        "banda": [
+          9,
+          8,
+          191,
+          52
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#1855bb"
+      },
+      "NewCell_11": {
+        "texto": "Tienda",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#d77b13"
+      },
+      "NewCell_12": {
+        "texto": "Almacén",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#d77b13"
+      },
+      "NewCell_13": {
+        "texto": "Muelle",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#d77b13"
+      },
+      "NewCell_14": {
+        "texto": "Episodios",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#d77b13"
+      },
+      "NewCell_15": {
+        "texto": "Galería",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#d77b13"
+      },
+      "NewCell_16": {
+        "texto": "Sistema",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#d77b13"
+      },
+      "NewCell_17": {
+        "texto": "Menú principal",
+        "banda": [
+          9,
+          8,
+          159,
+          47
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#d77b13"
+      },
+      "NewCell_18": {
+        "texto": "Combate\nextremo",
+        "banda": [
+          9,
+          8,
+          191,
+          63
+        ],
+        "puntos": 28,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#d77b13"
+      },
+      "NewCell_19": {
+        "texto": "Historia",
+        "banda": [
+          9,
+          8,
+          191,
+          52
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#d77b13"
+      },
+      "NewCell_20": {
+        "texto": "Fotos",
+        "banda": [
+          9,
+          8,
+          191,
+          52
+        ],
+        "puntos": 33,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#d77b13"
+      }
+    }
+  },
+  "Azurlane/Content/System/Menu/Common/SsProject/SS_menu_parts_anm_01/T_menu_parts_anm_01_2.uasset": {
+    "sprite": "Azurlane/Content/System/Menu/Common/SsProject/SS_menu_parts_anm_01/SS_menu_parts_anm_01.uasset",
+    "rotulos": {
+      "NewCell": {
+        "texto": "Historia",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_1": {
+        "texto": "Combate extremo",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_2": {
+        "texto": "Episodio",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_3": {
+        "texto": "Tienda",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_4": {
+        "texto": "Galería",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_5": {
+        "texto": "Sistema",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_6": {
+        "texto": "Formación",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_7": {
+        "texto": "Foto",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_8": {
+        "texto": "Muelle",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_9": {
+        "texto": "Almacén",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_10": {
+        "texto": "Menú",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_11": {
+        "texto": "Menú principal",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_14": {
+        "texto": "Estado",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_12": {
+        "texto": "Tienda de Shiranui",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_13": {
+        "texto": "Tienda de Akashi",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_15": {
+        "texto": "Opciones",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_16": {
+        "texto": "Recuerdos",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_17": {
+        "texto": "Ilustración",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_18": {
+        "texto": "Música",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_19": {
+        "texto": "Puntuación",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_20": {
+        "texto": "Investigación",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_21": {
+        "texto": "Ayuda",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      },
+      "NewCell_22": {
+        "texto": "Tienda",
+        "puntos": 52,
+        "margen": 14,
+        "borde": 2,
+        "color": "#f5faff",
+        "contorno": "#2865dc",
+        "alineacion": "left"
+      }
+    }
+  },
+  "Azurlane/Content/System/Battle/VS/SsProject/vs_parts_anm_01/tex_vs_parts_anm_01.uasset": {
+    "sprite": "Azurlane/Content/System/Battle/VS/SsProject/vs_parts_anm_01/vs_parts_anm_01.uasset",
+    "rotulos": {
+      "NewCell_1": {
+        "texto": "Flota principal",
+        "puntos": 30,
+        "margen": 6,
+        "borde": 1,
+        "color": "#f6df53",
+        "contorno": "#72682b"
+      },
+      "NewCell_2": {
+        "texto": "Flota de apoyo",
+        "puntos": 30,
+        "margen": 6,
+        "borde": 1,
+        "color": "#f6df53",
+        "contorno": "#72682b"
+      }
+    }
+  },
+  "Azurlane/Content/System/Menu/Formation/SsProject/SS_formation_parts_01/T_formation_parts_01.uasset": {
+    "sprite": "Azurlane/Content/System/Menu/Formation/SsProject/SS_formation_parts_01/SS_formation_parts_01.uasset",
+    "rotulos": {
+      "NewCell_10": {
+        "texto": "Atacar",
+        "banda": [
+          110,
+          30,
+          410,
+          94
+        ],
+        "puntos": 53,
+        "margen": 5,
+        "borde": 2,
+        "color": "#fffdf3",
+        "contorno": "#c16921",
+        "pendiente": 0.17
+      },
+      "NewCell_22": {
+        "texto": "Atacar",
+        "banda": [
+          110,
+          30,
+          410,
+          94
+        ],
+        "puntos": 53,
+        "margen": 5,
+        "borde": 2,
+        "color": "#fffdf3",
+        "contorno": "#7e9596",
+        "pendiente": 0.17
+      },
+      "NewCell_23": {
+        "texto": "Atacar",
+        "banda": [
+          110,
+          30,
+          410,
+          94
+        ],
+        "puntos": 53,
+        "margen": 5,
+        "borde": 2,
+        "color": "#757c7f",
+        "contorno": "#a7aba9",
+        "pendiente": 0.17
+      },
+      "NewCell_26": {
+        "texto": "Récord",
+        "banda": [
+          110,
+          30,
+          410,
+          94
+        ],
+        "puntos": 53,
+        "margen": 5,
+        "borde": 2,
+        "color": "#fffdf3",
+        "contorno": "#c16921",
+        "pendiente": 0.17
+      },
+      "NewCell_27": {
+        "texto": "Récord",
+        "banda": [
+          110,
+          30,
+          410,
+          94
+        ],
+        "puntos": 53,
+        "margen": 5,
+        "borde": 2,
+        "color": "#fffdf3",
+        "contorno": "#7e9596",
+        "pendiente": 0.17
+      },
+      "NewCell_28": {
+        "texto": "Récord",
+        "banda": [
+          110,
+          30,
+          410,
+          94
+        ],
+        "puntos": 53,
+        "margen": 5,
+        "borde": 2,
+        "color": "#757c7f",
+        "contorno": "#a7aba9",
+        "pendiente": 0.17
+      },
+      "NewCell_9": {
+        "texto": "Vaciar",
+        "banda": [
+          31,
+          30,
+          249,
+          94
+        ],
+        "puntos": 53,
+        "margen": 5,
+        "borde": 2,
+        "color": "#fffdf3",
+        "contorno": "#c16921",
+        "pendiente": 0.17
+      },
+      "NewCell_24": {
+        "texto": "Vaciar",
+        "banda": [
+          31,
+          30,
+          249,
+          94
+        ],
+        "puntos": 53,
+        "margen": 5,
+        "borde": 2,
+        "color": "#fffdf3",
+        "contorno": "#7e9596",
+        "pendiente": 0.17
+      },
+      "NewCell_25": {
+        "texto": "Vaciar",
+        "banda": [
+          31,
+          30,
+          249,
+          94
+        ],
+        "puntos": 53,
+        "margen": 5,
+        "borde": 2,
+        "color": "#757c7f",
+        "contorno": "#a7aba9",
+        "pendiente": 0.17
+      },
+      "NewCell_7": {
+        "texto": "Potencia de ataque total",
+        "puntos": 32,
+        "margen": 6,
+        "borde": 1,
+        "contorno": "#293752",
+        "alineacion": "left",
+        "banda": [
+          10,
+          7,
+          454,
+          42
+        ],
+        "umbral_alfa": 60
+      }
+    }
+  },
+  "Azurlane/Content/System/Battle/Result/SsProject/b_result_parts_anm_01/tex_b_result_parts_anm_01.uasset": {
+    "sprite": "Azurlane/Content/System/Battle/Result/SsProject/b_result_parts_anm_01/b_result_parts_anm_01.uasset",
+    "rotulos": {
+      "NewCell_2": {
+        "texto": "Victoria total",
+        "puntos": 100,
+        "margen": 13,
+        "borde": 4,
+        "contorno": "#b64722",
+        "color": "#fff3ad"
+      },
+      "NewCell_6": {
+        "texto": "Enemigo derrotado",
+        "puntos": 100,
+        "margen": 13,
+        "borde": 4,
+        "contorno": "#a2401b",
+        "color": "#ffdf8b"
+      },
+      "NewCell_11": {
+        "texto": "Táctica exitosa",
+        "puntos": 100,
+        "margen": 13,
+        "borde": 4,
+        "contorno": "#255b79",
+        "color": "#d7feff"
+      },
+      "NewCell_16": {
+        "texto": "Misión fallida",
+        "puntos": 100,
+        "margen": 13,
+        "borde": 4,
+        "contorno": "#9b301b",
+        "color": "#fff0c6",
+        "alineacion": "left"
+      },
+      "NewCell_31": {
+        "texto": "Subida de nivel",
+        "puntos": 47,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#3b230b",
+        "color": "#fffdf6"
+      },
+      "NewCell_32": {
+        "texto": "Subida de nivel",
+        "zona": [
+          103,
+          4,
+          439,
+          102
+        ],
+        "puntos": 48,
+        "margen": 5,
+        "borde": 3,
+        "contorno": "#be8f53",
+        "color": "#fff4d0"
+      }
+    }
+  },
+  "Azurlane/Content/System/Menu/Status/SsProject/SS_kakusei_parts_anm_01/T_kakusei_parts_anm_01_2.uasset": {
+    "sprite": "Azurlane/Content/System/Menu/Status/SsProject/SS_kakusei_parts_anm_01/SS_kakusei_parts_anm_01.uasset",
+    "rotulos": {
+      "NewCell": {
+        "texto": "Despertar completo",
+        "puntos": 48,
+        "margen": 4,
+        "borde": 2,
+        "contorno": "#286680",
+        "color": "#97f6ff"
+      },
+      "NewCell_2": {
+        "texto": "Despertar cognitivo completo\nNivel máximo: 200",
+        "puntos": 27,
+        "margen": 2,
+        "borde": 1,
+        "contorno": "#214561",
+        "color": "#f7ffff",
+        "alineacion": "left"
+      }
+    }
+  },
+  "Azurlane/Content/System/Menu/SubMenu/SsProject/SS_sub_menu_parts_01/T_sub_menu_parts_01_1.uasset": {
+    "sprite": "Azurlane/Content/System/Menu/SubMenu/SsProject/SS_sub_menu_parts_01/SS_sub_menu_parts_01.uasset",
+    "rotulos": {
+      "CLEAR": {
+        "texto": "HECHO",
+        "puntos": 21,
+        "margen": 7,
+        "borde": 1,
+        "angulo": 45,
+        "contorno": "#074e6d",
+        "color": "#6cf2ff"
+      },
+      "NewCell": {
+        "texto": "VER",
+        "puntos": 24,
+        "margen": 7,
+        "borde": 1,
+        "angulo": 45,
+        "contorno": "#074e6d",
+        "color": "#6cf2ff"
+      },
+      "EX": {
+        "texto": "¡ALERTA!",
+        "puntos": 20,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#540a35",
+        "color": "#ff53aa"
+      }
+    }
+  },
+  "Azurlane/Content/System/Menu/SubMenu/SsProject/SS_sub_menu_parts_01/T_sub_menu_parts_01_4.uasset": {
+    "sprite": "Azurlane/Content/System/Menu/SubMenu/SsProject/SS_sub_menu_parts_01/SS_sub_menu_parts_01.uasset",
+    "rotulos": {
+      "000": {
+        "texto": "SIN IMAGEN",
+        "banda": [
+          21,
+          35,
+          217,
+          94
+        ],
+        "puntos": 35,
+        "margen": 3,
+        "borde": 1,
+        "contorno": "#9a5c12",
+        "color": "#ffe6a1"
+      }
+    }
+  },
+  "Azurlane/Content/System/Menu/Dockyard/SsProject/SS_charaselect_parts_01/T_charaselect_parts_01.uasset": {
+    "sprite": "Azurlane/Content/System/Menu/Dockyard/SsProject/SS_charaselect_parts_01/SS_charaselect_parts_01.uasset",
+    "rotulos": {
+      "NewCell": {
+        "texto": "Naves principales",
+        "banda": [
+          32,
+          7,
+          208,
+          39
+        ],
+        "puntos": 29,
+        "margen": 2,
+        "borde": 1,
+        "contorno": "#b88a4a"
+      },
+      "NewCell_1": {
+        "texto": "Naves de apoyo",
+        "banda": [
+          21,
+          8,
+          215,
+          39
+        ],
+        "puntos": 29,
+        "margen": 2,
+        "borde": 1,
+        "contorno": "#2c8e83"
+      }
+    }
+  },
+  "Azurlane/Content/System/Option/Ss/SS_option_parts_01/T_option_parts_01.uasset": {
+    "sprite": "Azurlane/Content/System/Option/Ss/SS_option_parts_01/SS_option_parts_01.uasset",
+    "rotulos": {
+      "NewCell_6_0_2": {
+        "celda": "NewCell_6",
+        "texto": "Acercar",
+        "banda": [
+          81,
+          156,
+          426,
+          199
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_0_3": {
+        "celda": "NewCell_6",
+        "texto": "Alejar",
+        "banda": [
+          81,
+          212,
+          426,
+          255
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_0_4": {
+        "celda": "NewCell_6",
+        "texto": "Cambiar de personaje",
+        "banda": [
+          81,
+          268,
+          426,
+          311
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_0_5": {
+        "celda": "NewCell_6",
+        "texto": "Cambiar de personaje",
+        "banda": [
+          81,
+          324,
+          426,
+          367
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_0_6": {
+        "celda": "NewCell_6",
+        "texto": "Mover al personaje",
+        "banda": [
+          81,
+          380,
+          426,
+          423
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_1_0": {
+        "celda": "NewCell_6",
+        "texto": "Usar armamento 2",
+        "banda": [
+          481,
+          44,
+          826,
+          87
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_1_1": {
+        "celda": "NewCell_6",
+        "texto": "Usar armamento 1",
+        "banda": [
+          481,
+          100,
+          826,
+          143
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_1_2": {
+        "celda": "NewCell_6",
+        "texto": "Ataque con fijación de blanco",
+        "banda": [
+          481,
+          156,
+          826,
+          199
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_1_3": {
+        "celda": "NewCell_6",
+        "texto": "Maniobra evasiva especial",
+        "banda": [
+          481,
+          212,
+          826,
+          255
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_1_4": {
+        "celda": "NewCell_6",
+        "texto": "Cambiar zona de fijación",
+        "banda": [
+          481,
+          268,
+          826,
+          311
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_1_5": {
+        "celda": "NewCell_6",
+        "texto": "Usar habilidad",
+        "banda": [
+          481,
+          324,
+          826,
+          367
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_1_6": {
+        "celda": "NewCell_6",
+        "texto": "Mover la mira (cámara)",
+        "banda": [
+          481,
+          380,
+          826,
+          423
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_6_menu": {
+        "celda": "NewCell_6",
+        "texto": "Mostrar el menú",
+        "banda": [
+          482,
+          451,
+          827,
+          498
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_0_0": {
+        "celda": "NewCell_7",
+        "texto": "Usar habilidad",
+        "banda": [
+          81,
+          44,
+          426,
+          87
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_0_1": {
+        "celda": "NewCell_7",
+        "texto": "Usar armamento 2",
+        "banda": [
+          81,
+          100,
+          426,
+          143
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_0_2": {
+        "celda": "NewCell_7",
+        "texto": "Acercar",
+        "banda": [
+          81,
+          156,
+          426,
+          199
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_0_3": {
+        "celda": "NewCell_7",
+        "texto": "Alejar",
+        "banda": [
+          81,
+          212,
+          426,
+          255
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_0_4": {
+        "celda": "NewCell_7",
+        "texto": "Cambiar de personaje",
+        "banda": [
+          81,
+          268,
+          426,
+          311
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_0_5": {
+        "celda": "NewCell_7",
+        "texto": "Cambiar de personaje",
+        "banda": [
+          81,
+          324,
+          426,
+          367
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_0_6": {
+        "celda": "NewCell_7",
+        "texto": "Mover al personaje",
+        "banda": [
+          81,
+          380,
+          426,
+          423
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_1_0": {
+        "celda": "NewCell_7",
+        "texto": "Ataque con fijación de blanco",
+        "banda": [
+          481,
+          44,
+          826,
+          87
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_1_1": {
+        "celda": "NewCell_7",
+        "texto": "Usar armamento 1",
+        "banda": [
+          481,
+          100,
+          826,
+          143
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_1_3": {
+        "celda": "NewCell_7",
+        "texto": "Maniobra evasiva especial",
+        "banda": [
+          481,
+          212,
+          826,
+          255
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_1_4": {
+        "celda": "NewCell_7",
+        "texto": "Cambiar zona de fijación",
+        "banda": [
+          481,
+          268,
+          826,
+          311
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_1_6": {
+        "celda": "NewCell_7",
+        "texto": "Mover la mira (cámara)",
+        "banda": [
+          481,
+          380,
+          826,
+          423
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_7_menu": {
+        "celda": "NewCell_7",
+        "texto": "Mostrar el menú",
+        "banda": [
+          482,
+          451,
+          827,
+          498
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_0_1": {
+        "celda": "NewCell_8",
+        "texto": "Cambiar zona de fijación",
+        "banda": [
+          81,
+          100,
+          426,
+          143
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_0_2": {
+        "celda": "NewCell_8",
+        "texto": "Acercar",
+        "banda": [
+          81,
+          156,
+          426,
+          199
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_0_3": {
+        "celda": "NewCell_8",
+        "texto": "Alejar",
+        "banda": [
+          81,
+          212,
+          426,
+          255
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_0_4": {
+        "celda": "NewCell_8",
+        "texto": "Cambiar de personaje",
+        "banda": [
+          81,
+          268,
+          426,
+          311
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_0_5": {
+        "celda": "NewCell_8",
+        "texto": "Cambiar de personaje",
+        "banda": [
+          81,
+          324,
+          426,
+          367
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_0_6": {
+        "celda": "NewCell_8",
+        "texto": "Mover al personaje",
+        "banda": [
+          81,
+          380,
+          426,
+          423
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_1_0": {
+        "celda": "NewCell_8",
+        "texto": "Maniobra evasiva especial",
+        "banda": [
+          481,
+          44,
+          826,
+          87
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_1_1": {
+        "celda": "NewCell_8",
+        "texto": "Usar habilidad",
+        "banda": [
+          481,
+          100,
+          826,
+          143
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_1_2": {
+        "celda": "NewCell_8",
+        "texto": "Ataque con fijación de blanco",
+        "banda": [
+          481,
+          156,
+          826,
+          199
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_1_4": {
+        "celda": "NewCell_8",
+        "texto": "Usar armamento 2",
+        "banda": [
+          481,
+          268,
+          826,
+          311
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_1_5": {
+        "celda": "NewCell_8",
+        "texto": "Usar armamento 1",
+        "banda": [
+          481,
+          324,
+          826,
+          367
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_1_6": {
+        "celda": "NewCell_8",
+        "texto": "Mover la mira (cámara)",
+        "banda": [
+          481,
+          380,
+          826,
+          423
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      },
+      "NewCell_8_menu": {
+        "celda": "NewCell_8",
+        "texto": "Mostrar el menú",
+        "banda": [
+          482,
+          451,
+          827,
+          498
+        ],
+        "puntos": 29,
+        "contorno": "#171717",
+        "borde": 0,
+        "alineacion": "left"
+      }
+    }
+  },
+  "Azurlane/Content/System/Menu/Status/SsProject/SS_status_parts_anm_01/T_status_parts_anm_01.uasset": {
+    "sprite": "Azurlane/Content/System/Menu/Status/SsProject/SS_status_parts_anm_01/SS_status_parts_anm_01.uasset",
+    "rotulos": {
+      "NewCell_7": {
+        "texto": "Juramento",
+        "zona": [
+          1,
+          18,
+          63,
+          49
+        ],
+        "puntos": 16,
+        "margen": 2,
+        "borde": 0,
+        "cartela": "#6a2751",
+        "contorno": "#6a2751"
+      },
+      "NewCell_6": {
+        "texto": "Amor",
+        "zona": [
+          1,
+          18,
+          63,
+          49
+        ],
+        "puntos": 16,
+        "margen": 2,
+        "borde": 0,
+        "cartela": "#8d2b33",
+        "contorno": "#8d2b33"
+      },
+      "NewCell_5": {
+        "texto": "Flechazo",
+        "zona": [
+          1,
+          18,
+          63,
+          49
+        ],
+        "puntos": 16,
+        "margen": 2,
+        "borde": 0,
+        "cartela": "#8a3d5a",
+        "contorno": "#8a3d5a"
+      },
+      "NewCell_4": {
+        "texto": "Amistad",
+        "zona": [
+          1,
+          18,
+          63,
+          51
+        ],
+        "puntos": 16,
+        "margen": 2,
+        "borde": 0,
+        "cartela": "#694288",
+        "contorno": "#694288"
+      },
+      "NewCell_3": {
+        "texto": "Sin vínculo",
+        "zona": [
+          1,
+          18,
+          79,
+          51
+        ],
+        "puntos": 16,
+        "margen": 2,
+        "borde": 0,
+        "cartela": "#205b91",
+        "contorno": "#205b91"
+      }
+    }
+  },
+  "Azurlane/Content/Battle/UI/Loading/SS_nowloading_anm_01/T_nowloading_anm_01.uasset": {
+    "sprite": "Azurlane/Content/Battle/UI/Loading/SS_nowloading_anm_01/SS_nowloading_anm_01.uasset",
+    "rotulos": {
+      "NewCell_4": {
+        "texto": "Cargando…",
+        "puntos": 45,
+        "contorno": "#15151f",
+        "borde": 2,
+        "alineacion": "left",
+        "margen": 5
+      },
+      "NewCell_5": {
+        "ocultar": true
+      },
+      "NewCell_6": {
+        "ocultar": true
+      },
+      "NewCell_7": {
+        "ocultar": true
+      },
+      "NewCell_8": {
+        "ocultar": true
+      },
+      "NewCell_9": {
+        "ocultar": true
+      },
+      "NewCell_10": {
+        "ocultar": true
+      },
+      "NewCell_11": {
+        "ocultar": true
+      },
+      "NewCell_12": {
+        "ocultar": true
+      },
+      "NewCell_13": {
+        "ocultar": true
+      }
+    }
+  },
+  "Azurlane/Content/Battle/UI/KillMark/b_parts_anm_01/b_parts_anm_02.uasset": {
+    "exportaciones": {
+      "b_parts_anm_01": {
+        "rotulos": {
+          "aviso": {
+            "texto": "Derribado",
+            "zona": [
+              104,
+              68,
+              208,
+              93
+            ],
+            "puntos": 22,
+            "contorno": "#8b230c",
+            "cartela": "#bf360b",
+            "margen": 2
+          }
+        }
+      },
+      "b_parts_anm_02": {
+        "rotulos": {
+          "aviso con objeto": {
+            "texto": "Derribado",
+            "zona": [
+              81,
+              23,
+              144,
+              49
+            ],
+            "puntos": 19,
+            "contorno": "#563a16",
+            "cartela": "#805713",
+            "margen": 2
+          },
+          "aviso simple": {
+            "texto": "Derribado",
+            "zona": [
+              81,
+              88,
+              151,
+              114
+            ],
+            "puntos": 19,
+            "contorno": "#563a16",
+            "cartela": "#805713",
+            "margen": 2
+          }
+        }
+      }
+    }
+  },
+  "Azurlane/Content/Battle/UI/Message/b_title_anm_01/tex_b_title_anm_01.uasset": {
+    "sprite": "Azurlane/Content/Battle/UI/Message/b_title_anm_01/b_title_anm_01.uasset",
+    "rotulos": {
+      "NewCell_11": {
+        "texto": "INICIO DEL COMBATE",
+        "puntos": 71,
+        "contorno": "#191a22",
+        "color": "#ffdf36",
+        "borde": 3
+      },
+      "NewCell_12": {
+        "texto": "COMBATE SUPERADO",
+        "puntos": 71,
+        "contorno": "#191a22",
+        "color": "#ffdf36",
+        "borde": 3
+      },
+      "NewCell_13": {
+        "texto": "EMERGENCIA",
+        "puntos": 73,
+        "contorno": "#191a22",
+        "color": "#ff442e",
+        "borde": 3
+      }
+    }
+  },
+  "Azurlane/Content/Battle/UI/SkillName/b_skill_parts_01/tex_b_skill_parts_01.uasset": {
+    "sprite": "Azurlane/Content/Battle/UI/SkillName/b_skill_parts_01/b_skill_parts_01.uasset",
+    "rotulos": {
+      "NewCell": {
+        "texto": "ACTIVACIÓN DE HABILIDAD",
+        "puntos": 24,
+        "contorno": "#191a22",
+        "banda": [
+          63,
+          6,
+          273,
+          37
+        ],
+        "color": "#ffda63",
+        "umbral_alfa": 200,
+        "margen": 1
+      },
+      "NewCell_9": {
+        "texto": "ACTIVACIÓN DE HABILIDAD",
+        "puntos": 25,
+        "contorno": "#191a22",
+        "color": "#ffda63",
+        "borde": 1,
+        "margen": 1
+      },
+      "NewCell_10": {
+        "texto": "ACTIVACIÓN DE HABILIDAD",
+        "puntos": 25,
+        "contorno": "#191a22",
+        "color": "#ffb96e",
+        "borde": 1,
+        "margen": 1
+      }
+    }
+  },
+  "Azurlane/Content/Battle/UI/TargetMarker/b_parts_01/b_parts_02.uasset": {
+    "exportaciones": {
+      "b_parts_01": {
+        "rotulos": {
+          "objetivo": {
+            "texto": "OBJETIVO",
+            "puntos": 19,
+            "contorno": "#191a22",
+            "zona": [
+              0,
+              0,
+              96,
+              24
+            ],
+            "color": "#ffbd46",
+            "borde": 1,
+            "margen": 2
+          },
+          "jefe": {
+            "texto": "JEFE",
+            "puntos": 19,
+            "contorno": "#191a22",
+            "zona": [
+              0,
+              24,
+              64,
+              48
+            ],
+            "color": "#ffbd46",
+            "borde": 1,
+            "margen": 2
+          },
+          "buque": {
+            "texto": "¡Enemigo a la vista!",
+            "puntos": 27,
+            "contorno": "#191a22",
+            "zona": [
+              30,
+              59,
+              245,
+              101
+            ],
+            "muestra": [
+              6,
+              14
+            ],
+            "borde": 1
+          },
+          "escuadrón": {
+            "texto": "¡Enemigos a la vista!",
+            "puntos": 27,
+            "contorno": "#191a22",
+            "zona": [
+              30,
+              123,
+              247,
+              165
+            ],
+            "muestra": [
+              6,
+              14
+            ],
+            "borde": 1
+          },
+          "jefe a la vista": {
+            "texto": "¡Enemigo a la vista!",
+            "puntos": 27,
+            "contorno": "#191a22",
+            "zona": [
+              16,
+              283,
+              242,
+              325
+            ],
+            "muestra": [
+              3,
+              12
+            ],
+            "borde": 1
+          }
+        }
+      },
+      "b_parts_02": {
+        "rotulos": {
+          "objetivo": {
+            "texto": "OBJETIVO",
+            "puntos": 20,
+            "contorno": "#191a22",
+            "zona": [
+              0,
+              0,
+              96,
+              24
+            ],
+            "color": "#ffbd46",
+            "borde": 1,
+            "margen": 2
+          },
+          "jefe": {
+            "texto": "JEFE",
+            "puntos": 20,
+            "contorno": "#191a22",
+            "zona": [
+              0,
+              24,
+              64,
+              48
+            ],
+            "color": "#ffbd46",
+            "borde": 1,
+            "margen": 2
+          }
+        }
+      }
+    }
+  },
+  "Azurlane/Content/Battle/UI/PartyStatus/FaceAnim/b_face_anm/kaiwa_win_parts_01/kaiwa_win_parts_02.uasset": {
+    "rotulos": {
+      "avanzar": {
+        "texto": "SIG.",
+        "puntos": 28,
+        "contorno": "#191a22",
+        "zona": [
+          40,
+          269,
+          116,
+          295
+        ],
+        "muestra": [
+          34,
+          39
+        ],
+        "color": "#ffb027",
+        "borde": 1,
+        "margen": 1
+      }
+    }
+  },
+  "Azurlane/Content/Battle/UI/PhotoKeyAssign/SS_photo_parts_01/T_photo_parts_01.uasset": {
+    "sprite": "Azurlane/Content/Battle/UI/PhotoKeyAssign/SS_photo_parts_01/SS_photo_parts_01.uasset",
+    "rotulos": {
+      "NewCell_3": {
+        "texto": "Cambiar pose",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "banda": [
+          129,
+          28,
+          375,
+          70
+        ],
+        "color": "#ffd241",
+        "variante": "SemiCondensed",
+        "borde": 0
+      },
+      "NewCell línea 1": {
+        "texto": "Capturar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          0,
+          376,
+          35
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 2": {
+        "texto": "Pausa",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          42,
+          376,
+          80
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 3": {
+        "texto": "Mostrar u ocultar la interfaz",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          92,
+          376,
+          130
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 4": {
+        "texto": "Controlar la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          135,
+          376,
+          173
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 5": {
+        "texto": "Reducir velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          179,
+          376,
+          217
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 6": {
+        "texto": "Aumentar velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          226,
+          376,
+          264
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 7": {
+        "texto": "Mover al personaje",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          269,
+          376,
+          307
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 8": {
+        "texto": "Girar a la izquierda",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          315,
+          376,
+          353
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 9": {
+        "texto": "Girar a la derecha",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          366,
+          376,
+          404
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 10": {
+        "texto": "Mover la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          408,
+          376,
+          446
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 11": {
+        "texto": "Acercar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          453,
+          376,
+          491
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 12": {
+        "texto": "Alejar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          500,
+          376,
+          538
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 13": {
+        "texto": "Cambiar pose",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          548,
+          376,
+          586
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 14": {
+        "texto": "Cambiar de personaje",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          594,
+          376,
+          628
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 1": {
+        "texto": "Capturar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          0,
+          376,
+          35
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 2": {
+        "texto": "Pausa",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          42,
+          376,
+          80
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 3": {
+        "texto": "Mostrar u ocultar la interfaz",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          92,
+          376,
+          130
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 4": {
+        "texto": "Controlar al personaje",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          135,
+          376,
+          173
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 5": {
+        "texto": "Reducir velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          179,
+          376,
+          217
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 6": {
+        "texto": "Aumentar velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          226,
+          376,
+          264
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 7": {
+        "texto": "Mover la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          270,
+          376,
+          308
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 8": {
+        "texto": "Subir la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          316,
+          376,
+          354
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 9": {
+        "texto": "Bajar la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          364,
+          376,
+          402
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 10": {
+        "texto": "Girar la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          408,
+          376,
+          446
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 11": {
+        "texto": "Inclinar a la izquierda",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          456,
+          376,
+          494
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 12": {
+        "texto": "Inclinar a la derecha",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          502,
+          376,
+          540
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 13": {
+        "texto": "Restablecer altura y ángulo",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          548,
+          376,
+          586
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 1": {
+        "texto": "Seleccionar elemento",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          0,
+          376,
+          34
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 2": {
+        "texto": "Cambiar de elemento",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          40,
+          376,
+          78
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 3": {
+        "texto": "Reducir velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          88,
+          376,
+          126
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 4": {
+        "texto": "Aumentar velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          134,
+          376,
+          172
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 5": {
+        "texto": "Girar a la izquierda",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          176,
+          376,
+          214
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 6": {
+        "texto": "Girar a la derecha",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          226,
+          376,
+          264
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 7": {
+        "texto": "Mover la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          270,
+          376,
+          308
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 8": {
+        "texto": "Acercar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          315,
+          376,
+          353
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 9": {
+        "texto": "Alejar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          363,
+          376,
+          401
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 10": {
+        "texto": "Volver",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          410,
+          376,
+          446
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 1": {
+        "texto": "Seleccionar elemento",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          0,
+          376,
+          34
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 2": {
+        "texto": "Cambiar de elemento",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          40,
+          376,
+          78
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 3": {
+        "texto": "Reducir velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          88,
+          376,
+          126
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 4": {
+        "texto": "Aumentar velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          134,
+          376,
+          172
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 5": {
+        "texto": "Girar a la izquierda",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          176,
+          376,
+          214
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 6": {
+        "texto": "Girar a la derecha",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          226,
+          376,
+          264
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 7": {
+        "texto": "Mover la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          270,
+          376,
+          308
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 8": {
+        "texto": "Acercar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          315,
+          376,
+          353
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 9": {
+        "texto": "Alejar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          363,
+          376,
+          401
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 10": {
+        "texto": "Volver",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          409,
+          376,
+          446
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      }
+    }
+  },
+  "Azurlane/Content/Battle/UI/PhotoKeyAssign/SS_photo_parts_01_A/T_photo_parts_01.uasset": {
+    "sprite": "Azurlane/Content/Battle/UI/PhotoKeyAssign/SS_photo_parts_01_A/SS_photo_parts_01_A.uasset",
+    "rotulos": {
+      "NewCell_3": {
+        "texto": "Cambiar pose",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "banda": [
+          129,
+          28,
+          375,
+          70
+        ],
+        "color": "#ffd241",
+        "variante": "SemiCondensed",
+        "borde": 0
+      },
+      "NewCell línea 1": {
+        "texto": "Capturar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          0,
+          376,
+          35
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 2": {
+        "texto": "Pausa",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          42,
+          376,
+          80
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 3": {
+        "texto": "Mostrar u ocultar la interfaz",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          92,
+          376,
+          130
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 4": {
+        "texto": "Controlar la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          135,
+          376,
+          173
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 5": {
+        "texto": "Reducir velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          179,
+          376,
+          217
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 6": {
+        "texto": "Aumentar velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          226,
+          376,
+          264
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 7": {
+        "texto": "Mover al personaje",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          269,
+          376,
+          307
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 8": {
+        "texto": "Girar a la izquierda",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          315,
+          376,
+          353
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 9": {
+        "texto": "Girar a la derecha",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          366,
+          376,
+          404
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 10": {
+        "texto": "Mover la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          408,
+          376,
+          446
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 11": {
+        "texto": "Acercar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          453,
+          376,
+          491
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 12": {
+        "texto": "Alejar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          500,
+          376,
+          538
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 13": {
+        "texto": "Cambiar pose",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          548,
+          376,
+          586
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell línea 14": {
+        "texto": "Cambiar de personaje",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell",
+        "zona": [
+          0,
+          594,
+          376,
+          628
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 1": {
+        "texto": "Capturar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          0,
+          376,
+          35
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 2": {
+        "texto": "Pausa",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          42,
+          376,
+          80
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 3": {
+        "texto": "Mostrar u ocultar la interfaz",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          92,
+          376,
+          130
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 4": {
+        "texto": "Controlar al personaje",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          135,
+          376,
+          173
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 5": {
+        "texto": "Reducir velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          179,
+          376,
+          217
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 6": {
+        "texto": "Aumentar velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          226,
+          376,
+          264
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 7": {
+        "texto": "Mover la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          270,
+          376,
+          308
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 8": {
+        "texto": "Subir la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          316,
+          376,
+          354
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 9": {
+        "texto": "Bajar la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          364,
+          376,
+          402
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 10": {
+        "texto": "Girar la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          408,
+          376,
+          446
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 11": {
+        "texto": "Inclinar a la izquierda",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          456,
+          376,
+          494
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 12": {
+        "texto": "Inclinar a la derecha",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          502,
+          376,
+          540
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_1 línea 13": {
+        "texto": "Restablecer altura y ángulo",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_1",
+        "zona": [
+          0,
+          548,
+          376,
+          586
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 1": {
+        "texto": "Seleccionar elemento",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          0,
+          376,
+          34
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 2": {
+        "texto": "Cambiar de elemento",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          40,
+          376,
+          78
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 3": {
+        "texto": "Reducir velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          88,
+          376,
+          126
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 4": {
+        "texto": "Aumentar velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          134,
+          376,
+          172
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 5": {
+        "texto": "Girar a la izquierda",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          176,
+          376,
+          214
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 6": {
+        "texto": "Girar a la derecha",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          226,
+          376,
+          264
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 7": {
+        "texto": "Mover la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          270,
+          376,
+          308
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 8": {
+        "texto": "Acercar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          315,
+          376,
+          353
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 9": {
+        "texto": "Alejar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          363,
+          376,
+          401
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_2 línea 10": {
+        "texto": "Volver",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_2",
+        "zona": [
+          0,
+          410,
+          376,
+          446
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 1": {
+        "texto": "Seleccionar elemento",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          0,
+          376,
+          34
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 2": {
+        "texto": "Cambiar de elemento",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          40,
+          376,
+          78
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 3": {
+        "texto": "Reducir velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          88,
+          376,
+          126
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 4": {
+        "texto": "Aumentar velocidad (mantén pulsado)",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          134,
+          376,
+          172
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 5": {
+        "texto": "Girar a la izquierda",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          176,
+          376,
+          214
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 6": {
+        "texto": "Girar a la derecha",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          226,
+          376,
+          264
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 7": {
+        "texto": "Mover la cámara",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          270,
+          376,
+          308
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 8": {
+        "texto": "Acercar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          315,
+          376,
+          353
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 9": {
+        "texto": "Alejar",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          363,
+          376,
+          401
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      },
+      "NewCell_10 línea 10": {
+        "texto": "Volver",
+        "puntos": 29,
+        "contorno": "#191a22",
+        "celda": "NewCell_10",
+        "zona": [
+          0,
+          409,
+          376,
+          446
+        ],
+        "borde": 2,
+        "margen": 2,
+        "alineacion": "right",
+        "variante": "SemiCondensed"
+      }
+    }
+  },
+  "Azurlane/Content/Common/UI/Common/SS_common_parts_01/T_common_parts_01.uasset": {
+    "sprite": "Azurlane/Content/Common/UI/Common/SS_common_parts_01/SS_common_parts_01.uasset",
+    "rotulos": {
+      "NewCell_17": {
+        "texto": "Artillería",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff9ef",
+        "contorno": "#2b221d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_23": {
+        "texto": "Artillería",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff39a",
+        "contorno": "#7c5b0d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_18": {
+        "texto": "Torpedos",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff9ef",
+        "contorno": "#2b221d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_24": {
+        "texto": "Torpedos",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff39a",
+        "contorno": "#7c5b0d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_19": {
+        "texto": "Antiaérea",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff9ef",
+        "contorno": "#2b221d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_25": {
+        "texto": "Antiaérea",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff39a",
+        "contorno": "#7c5b0d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_20": {
+        "texto": "Aviación",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff9ef",
+        "contorno": "#2b221d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_26": {
+        "texto": "Aviación",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff39a",
+        "contorno": "#7c5b0d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_21": {
+        "texto": "Auxiliar",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff9ef",
+        "contorno": "#2b221d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_27": {
+        "texto": "Auxiliar",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff39a",
+        "contorno": "#7c5b0d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_22": {
+        "texto": "Clave",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff9ef",
+        "contorno": "#2b221d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_28": {
+        "texto": "Clave",
+        "puntos": 24,
+        "banda": [
+          35,
+          5,
+          119,
+          35
+        ],
+        "color": "#fff39a",
+        "contorno": "#7c5b0d",
+        "borde": 1,
+        "alineacion": "left",
+        "margen": 1
+      },
+      "NewCell_42": {
+        "texto": "Sí",
+        "puntos": 39,
+        "color": "#fff4e9",
+        "contorno": "#923811",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_43": {
+        "texto": "Sí",
+        "puntos": 39,
+        "color": "#fbfcff",
+        "contorno": "#3c515b",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_44": {
+        "texto": "Sí",
+        "puntos": 39,
+        "color": "#9198a0",
+        "contorno": "#475056",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_45": {
+        "texto": "No",
+        "puntos": 39,
+        "color": "#fff4e9",
+        "contorno": "#923811",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_46": {
+        "texto": "No",
+        "puntos": 39,
+        "color": "#fbfcff",
+        "contorno": "#3c515b",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_47": {
+        "texto": "No",
+        "puntos": 39,
+        "color": "#9198a0",
+        "contorno": "#475056",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_48": {
+        "texto": "Reforzar",
+        "puntos": 39,
+        "color": "#fff4e9",
+        "contorno": "#923811",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_49": {
+        "texto": "Reforzar",
+        "puntos": 39,
+        "color": "#fbfcff",
+        "contorno": "#3c515b",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_50": {
+        "texto": "Reforzar",
+        "puntos": 39,
+        "color": "#9198a0",
+        "contorno": "#475056",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_51": {
+        "texto": "Cambiar",
+        "puntos": 39,
+        "color": "#fff4e9",
+        "contorno": "#923811",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_52": {
+        "texto": "Cambiar",
+        "puntos": 39,
+        "color": "#fbfcff",
+        "contorno": "#3c515b",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_53": {
+        "texto": "Cambiar",
+        "puntos": 39,
+        "color": "#9198a0",
+        "contorno": "#475056",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_54": {
+        "texto": "Quitar",
+        "puntos": 39,
+        "color": "#fff4e9",
+        "contorno": "#923811",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_55": {
+        "texto": "Quitar",
+        "puntos": 39,
+        "color": "#fbfcff",
+        "contorno": "#3c515b",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_56": {
+        "texto": "Quitar",
+        "puntos": 39,
+        "color": "#9198a0",
+        "contorno": "#475056",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_58": {
+        "texto": "Continuar",
+        "puntos": 39,
+        "color": "#fff4e9",
+        "contorno": "#923811",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_59": {
+        "texto": "Continuar",
+        "puntos": 39,
+        "color": "#fbfcff",
+        "contorno": "#3c515b",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_60": {
+        "texto": "Continuar",
+        "puntos": 39,
+        "color": "#9198a0",
+        "contorno": "#475056",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_61": {
+        "texto": "Reintentar",
+        "puntos": 39,
+        "color": "#fff4e9",
+        "contorno": "#923811",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_62": {
+        "texto": "Reintentar",
+        "puntos": 39,
+        "color": "#fbfcff",
+        "contorno": "#3c515b",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_63": {
+        "texto": "Reintentar",
+        "puntos": 39,
+        "color": "#9198a0",
+        "contorno": "#475056",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_64": {
+        "texto": "Volver a la base",
+        "puntos": 25,
+        "color": "#fff4e9",
+        "contorno": "#923811",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_65": {
+        "texto": "Volver a la base",
+        "puntos": 25,
+        "color": "#fbfcff",
+        "contorno": "#3c515b",
+        "borde": 2,
+        "margen": 3
+      },
+      "NewCell_66": {
+        "texto": "Volver a la base",
+        "puntos": 25,
+        "color": "#9198a0",
+        "contorno": "#475056",
+        "borde": 2,
+        "margen": 3
+      }
+    }
+  },
+  "Azurlane/Content/Common/UI/Common/SS_common_parts_anm_01/T_common_parts_anm_01.uasset": {
+    "sprite": "Azurlane/Content/Common/UI/Common/SS_common_parts_anm_01/SS_common_parts_anm_01.uasset",
+    "rotulos": {
+      "NewCell_20": {
+        "texto": "¡EMERGENCIA!",
+        "puntos": 23,
+        "color": "#fff7f9",
+        "contorno": "#ff326e",
+        "borde": 2,
+        "margen": 2
+      },
+      "NewCell_7": {
+        "texto": "¡Buen hallazgo!",
+        "puntos": 27,
+        "color": "#fff7f9",
+        "contorno": "#f92669",
+        "borde": 2,
+        "margen": 3
+      }
+    }
+  },
+  "Azurlane/Content/World/Ss/map_parts_01/tex_map_parts_01.uasset": {
+    "sprite": "Azurlane/Content/World/Ss/map_parts_01/map_parts_01.uasset",
+    "rotulos": {
+      "NewCell": {
+        "texto": "COMBATE DE EVENTO",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          220,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_2": {
+        "texto": "EVENTO",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          135,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_4": {
+        "texto": "COMBATE",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          136,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_15": {
+        "texto": "COMBATE",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          136,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_39": {
+        "texto": "EVENTO",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          135,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_41": {
+        "texto": "COMBATE DE EVENTO",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          220,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_19": {
+        "texto": "COMBATE 1",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_20": {
+        "texto": "COMBATE 2",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_21": {
+        "texto": "COMBATE 3",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_22": {
+        "texto": "COMBATE 4",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_23": {
+        "texto": "COMBATE 5",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_24": {
+        "texto": "COMBATE 6",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_25": {
+        "texto": "COMBATE 7",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_26": {
+        "texto": "COMBATE 8",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_27": {
+        "texto": "COMBATE 9",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_28": {
+        "texto": "COMBATE 10",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_29": {
+        "texto": "COMBATE 11",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_30": {
+        "texto": "COMBATE 12",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_31": {
+        "texto": "COMBATE 13",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_32": {
+        "texto": "COMBATE 14",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_33": {
+        "texto": "COMBATE 15",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_34": {
+        "texto": "COMBATE 16",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_35": {
+        "texto": "COMBATE 17",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_36": {
+        "texto": "COMBATE 18",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_37": {
+        "texto": "COMBATE 19",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      },
+      "NewCell_38": {
+        "texto": "COMBATE 20",
+        "puntos": 22,
+        "banda": [
+          18,
+          23,
+          170,
+          47
+        ],
+        "umbral_alfa": 210,
+        "color": "#fffdf4",
+        "contorno": "#30343b",
+        "borde": 0,
+        "alineacion": "left",
+        "margen": 3
+      }
+    }
+  }
+}

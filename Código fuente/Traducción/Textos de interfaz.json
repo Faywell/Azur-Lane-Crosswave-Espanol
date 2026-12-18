@@ -1,0 +1,394 @@
+{
+  "Battle/UI/PhotoPauseMenu/Widget/WB_PhotoPause.uasset": {
+    "sha256": "833f7b0199e2a097b7bba262f11a2bae3955966bb7a2097d59af3fb3961b82f0",
+    "sha256_uexp": "509cc5cc355924b26abfc9f2fb2a26b540fbca7226cc0682e66ddf5e59c142b7",
+    "textos": {
+      "撮影を終了しますか？": "¿Quieres salir del modo foto?"
+    }
+  },
+  "Common/UI/Common/WB_Message.uasset": {
+    "sha256": "03e6487abb9b973c09734b17186e7713318b19be09c4d865ff12a6d19e503b68",
+    "sha256_uexp": "6f248255d6e62d80cb2d7077255982b48ba8e5f5f7e5c164faab070295ca5905",
+    "textos": {
+      "メッセージ": "Mensaje"
+    }
+  },
+  "Common/UI/Common/WB_SelectYesNo.uasset": {
+    "sha256": "9efca4d1c92fd721dd463b951f203f482ea8f2789c68359adc09ece387e09ebf",
+    "sha256_uexp": "f4dbd49a39fcd935c487309f0a2c9d2dd5ea7104122f52537756722468adfb80",
+    "textos": {
+      "よろしいですか？": "¿Confirmas la operación?"
+    }
+  },
+  "Event/Widget/WB_Event.uasset": {
+    "sha256": "c1e69bd9ef89d401482f857d5587028bd9e079535c7ab4120019421bc83bafea",
+    "sha256_uexp": "6a6942e14c8a0f2d69879e9f9ab80cba063a80f84c732a19b1ac32ba770c1b81",
+    "textos": {
+      "プリンス・オブ・ウェールズ": "Prince of Wales"
+    }
+  },
+  "Event/Widget/WB_EventBackLog.uasset": {
+    "sha256": "a58eaf035f8392dccc5b98510edf1fbbe8ad7f37e493a49c13eeee3c151e73b9",
+    "sha256_uexp": "be402e77d82f5bc66f631125293da9591bbac1158a9e736a995e33bb1d89298b",
+    "textos": {
+      "プリンス・オブ・ウェールズ": "Prince of Wales"
+    }
+  },
+  "Event/Widget/WB_EventBacklogItem.uasset": {
+    "sha256": "d237cfde1ae8a53ddaee46e991c3b3582d7babf55426354cb64692dc4cef0512",
+    "sha256_uexp": "b0d489ba5181dd512a5b2079af8b7e926ffafa62552a9b59f3aedcab3826bb18",
+    "textos": {
+      "プリンス・オブ・ウェールズ": "Prince of Wales"
+    }
+  },
+  "Main/Maps/EndrollMap.umap": {
+    "sha256": "45b2a33e91ac1746d6d4f1cf47fb7f840e6eb14408dc4f8edc50c7840e978fb9",
+    "sha256_uexp": "97674fcc07a35d5e87dab7e62932de1d20d06a9fb1cc3aad48889e3ccc32525c",
+    "textos": {
+      "Do you want to overwrite this saved data?": "¿Quieres sobrescribir esta partida guardada?"
+    }
+  },
+  "Main/Widget/WB_DlcDetail.uasset": {
+    "sha256": "aa9128462841ca18d9794ca29cdca692c1b78dfc6d0dcc0fe9e60b587e0cbaa5",
+    "sha256_uexp": "4ac3c7a7f14f1815f7890271c80dfa310663aeb38e5f80bab653eadbde206042",
+    "textos": {
+      "メッセージ": "Mensaje"
+    },
+    "cadenas_kismet": {
+      "不知火の秘蔵品放出セール": "Oferta de lanzamiento de los tesoros de Shiranui",
+      "以下のアイテムが追加されました\r\n・100mm二連装九八式高角砲改　・127mm連装両用砲MK12改\r\n・155mm三連装砲改　　　　　　・試製152mm三連装砲T0\r\n・試製203mm三連装砲T0　　　　・試作203mmSKC三連装砲T0\r\n・試製381mm三連装砲T0　　　　・試製410mm三連装砲T0\r\n・533mm五連装魚雷改　　　　　・610mm三連装魚雷改\r\n・533mm五連装磁気魚雷改\r\n・100mm連装高角砲T0　　　　　・連装ボフォース40mm機関砲STAAGT0\r\n・F4U(VF-17中隊)T0　　　　　 ・シーフューリー改\r\n・SBD(マクラスキー隊)T0　　　・ファイアフライ改\r\n・ファイアブランドT0　　　　 ・ソードフィッシュ(818中隊)T0\r\n・瑞雲改": "Se añadieron estos objetos:\r\n・Antiaéreo doble avanzado de 100 mm (tipo 98)   ・Cañón doble avanzado Mk 12 de 127 mm\r\n・Cañón triple avanzado de 155 mm                ・Cañón principal triple de 152 mm de prueba T0\r\n・Cañón principal triple de 203 mm de prueba T0  ・Prototipo de cañón triple SK C de 203 mm T0\r\n・Cañón triple de 381 mm de prueba T0            ・Cañón triple de 410 mm en montaje de prueba T0\r\n・Lanzatorpedos quíntuple avanzado de 533 mm     ・Lanzatorpedos triple avanzado de 610 mm\r\n・Lanzatorpedos magnético de 533 mm              ・Cañón doble de gran elevación de 100 mm T0\r\n・Cañón doble Bofors STAAG Mk II de 40 mm T0     ・F4U (escuadrón VF-17) T0\r\n・Hawker Sea Fury avanzado                       ・SBD Dauntless (División McClusky) T0\r\n・Fairey Firefly avanzado                        ・Blackburn Firebrand T0\r\n・Swordfish (escuadrón 818) T0                   ・Aichi E16A Zuiun avanzado"
+    }
+  },
+  "System/Battle/Pause/Widget/WB_BattlePause.uasset": {
+    "sha256": "17690b79ef16df224c5b4e2f2147585619b5c821b35b751b82607489c28c40b7",
+    "sha256_uexp": "cbb51ace344c0695cf49249c3baef791dabdcb9d2dbab242276e9f89c85205d2",
+    "textos": {
+      "ＰＡＵＳＥ": "PAUSA"
+    }
+  },
+  "System/Battle/Result/Widget/WB_BattleResult.uasset": {
+    "sha256": "16678a012950115184258f0e6d45bf74f8eaecc6afe25c74424b07cfad2c1e84",
+    "sha256_uexp": "01b125f2c7b8bbda42d63cde3d19e8bb5d5ccbe138de78bd44b3c6039e900207",
+    "textos": {
+      "120秒以内にクリア": "Termina en 120 segundos o menos",
+      "バトルクリア": "Completa la batalla",
+      "一人も戦闘不能にならない": "Termina sin ninguna baja"
+    }
+  },
+  "System/Menu/Dockyard/Widget/WB_Dockyard.uasset": {
+    "sha256": "2a629bf6804f23de88332dec157d4c4bdd99747a735218cf72145f39e14e748a",
+    "sha256_uexp": "8040b5355cc5db4ab5dda2fbf055c7d24257c8c7150f9f43f4d8c9f12fdcfba6",
+    "textos": {
+      "エンタープライズ": "Enterprise",
+      "デフォルト": "Predeterminado"
+    }
+  },
+  "System/Menu/Formation/Widget/WB_Formation.uasset": {
+    "sha256": "2ef5f4db88048f1c3102fea8971c0047645531f6ae43b8d2456e42d98aa4e3bb",
+    "sha256_uexp": "da520f44cb913445e5b67e5907053bf2cd493f985f92487568fbbf1e294fa3bd",
+    "textos": {
+      "対　空": "Antiaéreo",
+      "火　力": "Potencia de fuego",
+      "耐　久": "Durabilidad",
+      "耐久": "Durabilidad",
+      "航　空": "Aviación",
+      "装　填": "Recarga",
+      "雷　装": "Torpedos"
+    }
+  },
+  "System/Menu/Formation/Widget/WB_FormationStatus.uasset": {
+    "sha256": "70296cad86f867914d72d46d0888d3d394d58f5729127263f29e394aca76c339",
+    "sha256_uexp": "ca517334a5caed72f32853266c579b94486cdb8fdc1a7fb7a480cb1795955cab",
+    "textos": {
+      "対　空": "Antiaéreo",
+      "火　力": "Potencia de fuego",
+      "耐　久": "Durabilidad",
+      "航　空": "Aviación",
+      "装　填": "Recarga",
+      "雷　装": "Torpedos"
+    }
+  },
+  "System/Menu/Formation/Widget/WB_FormationTotalParam.uasset": {
+    "sha256": "61ae7c9d4f3e7c6ae40206f633e7c570fe2a50636a8b6a76b3f791ab9c942241",
+    "sha256_uexp": "8a8bdfd45dede02516eeeef60a5042a20b2892ff1c059cd8f617d0ae5d6b5158",
+    "textos": {
+      "耐久": "Durabilidad"
+    }
+  },
+  "System/Menu/Formation/Widget/WB_FormationTotalPower.uasset": {
+    "sha256": "973945e0d1d7f53691fcf1ef63be5ac16b631b797a4047cb3b2838e995ad0552",
+    "sha256_uexp": "2dee761d6994270c6d45e47e9451d28389895f0a1d5a59d966396572cc7ec505",
+    "textos": {
+      "耐久": "Durabilidad"
+    }
+  },
+  "System/Menu/Shop/Widget/WB_AkashiShop.uasset": {
+    "sha256": "924575d16246ed4a7b9031a7ed73baafd9b992427be7842fc4f7829ae935e994",
+    "sha256_uexp": "4ff9e4fb54692595fe2cc16a416a77ef1ea05498f51c1b89ce55c16fbe66041f",
+    "textos": {
+      "必要素材": "Materiales necesarios",
+      "必要資金": "Fondos necesarios",
+      "装填速度": "Velocidad de recarga"
+    }
+  },
+  "System/Menu/Shop/Widget/WB_Shop.uasset": {
+    "sha256": "d018faa530a6f14ff8cbe00157d8b10d547d9693201c5b2a0ce8b75fd8fc79ee",
+    "sha256_uexp": "fa57ff293d419b56e4cd1be94db3513be9dead366cf069b0cbba3c473e68898c",
+    "textos": {
+      "装填速度": "Velocidad de recarga"
+    }
+  },
+  "System/Menu/Shop/Widget/WB_ShopCheck.uasset": {
+    "sha256": "415da38d20f53377924f5ea72fb67faa230669b05a69722ad8976d6f6b753ee7",
+    "sha256_uexp": "7687414a35ae8f5048e834d195fe9039c35eb0c3dd595d05c5f6f38d2d31581d",
+    "textos": {
+      "いくつ購入しますか？": "¿Cuántas unidades quieres comprar?"
+    }
+  },
+  "System/Menu/Status/Widget/WB_ArmyParam.uasset": {
+    "sha256": "c486e3a1fb68f07b160581a115ff3b2358aea22a2788cfe0b62283354ee7dd67",
+    "sha256_uexp": "33ae8f3a7ba453fb657646ec3f9a8c4160282b165612a56baec6c559729c465d",
+    "textos": {
+      "装填速度": "Velocidad de recarga"
+    }
+  },
+  "System/Menu/Status/Widget/WB_EquipDetail.uasset": {
+    "sha256": "29073f535df088a818c87adb5f48f6aa6ada93428e771b57ce12511948bc3aa2",
+    "sha256_uexp": "d135f3077813b9b65905a1072fdf43c437fc0aea62f3e42694d4a2f5f51074fd",
+    "textos": {
+      "装填速度": "Velocidad de recarga"
+    }
+  },
+  "System/Menu/Status/Widget/WB_NecessaryMaterial.uasset": {
+    "sha256": "2a13e25db9a0a9ef53f97ee32b4f935d8c2fdcafdda5910d6fe56a763efb2253",
+    "sha256_uexp": "8ef1224c7caa409eaeead7f42ed35d9403de797b7d933bece12d434eb1190626",
+    "textos": {
+      "必要素材": "Materiales necesarios",
+      "必要資金": "Fondos necesarios"
+    }
+  },
+  "System/Menu/Status/Widget/WB_Status.uasset": {
+    "sha256": "d94eec6ec2ba7cf7d2272f820e8ae966252d0c83f0c38eb0d2703cddae22dd09",
+    "sha256_uexp": "abf0a29af38e6c675f7b8401fe886495ae9aad9703114ffa6a621575166acccf",
+    "textos": {
+      "Cognitive\r\nAwakening": "Despertar\r\ncognitivo",
+      "Pledge": "Juramento",
+      "スキル": "Habilidades",
+      "耐久": "Durabilidad",
+      "装備": "Equipo"
+    }
+  },
+  "System/Menu/Status/Widget/WB_StatusAttr.uasset": {
+    "sha256": "c31ccb276b2d00171f44723790d03fc583753da4abb85f442f47eb3a33a05621",
+    "sha256_uexp": "0e9e40d274b0da7675fe9e8f76236017fc3cca3530d1e7dcb5ed83753c672f44",
+    "textos": {
+      "Cognitive\r\nAwakening": "Despertar\r\ncognitivo",
+      "Pledge": "Juramento",
+      "耐久": "Durabilidad"
+    }
+  },
+  "System/Menu/Status/Widget/WB_StatusParam.uasset": {
+    "sha256": "5f760839490938eb97d8ab2024f0821c86bb0274ecea62910d2c5200760e657f",
+    "sha256_uexp": "9de8a19ccd7d78d23ea045ea67c721fb75693c6becc8e61fad6cff7efeb35bc6",
+    "textos": {
+      "耐久": "Durabilidad"
+    }
+  },
+  "System/Menu/SubMenu/Widget/WB_ShopListNode.uasset": {
+    "sha256": "261e0210715e6525beef9c2cf0316cc6bf3ebc6296767bd577fc5d7ddd7c787a",
+    "sha256_uexp": "29c8c70c38d126a502e01e09a162937507838b039491906ba48ef5552a552436",
+    "textos": {
+      "不知火": "Shiranui"
+    }
+  },
+  "System/Menu/SubMenu/Widget/WB_ShopModeListNode.uasset": {
+    "sha256": "788dcbbf41cc05f36d68d5da8492052681cb45965b2c0df13d66be867873434a",
+    "sha256_uexp": "ac1ace646eb78be381ac9fe279e07ff440d257d5faa9f86a2ebce68720422520",
+    "textos": {
+      "購入": "Comprar"
+    }
+  },
+  "System/Menu/System/Maps/SaveLoadMap.umap": {
+    "sha256": "82c0eec88fb2ee4bd9ff3b8a4fdd17c5ad9a9fc667ea16dcea3f11161d6bd6c4",
+    "sha256_uexp": "c0265b1f723451187f23ddf738698b4aa6004f4c82501dcc2b8d8d7c3548342f",
+    "textos": {
+      "Do you want to overwrite this saved data?": "¿Quieres sobrescribir esta partida guardada?"
+    }
+  },
+  "System/Option/KeyConfigWidget.uasset": {
+    "sha256": "eae3a230543bdb8a5ad4c534a40db3344d9ca79755f8d3260fbd3b7188ab3699",
+    "sha256_uexp": "14ec4b5d210d54bfd703ad3e224c6bac9fb36efc28ac6e0b01305cf7751673b0",
+    "textos": {
+      "Please enter the button you wish to assign": "Pulsa el botón o la tecla que quieras asignar"
+    },
+    "kismet": {
+      "Would you like to apply the changes?": "¿Quieres aplicar los cambios?"
+    }
+  },
+  "System/Option/WB_GraphicConfig.uasset": {
+    "sha256": "e9bba8ef9b4e9f9cd6b802c22c1df1a62107ee4d8fe47a91c63e8b18755e6be4",
+    "sha256_uexp": "3522893277413cf913e0831b9e529f80312ff49673ed805e2cd554d839e29173",
+    "textos": {
+      "Resolution": "Resolución"
+    },
+    "kismet": {
+      "Graphics Config": "Ajustes gráficos",
+      "Resolution": "Resolución",
+      "Fullscreen mode cannot be selected for 21:9 ultrawide displays.": "La pantalla completa no está disponible con una relación de aspecto de 21:9.",
+      "Display Mode": "Modo de imagen",
+      "Window": "Ventana",
+      "FullScreen": "Completa",
+      "Borderless": "Sin bordes",
+      "Battle Subtitles": "Subt. combate",
+      "OFF": "NO",
+      "ON": "SÍ",
+      "VSync": "Sincronía V"
+    }
+  },
+  "System/Option/WB_GraphicConfig1.uasset": {
+    "sha256": "761eec4bb70606ca4ca8703442b1f2b83f5d3de2af459602e56ce1f47f829931",
+    "sha256_uexp": "3b6b73e5c096c18b1f84a35f48da31f08f5244e5e9661caed5e434a8ddf702c5",
+    "textos": {
+      "Resolution": "Resolución"
+    },
+    "kismet": {
+      "Graphics Config": "Ajustes gráficos",
+      "Resolution": "Resolución",
+      "Fullscreen mode cannot be selected for 21:9 ultrawide displays.": "La pantalla completa no está disponible con una relación de aspecto de 21:9.",
+      "Display Mode": "Modo de imagen",
+      "Window": "Ventana",
+      "FullScreen": "Completa",
+      "Borderless": "Sin bordes",
+      "Battle Subtitles": "Subt. combate",
+      "OFF": "NO",
+      "ON": "SÍ"
+    }
+  },
+  "System/Option/WB_Option.uasset": {
+    "sha256": "fe3693e6be85b3254c8d9ed7f75541a3b634971167c670ec39f8b0608eb38678",
+    "sha256_uexp": "3ef23783aef8672e41d950f1a503530b8a3fd0cf0b0c9e43b07fff718e6c1ef8",
+    "textos": {
+      "Gamepad": "Mando",
+      "Keyboard": "Teclado",
+      "Please enter the button you wish to assign": "Pulsa el botón o la tecla que quieras asignar"
+    },
+    "kismet": {
+      "Key Config": "Controles",
+      "Vibration Setting": "Vibración",
+      "Camera Speed": "Vel. de cámara",
+      "Graphics": "Gráficos",
+      "Settings": "Ajustes"
+    }
+  },
+  "System/Save/SaveLoadList.uasset": {
+    "sha256": "efeb7cb3886ab2206d26e83fe2d1bf6a228e950dafc8faf3ca0e9f39f2a9a2e2",
+    "sha256_uexp": "7cb6f85248138fc1c0dc01f995eb601f2ca8fb6ea91d7f6e212f6d741a4bbc7e",
+    "textos": {
+      "Save Data": "Partidas guardadas"
+    }
+  },
+  "System/Tutorial/WB_TutorialWindow.uasset": {
+    "sha256": "3d18d1373e8a58a1ff167bd140410cccd72e6fbb6827fc92bee1e0a22c9e9270",
+    "sha256_uexp": "920138c5178c6d84b76c9054a99fbde772d08a64655a42c4076b2c8489c9e908",
+    "textos": {
+      "Close": "Cerrar"
+    }
+  },
+  "System/Option/KeyConfigItem.uasset": {
+    "sha256": "e2d94f4f06f6f7fec08714af3143cda263948094510d9f8229b09ac4d0f450b2",
+    "sha256_uexp": "b1fad41ab4755eb39fc3c4835a46d3ecf68eba762c508e3baa88c96eb12a1922",
+    "textos": {},
+    "kismet": {
+      "Down": "Abajo",
+      "Invalid": "No válido",
+      "L Stick Down": "Palanca izq. abajo",
+      "L Stick Left": "Palanca izq. a la izq.",
+      "L Stick Right": "Palanca izq. a la der.",
+      "L Stick Up": "Palanca izq. arriba",
+      "Left": "Izquierda",
+      "R Stick Down": "Palanca der. abajo",
+      "R Stick Left": "Palanca der. a la izq.",
+      "R Stick Right": "Palanca der. a la der.",
+      "R Stick Up": "Palanca der. arriba",
+      "RB / Equipment 1": "RB / Equipo 1",
+      "Right": "Derecha",
+      "RT / Equipment 2": "RT / Equipo 2",
+      "Select": "Seleccionar",
+      "Start": "Inicio",
+      "Start / Menu": "Inicio / Menú",
+      "This key is already assigned.\r\nAre you sure you want to continue?": "Esta tecla ya está asignada.\r\n¿Quieres continuar?",
+      "Up": "Arriba",
+      "X / Use skill": "X / Usar habilidad",
+      "Y / Manual aim": "Y / Apuntado manual"
+    },
+    "cadenas_kismet": {
+      "Lock-on attack": "Ataque con blanco fijado"
+    }
+  },
+  "System/Option/KeyConfigItemConfirm.uasset": {
+    "sha256": "ca64b1f0814cfe9817be9bb6624a8c41ca2d0b1c025a743fe5025e8b37a8a0b0",
+    "sha256_uexp": "fce464bb346cf7f1b261079e74cfec5374124fe99571c52b1bf41a6cf0de6b03",
+    "textos": {},
+    "kismet": {
+      "A Button": "Botón A",
+      "B Button": "Botón B",
+      "Confirm Button": "Botón de confirmación"
+    }
+  },
+  "System/Title/WB_Title.uasset": {
+    "sha256": "b214efb5f11f1e00cb065d9fc9071cc0cec70cac1428d68b57ada9b573007520",
+    "sha256_uexp": "4152bbd68926a3a60028dcebd7ae9c1c4780fa97efb41b170bf90fc58947bcb1",
+    "textos": {},
+    "kismet": {
+      "Quit the game ?\r\nGame progress will be lost \r\nif you have not saved your game.": "¿Salir del juego?\r\nPerderás el progreso\r\nsi aún no guardaste la partida."
+    }
+  },
+  "System/Menu/Status/Widget/WB_StatusExp.uasset": {
+    "sha256": "2a253a016e210384d6caca59a4d801aab85d75ed3277212d03a942dbef5e9507",
+    "sha256_uexp": "62f9067544c0bdc7eac0a9c9c678231045e3c4c0c6e85f5aec22a6254481c077",
+    "textos": {},
+    "kismet": {
+      "Max": "Máx."
+    }
+  },
+  "Main/Maps/GameStartMap.umap": {
+    "sha256": "16f54e6a1f2cf1931dedfdacbb19b79a70299d7bae69861a41bf8cb762863efb",
+    "sha256_uexp": "d8b7f0519a76d754efb13436cca45f2d8b01f18f6be98d540a73ab23e9102c43",
+    "textos": {},
+    "cadenas_kismet": {
+      "You cannot use this save data in this state.\r\nIn order to use this save data, please download\r\nand reinstall the Additional Content once more.": "No puedes usar esta partida en su estado actual.\r\nVuelve a descargar e instalar el contenido adicional\r\npara poder cargarla.",
+      "The Additional Content [%0] could not be found.": "No se ha encontrado el contenido adicional [%0].",
+      "The Additional Content [%0] is now available.": "Ya puedes usar el contenido adicional [%0].",
+      "Taihou Episode": "Episodio de Taihou",
+      "Roon Episode": "Episodio de Roon",
+      "Formidable Episode": "Episodio de Formidable",
+      "Le Malin Episode": "Episodio de Le Malin",
+      "Sirius Episode": "Episodio de Sirius",
+      "Operation EXP Boost": "Evento de EXP extra",
+      "Shiranui's Prized Goods Release Sale": "Oferta de lanzamiento de los tesoros de Shiranui",
+      "The following has been added:\r\n・Story Mode Chapter 7 (Selectable from Main Menu after clearing Prologue)\r\n・Character: Taihou (When using, please add manually to fleet in the Formation Screen)\r\n・Full-time Support characters:\r\n    Saint Louis\r\n    Dunkerque\r\n    Jean Bart": "Se añadió el siguiente contenido:\r\n・Capítulo 7 de Historia. Disponible en el menú\r\n  principal tras completar el prólogo.\r\n・Taihou. Añádela a la flota desde Formación\r\n  para jugar con ella.\r\n・Personajes exclusivos de apoyo:\r\n  Saint Louis, Dunkerque, Jean Bart.",
+      "The following has been added:\r\n・Story Mode Chapter 8 (Selectable from Main Menu after clearing Prologue)\r\n・Character: Formidable (When using, please add manually to fleet in the Formation Screen)\r\n・Full-time Support characters:\r\n    Warspite\r\n    HMS Neptune\r\n    Zara": "Se añadió el siguiente contenido:\r\n・Capítulo 8 de Historia. Disponible en el menú\r\n  principal tras completar el prólogo.\r\n・Formidable. Añádela a la flota desde Formación\r\n  para jugar con ella.\r\n・Personajes exclusivos de apoyo:\r\n  Warspite, HMS Neptune, Zara.",
+      "The following has been added:\r\n・Story Mode Chapter 9 (Selectable from Main Menu after clearing Prologue)\r\n・Character: Roon (When using, please add manually to fleet in the Formation Screen)\r\n・Full-time Support characters:\r\n    Graf Zeppelin\r\n    Deutschland\r\n    Admiral Graf Spee": "Se añadió el siguiente contenido:\r\n・Capítulo 9 de Historia. Disponible en el menú\r\n  principal tras completar el prólogo.\r\n・Roon. Añádela a la flota desde Formación\r\n  para jugar con ella.\r\n・Personajes exclusivos de apoyo:\r\n  Graf Zeppelin, Deutschland, Admiral Graf Spee.",
+      "The following has been added:\r\n・Story Mode Chapter 10 (Selectable from Main Menu after clearing Prologue)\r\n・Character: Le Malin (When using, please add manually to fleet in the Formation Screen.)\r\n・Full-time Support characters:\r\n    Essex\r\n    Baltimore\r\n    Centaur": "Se añadió el siguiente contenido:\r\n・Capítulo 10 de Historia. Disponible en el menú\r\n  principal tras completar el prólogo.\r\n・Le Malin. Añádela a la flota desde Formación\r\n  para jugar con ella.\r\n・Personajes exclusivos de apoyo:\r\n  Essex, Baltimore, Centaur.",
+      "The following has been added:\r\n・Story Mode Chapter 11 (Selectable from Main Menu after clearing Prologue)\r\n・Character: Sirius (When using, please add manually to fleet in the Formation Screen)\r\n・Full-time Support characters:\r\n    London\r\n    Alabama\r\n    Azuma": "Se añadió el siguiente contenido:\r\n・Capítulo 11 de Historia. Disponible en el menú\r\n  principal tras completar el prólogo.\r\n・Sirius. Añádela a la flota desde Formación\r\n  para jugar con ella.\r\n・Personajes exclusivos de apoyo:\r\n  London, Alabama, Azuma.",
+      "The following has been added:\r\n・Character: Neptune\r\n   (In order to use, please manually add to fleet in Organization screen.)\r\n・Episode EX": "Se añadió el siguiente contenido:\r\n・Neptune. Añádela a la flota desde Formación\r\n  para jugar con ella.\r\n・Episodio EX",
+      "The following item has been added:\r\n・Leader Training Manual": "Se añadió el Manual de formación de líderes.",
+      "The following items have been added:\r\n・Twin 100mm (Type 98) Advanced AA Gun           ・Twin 127mm MK12 Advanced Dual Gun\r\n・Triple 155mm Advanced Mounted Gun              ・Sample Triple 152mm Main Gun T0\r\n・Sample Triple 203mm Main Gun T0                ・Sample Triple 150mm Main Gun (SK C/25) T0\r\n・Sample 381mm Mounted Gun T0                    ・Sample Triple 410mm Mounted Gun T0\r\n・533mm Quintuple Advanced Homing Torpedo Mount  ・610mm Triple Advanced Torpedo Mount\r\n・533mm Quintuple Advanced Torpedo Mount         ・Twin 40mm Bofors STAAG Mk II T0\r\n・Twin 100mm High-Angle (Type 98) T0             ・Advanced Hawker Sea Fury\r\n・F4U（VF-17 “Pirate” Squad）T0                ・Advanced Fairey Firefly\r\n・SBD Dauntless (McClusky Division) T0           ・Swordfish (818 Squad) T0\r\n・ Advanced Blackburn Firebrand                  ・Advanced Aichi E16A Zuiun": "Se añadieron estos objetos:\r\n・Antiaéreo doble avanzado de 100 mm (tipo 98)   ・Cañón doble avanzado Mk 12 de 127 mm\r\n・Cañón triple avanzado de 155 mm                ・Cañón principal triple de 152 mm de prueba T0\r\n・Cañón principal triple de 203 mm de prueba T0  ・Cañón triple de 150 mm SK C/25 de prueba T0\r\n・Cañón de 381 mm en montaje de prueba T0        ・Cañón triple de 410 mm en montaje de prueba T0\r\n・Lanzatorpedos quíntuple guiado de 533 mm       ・Lanzatorpedos triple avanzado de 610 mm\r\n・Lanzatorpedos quíntuple avanzado de 533 mm     ・Cañón doble Bofors STAAG Mk II de 40 mm T0\r\n・Cañón doble de gran elevación de 100 mm T0     ・Hawker Sea Fury avanzado\r\n・F4U (escuadrón VF-17 «Piratas») T0             ・Fairey Firefly avanzado\r\n・SBD Dauntless (División McClusky) T0           ・Swordfish (escuadrón 818) T0\r\n・Blackburn Firebrand avanzado                   ・Aichi E16A Zuiun avanzado"
+    }
+  },
+  "System/Menu/SubMenu/Maps/SubMenuMap.umap": {
+    "sha256": "d66dad3a40c411eaf5a5d48c24db01c20370911de242bd56de9afae3b571fb3f",
+    "sha256_uexp": "c86a1bbf68744153b5dbb692f22d7fd3a2fb24be72931aa6c326028e3aba7e9b",
+    "textos": {},
+    "kismet": {
+      "Quit the game ?\r\nGame progress will be lost \r\nif you have not saved your game.": "¿Salir del juego?\r\nPerderás el progreso\r\nsi aún no guardaste la partida."
+    }
+  },
+  "Photo/Maps/PhotoSequenceMap.umap": {
+    "sha256": "e3c68bc48d566264caba4ee3d6b9273608fb7d587b9ed9599f1a4fc483de3fef",
+    "sha256_uexp": "58da0cbbae882ce9a6bf3d1f52502b5a0bc3f69d18c8b2aa73e59bbc61838892",
+    "textos": {
+      "終了": "Salir"
+    }
+  }
+}

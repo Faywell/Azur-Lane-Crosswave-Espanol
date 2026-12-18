@@ -1,0 +1,1549 @@
+{
+  "AZLN_CW_ED": {
+    "bytes": 240364467,
+    "sha256": "d137fe73281ae0478de275cf4a3e6d93c5530b1c422d182898483d6f58c0ac8a",
+    "velocidad": 140.75,
+    "creditos": [
+      {
+        "origen": "STAFF",
+        "texto": "EQUIPO",
+        "x": 194,
+        "y": 1930.83,
+        "ancho": 94,
+        "alto": 24.67
+      },
+      {
+        "origen": "Cast",
+        "texto": "Reparto",
+        "x": 194,
+        "y": 2000.9,
+        "ancho": 66.67,
+        "alto": 24.67
+      },
+      {
+        "origen": "Sound Production",
+        "texto": "Producción de sonido",
+        "x": 194,
+        "y": 4131.83,
+        "ancho": 264.67,
+        "alto": 24.67
+      },
+      {
+        "origen": "Recording Director",
+        "texto": "Dirección de grabación",
+        "x": 212.67,
+        "y": 4270.97,
+        "ancho": 212,
+        "alto": 23.33
+      },
+      {
+        "origen": "Recording Engineers",
+        "texto": "Ingeniería de grabación",
+        "x": 212.67,
+        "y": 4339.17,
+        "ancho": 230.67,
+        "alto": 24
+      },
+      {
+        "origen": "Recording Studio",
+        "texto": "Estudio de grabación",
+        "x": 212.67,
+        "y": 4475.9,
+        "ancho": 192,
+        "alto": 24
+      },
+      {
+        "origen": "Support",
+        "texto": "Apoyo",
+        "x": 212,
+        "y": 4612.5,
+        "ancho": 88.67,
+        "alto": 24
+      },
+      {
+        "origen": "In Cooperation With",
+        "texto": "Con la colaboración de",
+        "x": 212.67,
+        "y": 4681.1,
+        "ancho": 223,
+        "alto": 24
+      },
+      {
+        "origen": "Supervision",
+        "texto": "Supervisión",
+        "x": 194,
+        "y": 5445.17,
+        "ancho": 172.67,
+        "alto": 29.33
+      },
+      {
+        "origen": "Opening Theme",
+        "texto": "Tema de apertura",
+        "x": 194.67,
+        "y": 5835.9,
+        "ancho": 229.33,
+        "alto": 30
+      },
+      {
+        "origen": "Producer: Frontier Works Inc.",
+        "texto": "Producción: Frontier Works Inc.",
+        "x": 212.67,
+        "y": 5976.03,
+        "ancho": 334,
+        "alto": 19.67
+      },
+      {
+        "origen": "Song: Shimakaze (CV: Saori Hayami)",
+        "texto": "Voz: Shimakaze (Saori Hayami)",
+        "x": 212,
+        "y": 6007.17,
+        "ancho": 417.33,
+        "alto": 26.67
+      },
+      {
+        "origen": "Lyrics/Composition/Arrangement: Chihiro Tamaki",
+        "texto": "Letra, composición y arreglos: Chihiro Tamaki",
+        "x": 212.67,
+        "y": 6042.1,
+        "ancho": 551.33,
+        "alto": 26
+      },
+      {
+        "origen": "Sound Product Management: Takeshi Yamaki (M-style)",
+        "texto": "Gestión de sonido: Takeshi Yamaki (M-style)",
+        "x": 212,
+        "y": 6076.3,
+        "ancho": 615.67,
+        "alto": 25.67
+      },
+      {
+        "origen": "Manager: Shigeru Koitabashi",
+        "texto": "Representación: Shigeru Koitabashi",
+        "x": 212.67,
+        "y": 6146.83,
+        "ancho": 323.33,
+        "alto": 23.67
+      },
+      {
+        "origen": "Ending Theme",
+        "texto": "Tema de cierre",
+        "x": 194,
+        "y": 6259.63,
+        "ancho": 206,
+        "alto": 29.33
+      },
+      {
+        "origen": "Producer: COMPILE HEART",
+        "texto": "Producción: COMPILE HEART",
+        "x": 212.67,
+        "y": 6399.57,
+        "ancho": 313.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Song: Suruga (CV: Aya Endo)",
+        "texto": "Voz: Suruga (Aya Endo)",
+        "x": 212,
+        "y": 6430.5,
+        "ancho": 334.33,
+        "alto": 28
+      },
+      {
+        "origen": "Composition/Arrangement: Kenji Kaneko",
+        "texto": "Composición y arreglos: Kenji Kaneko",
+        "x": 211.67,
+        "y": 6465.77,
+        "ancho": 457.67,
+        "alto": 26
+      },
+      {
+        "origen": "Lyrics: Kazumichi Murase",
+        "texto": "Letra: Kazumichi Murase",
+        "x": 212.67,
+        "y": 6502.3,
+        "ancho": 286,
+        "alto": 23.33
+      },
+      {
+        "origen": "New BGM / Sound Production",
+        "texto": "Música nueva y producción de sonido",
+        "x": 193.33,
+        "y": 6613.57,
+        "ancho": 442,
+        "alto": 28.67
+      },
+      {
+        "origen": "BGM Provided By",
+        "texto": "Música facilitada por",
+        "x": 195.33,
+        "y": 6868.5,
+        "ancho": 260.67,
+        "alto": 30
+      },
+      {
+        "origen": "New Illustration Works",
+        "texto": "Nuevas ilustraciones",
+        "x": 194,
+        "y": 7122.83,
+        "ancho": 337.33,
+        "alto": 25.33
+      },
+      {
+        "origen": "Movie Production / 2DBG Design",
+        "texto": "Producción de video y diseño de fondos 2D",
+        "x": 194,
+        "y": 7582.23,
+        "ancho": 490.67,
+        "alto": 32.33
+      },
+      {
+        "origen": "Movie Designers",
+        "texto": "Diseño de video",
+        "x": 212.67,
+        "y": 7724.97,
+        "ancho": 186,
+        "alto": 24
+      },
+      {
+        "origen": "BG Designers",
+        "texto": "Diseño de fondos",
+        "x": 212.67,
+        "y": 7861.9,
+        "ancho": 152.67,
+        "alto": 23.67
+      },
+      {
+        "origen": "Sponsorship",
+        "texto": "Patrocinio",
+        "x": 194,
+        "y": 8009.37,
+        "ancho": 184,
+        "alto": 30
+      },
+      {
+        "origen": "Main Development",
+        "texto": "Desarrollo principal",
+        "x": 194,
+        "y": 8435.57,
+        "ancho": 274,
+        "alto": 29
+      },
+      {
+        "origen": "Producer",
+        "texto": "Producción",
+        "x": 210.67,
+        "y": 8574.9,
+        "ancho": 101.33,
+        "alto": 19.67
+      },
+      {
+        "origen": "Assistant Producer / Scenario Writer",
+        "texto": "Asistencia de producción y guion",
+        "x": 208.67,
+        "y": 8640.9,
+        "ancho": 358,
+        "alto": 23.33
+      },
+      {
+        "origen": "Assistant Planners",
+        "texto": "Asistencia de planificación",
+        "x": 209,
+        "y": 8712.1,
+        "ancho": 209.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "2D Designers",
+        "texto": "Diseño 2D",
+        "x": 210,
+        "y": 8814.3,
+        "ancho": 152.67,
+        "alto": 24
+      },
+      {
+        "origen": "Ocean Designers",
+        "texto": "Diseño del océano",
+        "x": 210,
+        "y": 9259.1,
+        "ancho": 190.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "Producers",
+        "texto": "Producción",
+        "x": 214,
+        "y": 9429.43,
+        "ancho": 113.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Director",
+        "texto": "Dirección",
+        "x": 214.33,
+        "y": 9532.23,
+        "ancho": 90.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Assistant Director",
+        "texto": "Asistencia de dirección",
+        "x": 213,
+        "y": 9600.57,
+        "ancho": 157,
+        "alto": 19.67
+      },
+      {
+        "origen": "Planners",
+        "texto": "Planificación",
+        "x": 214,
+        "y": 9668.83,
+        "ancho": 96.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Programmers",
+        "texto": "Programación",
+        "x": 214.33,
+        "y": 9771.83,
+        "ancho": 148.33,
+        "alto": 23
+      },
+      {
+        "origen": "2D Designer",
+        "texto": "Diseño 2D",
+        "x": 213.67,
+        "y": 9908.43,
+        "ancho": 140.33,
+        "alto": 23.67
+      },
+      {
+        "origen": "3D Designers",
+        "texto": "Diseño 3D",
+        "x": 213.33,
+        "y": 9976.23,
+        "ancho": 152.67,
+        "alto": 24
+      },
+      {
+        "origen": "Support",
+        "texto": "Apoyo",
+        "x": 213.33,
+        "y": 10113.37,
+        "ancho": 88.67,
+        "alto": 23.67
+      },
+      {
+        "origen": "3D Design Assistance",
+        "texto": "Asistencia de diseño 3D",
+        "x": 194,
+        "y": 10261.83,
+        "ancho": 325.33,
+        "alto": 29.33
+      },
+      {
+        "origen": "Drafting",
+        "texto": "Dibujo técnico",
+        "x": 210,
+        "y": 10334.5,
+        "ancho": 87.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "3D Model Designer",
+        "texto": "Diseño de modelos 3D",
+        "x": 208.67,
+        "y": 10539.17,
+        "ancho": 218,
+        "alto": 23.33
+      },
+      {
+        "origen": "Test Motion Design",
+        "texto": "Diseño de animaciones de prueba",
+        "x": 208,
+        "y": 10608.03,
+        "ancho": 218,
+        "alto": 23.33
+      },
+      {
+        "origen": "3D Model Designers",
+        "texto": "Diseño de modelos 3D",
+        "x": 212,
+        "y": 10744.5,
+        "ancho": 229.33,
+        "alto": 23.67
+      },
+      {
+        "origen": "Motion Designers",
+        "texto": "Diseño de animación",
+        "x": 212.67,
+        "y": 10950.1,
+        "ancho": 196.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Managers",
+        "texto": "Gestión",
+        "x": 212,
+        "y": 11052.83,
+        "ancho": 109.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Total Coordinator",
+        "texto": "Coordinación general",
+        "x": 208,
+        "y": 11221.63,
+        "ancho": 197.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Design Director",
+        "texto": "Dirección de diseño",
+        "x": 209.67,
+        "y": 11290.43,
+        "ancho": 175.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "Lead 3D Designers",
+        "texto": "Diseño 3D principal",
+        "x": 209.33,
+        "y": 11358.5,
+        "ancho": 214,
+        "alto": 24
+      },
+      {
+        "origen": "3D Model Designers",
+        "texto": "Diseño de modelos 3D",
+        "x": 209.33,
+        "y": 11461.23,
+        "ancho": 229.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Motion Designers",
+        "texto": "Diseño de animación",
+        "x": 211.33,
+        "y": 11700.1,
+        "ancho": 196.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "Effect Artists",
+        "texto": "Arte de efectos",
+        "x": 211.33,
+        "y": 11905.5,
+        "ancho": 144.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Motion Designers",
+        "texto": "Diseño de animación",
+        "x": 210,
+        "y": 12073.5,
+        "ancho": 196.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "2D Design Assistance",
+        "texto": "Asistencia de diseño 2D",
+        "x": 193.33,
+        "y": 12219.63,
+        "ancho": 326,
+        "alto": 30
+      },
+      {
+        "origen": "Product",
+        "texto": "Producto",
+        "x": 212.67,
+        "y": 12360.9,
+        "ancho": 86.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Support",
+        "texto": "Apoyo",
+        "x": 212,
+        "y": 12429.1,
+        "ancho": 88,
+        "alto": 23.33
+      },
+      {
+        "origen": "Production Cooperation",
+        "texto": "Colaboración en la producción",
+        "x": 194.67,
+        "y": 12541.83,
+        "ancho": 353.33,
+        "alto": 29.33
+      },
+      {
+        "origen": "Sales",
+        "texto": "Ventas",
+        "x": 194,
+        "y": 12797.37,
+        "ancho": 78.67,
+        "alto": 24.33
+      },
+      {
+        "origen": "Marketing Manager",
+        "texto": "Dirección de mercadotecnia",
+        "x": 213.33,
+        "y": 12869.43,
+        "ancho": 218.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Sales Promotion",
+        "texto": "Promoción de ventas",
+        "x": 212.67,
+        "y": 12937.57,
+        "ancho": 182.67,
+        "alto": 20
+      },
+      {
+        "origen": "Public Relations",
+        "texto": "Relaciones públicas",
+        "x": 213,
+        "y": 13142.9,
+        "ancho": 178.33,
+        "alto": 19.67
+      },
+      {
+        "origen": "Web Design",
+        "texto": "Diseño web",
+        "x": 212,
+        "y": 13245.77,
+        "ancho": 133.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Print Design Execution",
+        "texto": "Diseño de material impreso",
+        "x": 213.33,
+        "y": 13314.17,
+        "ancho": 254,
+        "alto": 23.33
+      },
+      {
+        "origen": "Promotion Movie Designer",
+        "texto": "Diseño de videos promocionales",
+        "x": 213,
+        "y": 13382.43,
+        "ancho": 298.67,
+        "alto": 23.67
+      },
+      {
+        "origen": "Debug",
+        "texto": "Depuración",
+        "x": 194.67,
+        "y": 13632.5,
+        "ancho": 91.33,
+        "alto": 29.33
+      },
+      {
+        "origen": "Special Thanks",
+        "texto": "Agradecimientos especiales",
+        "x": 194,
+        "y": 13989.43,
+        "ancho": 223.33,
+        "alto": 29.33
+      },
+      {
+        "origen": "Executive Producers",
+        "texto": "Producción ejecutiva",
+        "x": 194,
+        "y": 14724.7,
+        "ancho": 302.67,
+        "alto": 25.33
+      },
+      {
+        "origen": "PC Version Staff Members",
+        "texto": "Equipo de la versión de PC",
+        "x": 193.67,
+        "y": 14980.57,
+        "ancho": 390.33,
+        "alto": 24.67
+      },
+      {
+        "origen": "Development Producer",
+        "texto": "Producción de desarrollo",
+        "x": 211.33,
+        "y": 15054.1,
+        "ancho": 256.67,
+        "alto": 23
+      },
+      {
+        "origen": "Development Director",
+        "texto": "Dirección de desarrollo",
+        "x": 211.33,
+        "y": 15121.37,
+        "ancho": 245.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Programmer",
+        "texto": "Programación",
+        "x": 211.33,
+        "y": 15188.1,
+        "ancho": 137,
+        "alto": 23.33
+      },
+      {
+        "origen": "Developers",
+        "texto": "Desarrolladores",
+        "x": 211.33,
+        "y": 15289.63,
+        "ancho": 124,
+        "alto": 23.33
+      },
+      {
+        "origen": "Chinese Language Localization",
+        "texto": "Localización al chino",
+        "x": 192.67,
+        "y": 15403.63,
+        "ancho": 458.67,
+        "alto": 30
+      },
+      {
+        "origen": "Localization Director",
+        "texto": "Dirección de localización",
+        "x": 211.33,
+        "y": 15543.57,
+        "ancho": 232,
+        "alto": 19.67
+      },
+      {
+        "origen": "Translator",
+        "texto": "Traducción",
+        "x": 209.33,
+        "y": 15610.97,
+        "ancho": 114,
+        "alto": 19.33
+      },
+      {
+        "origen": "Proofreader",
+        "texto": "Corrección",
+        "x": 211.33,
+        "y": 15678.77,
+        "ancho": 132.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Visual Art",
+        "texto": "Arte visual",
+        "x": 209.67,
+        "y": 15745.83,
+        "ancho": 109.67,
+        "alto": 20
+      },
+      {
+        "origen": "Quality Assurance Testers",
+        "texto": "Pruebas de control de calidad",
+        "x": 210.33,
+        "y": 15813.23,
+        "ancho": 293.33,
+        "alto": 24
+      },
+      {
+        "origen": "Localization Staff Members",
+        "texto": "Equipo de localización",
+        "x": 194,
+        "y": 15925.5,
+        "ancho": 403.33,
+        "alto": 25
+      },
+      {
+        "origen": "Executive Producer",
+        "texto": "Producción ejecutiva",
+        "x": 211.33,
+        "y": 16065.57,
+        "ancho": 216.67,
+        "alto": 19.67
+      },
+      {
+        "origen": "Executive Vice President",
+        "texto": "Vicepresidencia ejecutiva",
+        "x": 211.33,
+        "y": 16134.03,
+        "ancho": 277.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Producer",
+        "texto": "Producción",
+        "x": 211.33,
+        "y": 16202.1,
+        "ancho": 101.33,
+        "alto": 19
+      },
+      {
+        "origen": "PC Project Coordinators",
+        "texto": "Coordinación del proyecto de PC",
+        "x": 211.33,
+        "y": 16268.03,
+        "ancho": 274,
+        "alto": 24
+      },
+      {
+        "origen": "Translators",
+        "texto": "Traducción",
+        "x": 209.33,
+        "y": 16370.03,
+        "ancho": 126,
+        "alto": 19.33
+      },
+      {
+        "origen": "Editors",
+        "texto": "Edición",
+        "x": 211.33,
+        "y": 16473.5,
+        "ancho": 77.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Marketing Manager",
+        "texto": "Dirección de mercadotecnia",
+        "x": 211.33,
+        "y": 16575.23,
+        "ancho": 218.67,
+        "alto": 23.67
+      },
+      {
+        "origen": "PR/Marketing Coordinator",
+        "texto": "Coordinación de relaciones públicas y mercadotecnia",
+        "x": 211.33,
+        "y": 16640.57,
+        "ancho": 295.33,
+        "alto": 25.67
+      },
+      {
+        "origen": "Community Management/PR Assistant",
+        "texto": "Asistencia de comunidad y relaciones públicas",
+        "x": 210,
+        "y": 16708.9,
+        "ancho": 384,
+        "alto": 26
+      },
+      {
+        "origen": "Marketing Coordinator",
+        "texto": "Coordinación de mercadotecnia",
+        "x": 211.33,
+        "y": 16778.57,
+        "ancho": 254,
+        "alto": 23.67
+      },
+      {
+        "origen": "Art Director",
+        "texto": "Dirección de arte",
+        "x": 209.67,
+        "y": 16846.3,
+        "ancho": 134.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Graphic Designer",
+        "texto": "Diseño gráfico",
+        "x": 210.33,
+        "y": 16913.77,
+        "ancho": 195,
+        "alto": 23.67
+      },
+      {
+        "origen": "Web Design",
+        "texto": "Diseño web",
+        "x": 209.33,
+        "y": 16980.7,
+        "ancho": 133.33,
+        "alto": 24.67
+      },
+      {
+        "origen": "Quality Assurance Testers",
+        "texto": "Pruebas de control de calidad",
+        "x": 210.67,
+        "y": 17084.57,
+        "ancho": 293.33,
+        "alto": 23.67
+      },
+      {
+        "origen": "Producer",
+        "texto": "Producción",
+        "x": 211.33,
+        "y": 17290.03,
+        "ancho": 101.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Project Lead",
+        "texto": "Dirección del proyecto",
+        "x": 211.33,
+        "y": 17357.43,
+        "ancho": 139.33,
+        "alto": 23.67
+      },
+      {
+        "origen": "Special Thanks",
+        "texto": "Agradecimientos especiales",
+        "x": 210.67,
+        "y": 17425.1,
+        "ancho": 168.33,
+        "alto": 23
+      }
+    ]
+  },
+  "AZLN_CW_DLC_ED": {
+    "bytes": 238972345,
+    "sha256": "46c215647909aa329ef2f0acd33530bbd4d9199675ed0e3d497fc09dcd4f1d63",
+    "velocidad": 116.93333,
+    "creditos": [
+      {
+        "origen": "STAFF",
+        "texto": "EQUIPO",
+        "x": 194,
+        "y": 1818,
+        "ancho": 94,
+        "alto": 24
+      },
+      {
+        "origen": "Cast",
+        "texto": "Reparto",
+        "x": 194,
+        "y": 1890.67,
+        "ancho": 66.33,
+        "alto": 25
+      },
+      {
+        "origen": "(Taihou Episode)",
+        "texto": "(Episodio de Taihou)",
+        "x": 199.33,
+        "y": 1959,
+        "ancho": 244.67,
+        "alto": 32.33
+      },
+      {
+        "origen": "(Formidable Episodel",
+        "texto": "(Episodio de Formidable)",
+        "x": 199.33,
+        "y": 2441.27,
+        "ancho": 309.33,
+        "alto": 32
+      },
+      {
+        "origen": "(Roon Episodel",
+        "texto": "(Episodio de Roon)",
+        "x": 199.33,
+        "y": 2820.47,
+        "ancho": 224,
+        "alto": 32
+      },
+      {
+        "origen": "(Le Malin Episodel",
+        "texto": "(Episodio de Le Malin)",
+        "x": 199.33,
+        "y": 3096.33,
+        "ancho": 272,
+        "alto": 32.67
+      },
+      {
+        "origen": "(Sirius Episode)",
+        "texto": "(Episodio de Sirius)",
+        "x": 199.33,
+        "y": 3442.13,
+        "ancho": 231.33,
+        "alto": 32
+      },
+      {
+        "origen": "(Rivals)",
+        "texto": "(Rivales)",
+        "x": 199.33,
+        "y": 4242,
+        "ancho": 110.67,
+        "alto": 29.33
+      },
+      {
+        "origen": "Sound Production",
+        "texto": "Producción de sonido",
+        "x": 194,
+        "y": 4495.67,
+        "ancho": 264.67,
+        "alto": 25.33
+      },
+      {
+        "origen": "Recording Director",
+        "texto": "Dirección de grabación",
+        "x": 212.67,
+        "y": 4634.93,
+        "ancho": 212,
+        "alto": 23.33
+      },
+      {
+        "origen": "Recording Engineers",
+        "texto": "Ingeniería de grabación",
+        "x": 212.67,
+        "y": 4737.67,
+        "ancho": 230.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "Recording Studio",
+        "texto": "Estudio de grabación",
+        "x": 212.67,
+        "y": 4908.53,
+        "ancho": 192,
+        "alto": 23.33
+      },
+      {
+        "origen": "Support",
+        "texto": "Apoyo",
+        "x": 212,
+        "y": 5045.33,
+        "ancho": 88,
+        "alto": 23.33
+      },
+      {
+        "origen": "In Cooperation With",
+        "texto": "Con la colaboración de",
+        "x": 212.67,
+        "y": 5113.6,
+        "ancho": 223.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Supervision",
+        "texto": "Supervisión",
+        "x": 194,
+        "y": 5774.13,
+        "ancho": 172.67,
+        "alto": 29.33
+      },
+      {
+        "origen": "Opening Theme",
+        "texto": "Tema de apertura",
+        "x": 194.67,
+        "y": 6164.6,
+        "ancho": 229.33,
+        "alto": 30
+      },
+      {
+        "origen": "Producer: Frontier Works Inc.",
+        "texto": "Producción: Frontier Works Inc.",
+        "x": 212.67,
+        "y": 6304.53,
+        "ancho": 334,
+        "alto": 19.33
+      },
+      {
+        "origen": "Song: Shimakaze (CV: Saori Hayami)",
+        "texto": "Voz: Shimakaze (Saori Hayami)",
+        "x": 212,
+        "y": 6335.67,
+        "ancho": 417.33,
+        "alto": 26.67
+      },
+      {
+        "origen": "Lyrics/Composition/Arrangement: Chihiro Tamaki",
+        "texto": "Letra, composición y arreglos: Chihiro Tamaki",
+        "x": 212.67,
+        "y": 6370.47,
+        "ancho": 551.33,
+        "alto": 26
+      },
+      {
+        "origen": "Sound Product Management: Takeshi Yamaki (M-style)",
+        "texto": "Gestión de sonido: Takeshi Yamaki (M-style)",
+        "x": 212,
+        "y": 6404.47,
+        "ancho": 616,
+        "alto": 26
+      },
+      {
+        "origen": "Manager: Shigeru Koitabashi",
+        "texto": "Representación: Shigeru Koitabashi",
+        "x": 212.67,
+        "y": 6475.33,
+        "ancho": 323.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Ending Theme",
+        "texto": "Tema de cierre",
+        "x": 194,
+        "y": 6588.33,
+        "ancho": 206,
+        "alto": 29.33
+      },
+      {
+        "origen": "Producer: COMPILE HEART",
+        "texto": "Producción: COMPILE HEART",
+        "x": 212.67,
+        "y": 6727.73,
+        "ancho": 313.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Song: Suruga (CV: Aya Endo)",
+        "texto": "Voz: Suruga (Aya Endo)",
+        "x": 212,
+        "y": 6759.07,
+        "ancho": 334.67,
+        "alto": 26.67
+      },
+      {
+        "origen": "Composition/Arrangement: Kenji Kaneko",
+        "texto": "Composición y arreglos: Kenji Kaneko",
+        "x": 211.33,
+        "y": 6794.2,
+        "ancho": 458,
+        "alto": 26
+      },
+      {
+        "origen": "Lyrics: Kazumichi Murase",
+        "texto": "Letra: Kazumichi Murase",
+        "x": 212.67,
+        "y": 6830.33,
+        "ancho": 286,
+        "alto": 23.33
+      },
+      {
+        "origen": "New BGM / Sound Production",
+        "texto": "Música nueva y producción de sonido",
+        "x": 194,
+        "y": 6942,
+        "ancho": 441.33,
+        "alto": 28.67
+      },
+      {
+        "origen": "New Illustration Works",
+        "texto": "Nuevas ilustraciones",
+        "x": 194,
+        "y": 7197.47,
+        "ancho": 337.33,
+        "alto": 24.67
+      },
+      {
+        "origen": "Sponsorship",
+        "texto": "Patrocinio",
+        "x": 194,
+        "y": 7383.73,
+        "ancho": 184,
+        "alto": 29.33
+      },
+      {
+        "origen": "Main Development",
+        "texto": "Desarrollo principal",
+        "x": 194,
+        "y": 7809.13,
+        "ancho": 274,
+        "alto": 29
+      },
+      {
+        "origen": "Producer",
+        "texto": "Producción",
+        "x": 210.67,
+        "y": 7949.07,
+        "ancho": 101.33,
+        "alto": 18.67
+      },
+      {
+        "origen": "Assistant Producer / DLC Scenario Writer",
+        "texto": "Asistencia de producción y guion del DLC",
+        "x": 208.67,
+        "y": 8014.87,
+        "ancho": 382.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Assistant Planners",
+        "texto": "Asistencia de planificación",
+        "x": 208.67,
+        "y": 8085.6,
+        "ancho": 209.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "2D Designers",
+        "texto": "Diseño 2D",
+        "x": 210,
+        "y": 8153.6,
+        "ancho": 152,
+        "alto": 24
+      },
+      {
+        "origen": "Producers",
+        "texto": "Producción",
+        "x": 214,
+        "y": 8402.53,
+        "ancho": 113.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Producer",
+        "texto": "Producción",
+        "x": 214,
+        "y": 8616.53,
+        "ancho": 101.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Art Director",
+        "texto": "Dirección de arte",
+        "x": 212.67,
+        "y": 8684.13,
+        "ancho": 134.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Program Director",
+        "texto": "Dirección de programación",
+        "x": 214,
+        "y": 8751.2,
+        "ancho": 194.33,
+        "alto": 23.67
+      },
+      {
+        "origen": "Planner",
+        "texto": "Planificación",
+        "x": 214,
+        "y": 8819.2,
+        "ancho": 85.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "Programmers",
+        "texto": "Programación",
+        "x": 214,
+        "y": 8885.87,
+        "ancho": 148.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "2D Designers",
+        "texto": "Diseño 2D",
+        "x": 213.67,
+        "y": 8985.13,
+        "ancho": 152.33,
+        "alto": 24
+      },
+      {
+        "origen": "3D Designers",
+        "texto": "Diseño 3D",
+        "x": 213.33,
+        "y": 9085.07,
+        "ancho": 152.67,
+        "alto": 24
+      },
+      {
+        "origen": "Motion Designers",
+        "texto": "Diseño de animación",
+        "x": 214,
+        "y": 9285.2,
+        "ancho": 197.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Management",
+        "texto": "Gestión",
+        "x": 214.33,
+        "y": 9385.07,
+        "ancho": 143.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "Support",
+        "texto": "Apoyo",
+        "x": 213.33,
+        "y": 9451.4,
+        "ancho": 88.67,
+        "alto": 23.67
+      },
+      {
+        "origen": "Ocean Designers",
+        "texto": "Diseño del océano",
+        "x": 194,
+        "y": 9598.73,
+        "ancho": 251.33,
+        "alto": 30
+      },
+      {
+        "origen": "2D Design Assistance",
+        "texto": "Asistencia de diseño 2D",
+        "x": 194,
+        "y": 9783.33,
+        "ancho": 324.67,
+        "alto": 30
+      },
+      {
+        "origen": "Production Cooperation",
+        "texto": "Colaboración en la producción",
+        "x": 194.67,
+        "y": 10037.6,
+        "ancho": 353.33,
+        "alto": 29.33
+      },
+      {
+        "origen": "Sales",
+        "texto": "Ventas",
+        "x": 194,
+        "y": 10292.33,
+        "ancho": 78.67,
+        "alto": 25
+      },
+      {
+        "origen": "Marketing Manager",
+        "texto": "Dirección de mercadotecnia",
+        "x": 213.33,
+        "y": 10365.2,
+        "ancho": 218,
+        "alto": 23.33
+      },
+      {
+        "origen": "Sales Promotion",
+        "texto": "Promoción de ventas",
+        "x": 212.67,
+        "y": 10433.6,
+        "ancho": 182.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Public Relations",
+        "texto": "Relaciones públicas",
+        "x": 213.33,
+        "y": 10673.07,
+        "ancho": 178,
+        "alto": 19.33
+      },
+      {
+        "origen": "Web Design",
+        "texto": "Diseño web",
+        "x": 211.33,
+        "y": 10775.6,
+        "ancho": 134,
+        "alto": 23.33
+      },
+      {
+        "origen": "Promotion Movie Designer",
+        "texto": "Diseño de videos promocionales",
+        "x": 213,
+        "y": 10843.93,
+        "ancho": 298.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "Debug",
+        "texto": "Depuración",
+        "x": 194.67,
+        "y": 11025.13,
+        "ancho": 91.33,
+        "alto": 29.33
+      },
+      {
+        "origen": "Special Thanks",
+        "texto": "Agradecimientos especiales",
+        "x": 194,
+        "y": 11382.27,
+        "ancho": 223.33,
+        "alto": 29.33
+      },
+      {
+        "origen": "Executive Producers",
+        "texto": "Producción ejecutiva",
+        "x": 194,
+        "y": 11842.27,
+        "ancho": 302.67,
+        "alto": 24
+      },
+      {
+        "origen": "PC Version Staff Members",
+        "texto": "Equipo de la versión de PC",
+        "x": 194,
+        "y": 12130.93,
+        "ancho": 390,
+        "alto": 24.67
+      },
+      {
+        "origen": "Development Producer",
+        "texto": "Producción de desarrollo",
+        "x": 211.33,
+        "y": 12204.13,
+        "ancho": 256.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Development Director",
+        "texto": "Dirección de desarrollo",
+        "x": 211.33,
+        "y": 12271.6,
+        "ancho": 245.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Programmer",
+        "texto": "Programación",
+        "x": 211.33,
+        "y": 12338.53,
+        "ancho": 136.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "Developers",
+        "texto": "Desarrolladores",
+        "x": 211.33,
+        "y": 12440,
+        "ancho": 124,
+        "alto": 23.33
+      },
+      {
+        "origen": "Chinese Language Localization",
+        "texto": "Localización al chino",
+        "x": 192.67,
+        "y": 12553.07,
+        "ancho": 458.67,
+        "alto": 29.33
+      },
+      {
+        "origen": "Localization Director",
+        "texto": "Dirección de localización",
+        "x": 211.33,
+        "y": 12692.87,
+        "ancho": 232,
+        "alto": 19.33
+      },
+      {
+        "origen": "Translator",
+        "texto": "Traducción",
+        "x": 209.33,
+        "y": 12760.27,
+        "ancho": 114,
+        "alto": 19.33
+      },
+      {
+        "origen": "Proofreader",
+        "texto": "Corrección",
+        "x": 211.33,
+        "y": 12828,
+        "ancho": 132.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Visual Art",
+        "texto": "Arte visual",
+        "x": 209.67,
+        "y": 12895.27,
+        "ancho": 109.67,
+        "alto": 19.67
+      },
+      {
+        "origen": "Quality Assurance Testers",
+        "texto": "Pruebas de control de calidad",
+        "x": 210.33,
+        "y": 12962.73,
+        "ancho": 293,
+        "alto": 23.67
+      },
+      {
+        "origen": "Localization Staff Members",
+        "texto": "Equipo de localización",
+        "x": 194,
+        "y": 13074.93,
+        "ancho": 403.33,
+        "alto": 24.67
+      },
+      {
+        "origen": "Executive Producer",
+        "texto": "Producción ejecutiva",
+        "x": 211.33,
+        "y": 13214.67,
+        "ancho": 216.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Executive Vice President",
+        "texto": "Vicepresidencia ejecutiva",
+        "x": 211.33,
+        "y": 13283.33,
+        "ancho": 276.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Producer",
+        "texto": "Producción",
+        "x": 211.33,
+        "y": 13350.6,
+        "ancho": 101.33,
+        "alto": 19.33
+      },
+      {
+        "origen": "PC Project Coordinator",
+        "texto": "Coordinación del proyecto de PC",
+        "x": 211.33,
+        "y": 13417,
+        "ancho": 262.33,
+        "alto": 24
+      },
+      {
+        "origen": "Translator",
+        "texto": "Traducción",
+        "x": 209.33,
+        "y": 13484.93,
+        "ancho": 114,
+        "alto": 19.33
+      },
+      {
+        "origen": "Editor",
+        "texto": "Edición",
+        "x": 211.33,
+        "y": 13553.33,
+        "ancho": 66,
+        "alto": 19.33
+      },
+      {
+        "origen": "Marketing Manager",
+        "texto": "Dirección de mercadotecnia",
+        "x": 211.33,
+        "y": 13620.47,
+        "ancho": 218.67,
+        "alto": 24
+      },
+      {
+        "origen": "PR/Marketing Coordinator",
+        "texto": "Coordinación de relaciones públicas y mercadotecnia",
+        "x": 211.33,
+        "y": 13686.4,
+        "ancho": 295.33,
+        "alto": 25.33
+      },
+      {
+        "origen": "Community Management/PR Assistant",
+        "texto": "Asistencia de comunidad y relaciones públicas",
+        "x": 210.67,
+        "y": 13754.53,
+        "ancho": 382.67,
+        "alto": 25.33
+      },
+      {
+        "origen": "Marketing Coordinator",
+        "texto": "Coordinación de mercadotecnia",
+        "x": 211.33,
+        "y": 13823.67,
+        "ancho": 254,
+        "alto": 24
+      },
+      {
+        "origen": "Art Director",
+        "texto": "Dirección de arte",
+        "x": 209.67,
+        "y": 13891.53,
+        "ancho": 134.67,
+        "alto": 19.33
+      },
+      {
+        "origen": "Graphic Designer",
+        "texto": "Diseño gráfico",
+        "x": 210.67,
+        "y": 13959.07,
+        "ancho": 194.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "Web Design",
+        "texto": "Diseño web",
+        "x": 210,
+        "y": 14026.27,
+        "ancho": 133.33,
+        "alto": 24
+      },
+      {
+        "origen": "Quality Assurance Testers",
+        "texto": "Pruebas de control de calidad",
+        "x": 210.67,
+        "y": 14130.07,
+        "ancho": 292.67,
+        "alto": 23.33
+      },
+      {
+        "origen": "Producer",
+        "texto": "Producción",
+        "x": 211.33,
+        "y": 14309.93,
+        "ancho": 102,
+        "alto": 19.33
+      },
+      {
+        "origen": "Project Lead",
+        "texto": "Dirección del proyecto",
+        "x": 211.33,
+        "y": 14377.47,
+        "ancho": 139.33,
+        "alto": 23.33
+      },
+      {
+        "origen": "Special Thanks",
+        "texto": "Agradecimientos especiales",
+        "x": 210.67,
+        "y": 14444.93,
+        "ancho": 168,
+        "alto": 23.33
+      }
+    ]
+  },
+  "AZLN_CW_OP": {
+    "bytes": 176152296,
+    "sha256": "8b1a3d207262e89b46efecefaeefd96d180da041e71de9066183b6c2e0227b02",
+    "rotulos": [
+      {
+        "inicio": 60.94,
+        "fin": 65.15,
+        "x": 108,
+        "y": 679,
+        "ancho": 276,
+        "alto": 39,
+        "texto": "Tema de apertura"
+      },
+      {
+        "inicio": 60.94,
+        "fin": 65.15,
+        "x": 109,
+        "y": 833,
+        "ancho": 92,
+        "alto": 38,
+        "texto": "Voz:"
+      },
+      {
+        "inicio": 60.94,
+        "fin": 65.15,
+        "x": 108,
+        "y": 883,
+        "ancho": 448,
+        "alto": 36,
+        "texto": "Letra, composición y arreglos:"
+      },
+      {
+        "inicio": 60.94,
+        "fin": 65.15,
+        "x": 107,
+        "y": 931,
+        "ancho": 140,
+        "alto": 36,
+        "texto": "Producción:"
+      },
+      {
+        "inicio": 60.94,
+        "fin": 65.15,
+        "x": 108,
+        "y": 978,
+        "ancho": 394,
+        "alto": 38,
+        "texto": "Gestión de sonido:"
+      },
+      {
+        "inicio": 81.09,
+        "fin": 85.48,
+        "x": 0,
+        "y": 465,
+        "ancho": 1920,
+        "alto": 150,
+        "texto": "Se cruzan nuevas olas",
+        "tema": "lema"
+      }
+    ]
+  }
+}

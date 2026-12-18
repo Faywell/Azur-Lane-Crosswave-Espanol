@@ -1,0 +1,3370 @@
+{
+  "sha256_uasset": "be3a3e8e174b221fe93fc07cbdc042056e616e1bf041462454e1fa3c4577455b",
+  "sha256_uexp": "b32908bc2faa01f4003fc3be6fbd65684c46089107b4541c3bd1830d0ba09287",
+  "textos": {
+    "90010401": [
+      "Let's have a fair fight!",
+      "¡Que sea un combate limpio!"
+    ],
+    "90010402": [
+      "I... might hide... but let's do it!",
+      "Quizá... me esconda... ¡pero vamos allá!"
+    ],
+    "90010403": [
+      "Can you really catch me?!",
+      "¡¿De verdad puedes alcanzarme?!"
+    ],
+    "90010404": [
+      "It's up to me now!",
+      "¡Ahora me toca a mí!"
+    ],
+    "90010405": [
+      "Of course!",
+      "¡Claro!"
+    ],
+    "90010406": [
+      "I'll go on ahead!",
+      "¡Me adelanto!"
+    ],
+    "90010531": [
+      "In the name of Shimakaze!",
+      "¡En nombre de Shimakaze!"
+    ],
+    "90010561": [
+      "I'm gonna keep going!",
+      "¡No pienso parar!"
+    ],
+    "90010591": [
+      "Swoosh!",
+      "¡Fiuuu!"
+    ],
+    "90010592": [
+      "Pay attention!",
+      "¡Presta atención!"
+    ],
+    "90010593": [
+      "How's this?!",
+      "¡¿Qué tal esto?!"
+    ],
+    "90010594": [
+      "Toryah toryah toryaaah!!",
+      "¡Toryá, toryá, toryaaa!"
+    ],
+    "90010595": [
+      "Come on, hiiiit!",
+      "¡Vamos, dale de una veeez!"
+    ],
+    "90010596": [
+      "Here we goooo!!",
+      "¡Allá vooooy!"
+    ],
+    "90010861": [
+      "This is so easy... just kidding!",
+      "Qué fácil... ¡Es broma!"
+    ],
+    "90010862": [
+      "Mm... I got one at least. That's worth it!",
+      "Mmm... Al menos le di a uno. ¡Algo es algo!"
+    ],
+    "90010863": [
+      "I was so close!",
+      "¡Casi lo consigo!"
+    ],
+    "90010871": [
+      "Woo! Victory!",
+      "¡Sí! ¡Victoria!"
+    ],
+    "90010872": [
+      "Yaaay! I can't complain!",
+      "¡Bien! ¡No me puedo quejar!"
+    ],
+    "90010873": [
+      "We did iiiit! I'm so happy!! I'm moved!!",
+      "¡Lo lograaaamos! ¡Qué alegría! ¡Me emociona!"
+    ],
+    "90010881": [
+      "Oh no... I'm sure we'll need to debrief...",
+      "Ay, no... Seguro que toca dar el informe..."
+    ],
+    "90020401": [
+      "The battle has begun.",
+      "El combate ha comenzado."
+    ],
+    "90020402": [
+      "I'm not afraid of battle.",
+      "El combate no me asusta."
+    ],
+    "90020403": [
+      "We'll intercept them!",
+      "¡Los interceptaremos!"
+    ],
+    "90020404": [
+      "Leave it to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90020405": [
+      "Ayanami, moving out!",
+      "¡Ayanami, en marcha!"
+    ],
+    "90020406": [
+      "Got it!",
+      "¡Entendido!"
+    ],
+    "90020531": [
+      "Learn the power of a demon!",
+      "¡Conoce el poder del demonio!"
+    ],
+    "90020561": [
+      "I'll do my best!",
+      "¡Daré lo mejor de mí!"
+    ],
+    "90020591": [
+      "You're not going home!",
+      "¡De aquí no vuelves a casa!"
+    ],
+    "90020592": [
+      "It's nothing personal.",
+      "No es nada personal."
+    ],
+    "90020593": [
+      "Goodbye.",
+      "Adiós."
+    ],
+    "90020594": [
+      "This is the end!",
+      "¡Este es el fin!"
+    ],
+    "90020595": [
+      "The Demon's secret technique...!",
+      "¡La técnica secreta del demonio...!"
+    ],
+    "90020596": [
+      "I'll go all out! Shoot them through...!",
+      "¡Iré con todo! ¡Acribíllalos...!"
+    ],
+    "90020861": [
+      "I'm glad I could return home.",
+      "Me alegra haber podido volver a casa."
+    ],
+    "90020862": [
+      "It's our victory!",
+      "¡La victoria es nuestra!"
+    ],
+    "90020863": [
+      "Good work, everyone.",
+      "Buen trabajo, equipo."
+    ],
+    "90020871": [
+      "Hehe. A perfect victory!",
+      "Je, je. ¡Una victoria perfecta!"
+    ],
+    "90020872": [
+      "We couldn't have a better outcome.",
+      "No podríamos haberlo hecho mejor."
+    ],
+    "90020873": [
+      "All our objectives are complete.",
+      "Hemos cumplido todos los objetivos."
+    ],
+    "90020881": [
+      "Everyone... no... I don't want to be alone!",
+      "Chicas... No... ¡No quiero quedarme sola!"
+    ],
+    "90030401": [
+      "If you don't care for your life, then fight me!",
+      "¡Si no valoras tu vida, enfréntate a mí!"
+    ],
+    "90030402": [
+      "It doesn't matter how strong the enemy is,\r\nbecause Yukikaze the Great is here!",
+      "Da igual lo fuerte que sea el enemigo.\r\n¡Aquí está la gran Yukikaze!"
+    ],
+    "90030403": [
+      "Tremble before the luck of Yukikaze the Great!",
+      "¡Tiembla ante la suerte de la gran Yukikaze!"
+    ],
+    "90030404": [
+      "Oh, very well. I'll help you.",
+      "Está bien. Te ayudaré."
+    ],
+    "90030405": [
+      "I knew you'd need to rely on Yukikaze the Great!",
+      "¡Sabía que recurrirías a la gran Yukikaze!"
+    ],
+    "90030406": [
+      "Just leave this to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90030541": [
+      "I, Yukikaze the Great, will lend my strength!",
+      "¡Yo, la gran Yukikaze, les prestaré mi fuerza!"
+    ],
+    "90030551": [
+      "I, Yukikaze the Great, am your ally!",
+      "¡Yo, la gran Yukikaze, soy tu aliada!"
+    ],
+    "90030591": [
+      "Booom!",
+      "¡Buuum!"
+    ],
+    "90030592": [
+      "Goooo!",
+      "¡Vamooos!"
+    ],
+    "90030593": [
+      "Be defeated!",
+      "¡Ríndete!"
+    ],
+    "90030594": [
+      "Take this!",
+      "¡Toma esto!"
+    ],
+    "90030595": [
+      "No one can stand up against Yukikaze the Great!",
+      "¡Nadie puede hacerle frente a la gran Yukikaze!"
+    ],
+    "90030596": [
+      "Just sink already!",
+      "¡Húndete de una vez!"
+    ],
+    "90030861": [
+      "Well, I expected as much.",
+      "Bueno, era de esperarse."
+    ],
+    "90030862": [
+      "That should do it!",
+      "¡Con eso bastará!"
+    ],
+    "90030863": [
+      "Be thankful!",
+      "¡Da las gracias!"
+    ],
+    "90030871": [
+      "That was perfect!",
+      "¡Eso fue perfecto!"
+    ],
+    "90030872": [
+      "A victory of good luck!",
+      "¡La suerte nos dio la victoria!"
+    ],
+    "90030873": [
+      "That's how you do it!",
+      "¡Así se hace!"
+    ],
+    "90030881": [
+      "No way... I, Yukikaze the Great, am...",
+      "Imposible... Yo, la gran Yukikaze..."
+    ],
+    "90040401": [
+      "Preparing to release limiter.",
+      "Preparando la desactivación del limitador."
+    ],
+    "90040402": [
+      "I'm ready. Let's go.",
+      "Estoy lista. Vamos."
+    ],
+    "90040403": [
+      "I'll become a demon...",
+      "Me convertiré en un demonio..."
+    ],
+    "90040404": [
+      "Understood...",
+      "Entendido..."
+    ],
+    "90040405": [
+      "I'm on it...",
+      "Me encargo..."
+    ],
+    "90040406": [
+      "Leave it to me...",
+      "Déjamelo a mí..."
+    ],
+    "90040531": [
+      "Preparations complete... firing...",
+      "Todo listo... Abriendo fuego..."
+    ],
+    "90040561": [
+      "I'll support you...",
+      "Te apoyaré..."
+    ],
+    "90040591": [
+      "It's already over...",
+      "Ya se acabó..."
+    ],
+    "90040592": [
+      "I'll defeat everyone...",
+      "Los derrotaré a todos..."
+    ],
+    "90040593": [
+      "Firing all bullets...",
+      "Disparando con toda la artillería..."
+    ],
+    "90040594": [
+      "This is my full power...",
+      "Este es todo mi poder..."
+    ],
+    "90040595": [
+      "I'll sink you.",
+      "Voy a hundirte."
+    ],
+    "90040596": [
+      "This is the end. Firing all bullets...",
+      "Este es el fin. Disparando con toda la artillería..."
+    ],
+    "90040861": [
+      "Defeat confirmed... returning now...",
+      "Derrota confirmada... Regresando..."
+    ],
+    "90040862": [
+      "The battle is over...",
+      "El combate terminó..."
+    ],
+    "90040863": [
+      "We won.",
+      "Ganamos."
+    ],
+    "90040871": [
+      "A complete victory...",
+      "Una victoria total..."
+    ],
+    "90040872": [
+      "Will you praise me...?",
+      "¿Vas a felicitarme...?"
+    ],
+    "90040873": [
+      "We're the strongest...",
+      "Somos las más fuertes..."
+    ],
+    "90040881": [
+      "*sniff* I can't believe, we lost...",
+      "*sollozo* No puedo creer que hayamos perdido..."
+    ],
+    "90050401": [
+      "Now, let's keep this up!",
+      "¡Bien, sigamos así!"
+    ],
+    "90050402": [
+      "We won't lose!",
+      "¡No perderemos!"
+    ],
+    "90050403": [
+      "We'll be your opponents!",
+      "¡Nos tendrás como oponentes!"
+    ],
+    "90050404": [
+      "Leave this to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90050405": [
+      "Expect good things!",
+      "¡Ya verás de lo que soy capaz!"
+    ],
+    "90050406": [
+      "I'm good to go!",
+      "¡Estoy lista!"
+    ],
+    "90050531": [
+      "I'll give it my all! ☆",
+      "¡Voy a darlo todo! ☆"
+    ],
+    "90050561": [
+      "Everyone, keep up the fight!",
+      "¡Chicas, sigan luchando!"
+    ],
+    "90050591": [
+      "Prepare yourself!",
+      "¡Prepárate!"
+    ],
+    "90050592": [
+      "There, there, there!",
+      "¡Ahí, ahí y ahí!"
+    ],
+    "90050593": [
+      "Fire!!",
+      "¡Fuego!"
+    ],
+    "90050594": [
+      "I'll clean things up with this!",
+      "¡Con esto acabaré con todo!"
+    ],
+    "90050595": [
+      "I can even do something like this!",
+      "¡También sé hacer cosas como esta!"
+    ],
+    "90050596": [
+      "I'm going to go full power!",
+      "¡Voy a usar todo mi poder!"
+    ],
+    "90050861": [
+      "I knew it! I thought we'd win!",
+      "¡Lo sabía! ¡Tenía el presentimiento de que ganaríamos!"
+    ],
+    "90050862": [
+      "This victory is thanks to teamwork!",
+      "¡Ganamos gracias al trabajo en equipo!"
+    ],
+    "90050863": [
+      "Easy peasy! Victory!",
+      "¡Pan comido! ¡Victoria!"
+    ],
+    "90050871": [
+      "100% max points! I tried my best!",
+      "¡100%, puntaje máximo! ¡Lo di todo!"
+    ],
+    "90050872": [
+      "A perfect victory. I'm thrilled!",
+      "Una victoria perfecta. ¡Estoy feliz!"
+    ],
+    "90050873": [
+      "Hehehe, we did it!",
+      "¡Je, je, je, lo hicimos!"
+    ],
+    "90050881": [
+      "I'm sorry, I can't move anymore...",
+      "Lo siento, ya no puedo moverme..."
+    ],
+    "90060401": [
+      "Now, battle me!",
+      "¡Ahora enfréntate a mí!"
+    ],
+    "90060402": [
+      "Let's believe that we're going to win!",
+      "¡Confíen en que vamos a ganar!"
+    ],
+    "90060403": [
+      "It's time for me to show you the power of Z.",
+      "Es hora de mostrarte el poder de la Z."
+    ],
+    "90060404": [
+      "Understood!",
+      "¡Entendido!"
+    ],
+    "90060405": [
+      "You can expect great things from me!",
+      "¡Puedes esperar grandes cosas de mí!"
+    ],
+    "90060406": [
+      "I am ready!",
+      "¡Estoy lista!"
+    ],
+    "90060531": [
+      "Eat this!",
+      "¡Trágate esto!"
+    ],
+    "90060561": [
+      "There's no grief if you're prepared!",
+      "¡Si te preparas, te ahorras los problemas!"
+    ],
+    "90060591": [
+      "Are you ready?",
+      "¿Todo listo?"
+    ],
+    "90060592": [
+      "I'm going all out!",
+      "¡Voy con todo!"
+    ],
+    "90060593": [
+      "I'll end this perfectly!",
+      "¡Lo remataré a la perfección!"
+    ],
+    "90060594": [
+      "This is the weight of the history of Z, eat this!",
+      "¡Siente todo el peso de la historia de la Z!"
+    ],
+    "90060595": [
+      "Fire! You won't escape!",
+      "¡Fuego! ¡No escaparás!"
+    ],
+    "90060596": [
+      "We won't lose!",
+      "¡No perderemos!"
+    ],
+    "90060861": [
+      "This was a victory guided by our bonds!",
+      "¡Los lazos que nos unen nos dieron la victoria!"
+    ],
+    "90060862": [
+      "Today's task has been completed!",
+      "¡La tarea de hoy está cumplida!"
+    ],
+    "90060863": [
+      "That wasn't a bad victory.",
+      "Fue una buena victoria."
+    ],
+    "90060871": [
+      "Everyone, you did your best!",
+      "¡Todas dieron lo mejor!"
+    ],
+    "90060872": [
+      "I was able to fight well!",
+      "¡Pude luchar bien!"
+    ],
+    "90060873": [
+      "Mission complete.",
+      "Misión cumplida."
+    ],
+    "90060881": [
+      "This means I still need to study more...",
+      "Esto significa que aún tengo que estudiar más..."
+    ],
+    "90070404": [
+      "Leave this to me, Ikazuchi!",
+      "¡Déjaselo a Ikazuchi!"
+    ],
+    "90070405": [
+      "It's time to be the star, is it? I see.",
+      "Ah, ¿es mi hora de brillar? Ya veo."
+    ],
+    "90070406": [
+      "It's time for my performance!",
+      "¡Es hora de mi actuación!"
+    ],
+    "90080404": [
+      "Shouldn't you have called me sooner?",
+      "¿No debiste llamarme antes?"
+    ],
+    "90080405": [
+      "If you must rely on me... so be it.",
+      "Si te hace falta mi ayuda... así sea."
+    ],
+    "90080406": [
+      "Leave this to me.",
+      "Déjamelo a mí."
+    ],
+    "90090404": [
+      "I'll protect everyone.",
+      "Protegeré a todas."
+    ],
+    "90090405": [
+      "Leave it to me.",
+      "Déjamelo a mí."
+    ],
+    "90090406": [
+      "I won't let this go to waste!",
+      "¡No desaprovecharé esta oportunidad!"
+    ],
+    "90100404": [
+      "I'll do my best!",
+      "¡Daré lo mejor de mí!"
+    ],
+    "90100405": [
+      "I'm on it.",
+      "Me encargo."
+    ],
+    "90100406": [
+      "Mmm... *zap zap*",
+      "Mmm... *bzz, bzz*"
+    ],
+    "90110404": [
+      "Eek! Wait, wait!",
+      "¡Ay! ¡Espera, espera!"
+    ],
+    "90110405": [
+      "Wait… what was that?!",
+      "Espera... ¡¿Qué fue eso?!"
+    ],
+    "90110406": [
+      "Leave this to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90120404": [
+      "Let me at 'em!",
+      "¡Déjame ir tras ellos!"
+    ],
+    "90120405": [
+      "Alright! Here I go!",
+      "¡Bien! ¡Allá voy!"
+    ],
+    "90120406": [
+      "Just hang in there!",
+      "¡Aguanta un poco más!"
+    ],
+    "90130404": [
+      "I've got this!",
+      "¡Yo me encargo!"
+    ],
+    "90130405": [
+      "Here I go!",
+      "¡Allá voy!"
+    ],
+    "90130406": [
+      "W-We're doing this?!",
+      "¡¿D-De verdad lo haremos?!"
+    ],
+    "90140404": [
+      "Very well!",
+      "¡Muy bien!"
+    ],
+    "90140405": [
+      "Feast your eyes!",
+      "¡Contempla esto!"
+    ],
+    "90140406": [
+      "Be grateful!",
+      "¡Da las gracias!"
+    ],
+    "90210401": [
+      "Alright, we're starting our battle!",
+      "¡Bien, comienza el combate!"
+    ],
+    "90210402": [
+      "You look strong. I'm ready to fight you!",
+      "Pareces fuerte. ¡Estoy lista para enfrentarte!"
+    ],
+    "90210403": [
+      "I'm ready anytime!",
+      "¡Estoy lista cuando quieras!"
+    ],
+    "90210404": [
+      "Roger! Leave it to me!",
+      "¡Entendido! ¡Déjamelo a mí!"
+    ],
+    "90210405": [
+      "Thanks for trusting me!",
+      "¡Gracias por confiar en mí!"
+    ],
+    "90210406": [
+      "I'll take care of the rest!",
+      "¡Yo me ocupo del resto!"
+    ],
+    "90210561": [
+      "You can keep going a little longer, right?",
+      "Puedes aguantar un poco más, ¿verdad?"
+    ],
+    "90210591": [
+      "Goooooo!",
+      "¡Vamooos!"
+    ],
+    "90210592": [
+      "Tyah!",
+      "¡Ya!"
+    ],
+    "90210593": [
+      "Prepare!",
+      "¡Prepárate!"
+    ],
+    "90210594": [
+      "I won't let you escape!",
+      "¡No te dejaré escapar!"
+    ],
+    "90210595": [
+      "This won't drag on any longer!",
+      "¡Esto no se alargará más!"
+    ],
+    "90210596": [
+      "Full power! I'm ending this!",
+      "¡A toda potencia! ¡Aquí se acaba!"
+    ],
+    "90210861": [
+      "Alright, we won!",
+      "¡Bien, ganamos!"
+    ],
+    "90210862": [
+      "That was excellent command.",
+      "Nos dirigiste de maravilla."
+    ],
+    "90210863": [
+      "I expected these results.",
+      "Esperaba un resultado así."
+    ],
+    "90210871": [
+      "Amazing! We did it!",
+      "¡Increíble! ¡Lo logramos!"
+    ],
+    "90210872": [
+      "This is all thanks to our hard work.",
+      "Todo gracias a nuestro esfuerzo."
+    ],
+    "90210873": [
+      "I knew we could win.",
+      "Sabía que podíamos ganar."
+    ],
+    "90210881": [
+      "Wow... a thing like that...",
+      "Vaya... Algo así..."
+    ],
+    "90220401": [
+      "Now, will you be my opponent?",
+      "Y bien, ¿quieres enfrentarte a mí?"
+    ],
+    "90220402": [
+      "I'll fight with vigor.",
+      "Lucharé con todas mis ganas."
+    ],
+    "90220403": [
+      "I will bring the winds of luck.",
+      "Traeré los vientos de la fortuna."
+    ],
+    "90220404": [
+      "Hehe. I can deal with this.",
+      "Je, je. Puedo con esto."
+    ],
+    "90220405": [
+      "I'm going for it!",
+      "¡Voy por ello!"
+    ],
+    "90220406": [
+      "The winds of luck carried me here!",
+      "¡Los vientos de la fortuna me trajeron aquí!"
+    ],
+    "90220561": [
+      "The winds of luck...",
+      "Los vientos de la fortuna..."
+    ],
+    "90220591": [
+      "Maybe I should go all out.",
+      "Quizá deba ir con todo."
+    ],
+    "90220592": [
+      "Hehe. I better try my best.",
+      "Je, je. Será mejor que me esfuerce."
+    ],
+    "90220593": [
+      "I feel the flow of good luck.",
+      "Siento que la suerte está de mi lado."
+    ],
+    "90220594": [
+      "This will end it, eat this!",
+      "¡Con esto se termina! ¡Toma!"
+    ],
+    "90220595": [
+      "This one might hurt! Take this!",
+      "¡Esto puede doler! ¡Toma!"
+    ],
+    "90220596": [
+      "Hehe, your luck ran out as soon\nas you chose to do battle with me.",
+      "Je, je. Se te acabó la suerte\nen cuanto decidiste enfrentarte a mí."
+    ],
+    "90220861": [
+      "Good work!\nLet's keep it up!",
+      "¡Buen trabajo!\n¡Sigamos así!"
+    ],
+    "90220862": [
+      "Excellent work. You all worked so hard.",
+      "Excelente trabajo. Todas se esforzaron mucho."
+    ],
+    "90220863": [
+      "Let's hope we can be this victorious\r\nagain next time.",
+      "Ojalá la próxima vez consigamos\r\notra victoria como esta."
+    ],
+    "90220871": [
+      "Amazing! We all tried our best!",
+      "¡Increíble! ¡Todas lo dimos todo!"
+    ],
+    "90220872": [
+      "What a wonderful outcome.",
+      "Qué resultado tan maravilloso."
+    ],
+    "90220873": [
+      "Everyone tried their hardest after all.\nYou're all worthy of my praise!",
+      "Al fin y al cabo, todas se esforzaron.\n¡A todas les debo una felicitación!"
+    ],
+    "90220881": [
+      "Oh dear.\nThis shouldn't have happened...",
+      "Vaya.\nEsto no debió pasar..."
+    ],
+    "90230401": [
+      "Here we go.",
+      "Allá vamos."
+    ],
+    "90230402": [
+      "Let's head out.",
+      "En marcha."
+    ],
+    "90230403": [
+      "Time for the assault.",
+      "Hora de atacar."
+    ],
+    "90230404": [
+      "Very well then.",
+      "Muy bien, entonces."
+    ],
+    "90230405": [
+      "I understand.",
+      "Entiendo."
+    ],
+    "90230406": [
+      "Here I go.",
+      "Allá voy."
+    ],
+    "90230561": [
+      "I'll use all of my power!",
+      "¡Usaré todo mi poder!"
+    ],
+    "90230591": [
+      "Here I go...",
+      "Allá voy..."
+    ],
+    "90230592": [
+      "Disappear.",
+      "Desaparece."
+    ],
+    "90230593": [
+      "Goodbye.",
+      "Adiós."
+    ],
+    "90230594": [
+      "Now... prepare yourself!",
+      "Y ahora... ¡prepárate!"
+    ],
+    "90230595": [
+      "I'm gonna give you\nsomething to cry about!",
+      "¡Te voy a dar motivos\npara llorar!"
+    ],
+    "90230596": [
+      "Let me deceive you.",
+      "Deja que te engañe."
+    ],
+    "90230861": [
+      "That wasn't bad.",
+      "Eso estuvo bien."
+    ],
+    "90230862": [
+      "Hehe, well done.",
+      "Je, je. Bien hecho."
+    ],
+    "90230863": [
+      "That result was okay.",
+      "El resultado fue aceptable."
+    ],
+    "90230871": [
+      "This outcome was expected.",
+      "Era de esperarse."
+    ],
+    "90230872": [
+      "This is what they call an absolute victory.",
+      "A esto le llaman una victoria absoluta."
+    ],
+    "90230873": [
+      "I feel drunk on the sake of victory.",
+      "Me embriaga el sake de la victoria."
+    ],
+    "90230881": [
+      "This... can't be...",
+      "Esto... no puede ser..."
+    ],
+    "90240401": [
+      "I shall fight for your sake.",
+      "Lucharé por ti."
+    ],
+    "90240402": [
+      "We cannot show our backs to the enemy.",
+      "No podemos darle la espalda al enemigo."
+    ],
+    "90240403": [
+      "We shall go forth with an indomitable spirit!",
+      "¡Avanzaremos con un espíritu indomable!"
+    ],
+    "90240404": [
+      "Please, allow me.",
+      "Permíteme."
+    ],
+    "90240405": [
+      "I shall give this my all.",
+      "Daré todo de mí."
+    ],
+    "90240406": [
+      "Understood. I am on my way.",
+      "Entendido. Voy en camino."
+    ],
+    "90240561": [
+      "I shall help you.",
+      "Te ayudaré."
+    ],
+    "90240861": [
+      "This was an obvious victory.",
+      "Nuestra victoria era evidente."
+    ],
+    "90240862": [
+      "Our composure is still strong.",
+      "Seguimos conservando la calma."
+    ],
+    "90240863": [
+      "I believed we would be victorious.",
+      "Confiaba en que venceríamos."
+    ],
+    "90240871": [
+      "Wonderful, a complete victory.",
+      "Maravilloso, una victoria total."
+    ],
+    "90240872": [
+      "This is surely thanks to all our hard work...",
+      "Sin duda, es fruto de todo nuestro esfuerzo..."
+    ],
+    "90240873": [
+      "Do not let this victory affect our\nmomentum. Let us be ever vigilant!",
+      "Que esta victoria no nos haga bajar el ritmo.\n¡Mantengámonos alerta!"
+    ],
+    "90240881": [
+      "I apologize for not being useful...",
+      "Lamento no haber sido de ayuda..."
+    ],
+    "90250401": [
+      "Give me something tasty if I win, okay?",
+      "Si gano, me das algo rico, ¿sí?"
+    ],
+    "90250402": [
+      "I can win with my kung fu, right?",
+      "Puedo ganar con mi kung-fu, ¿verdad?"
+    ],
+    "90250403": [
+      "I'd win if my big sister were here...",
+      "Si mi hermana mayor estuviera aquí, ganaría..."
+    ],
+    "90250404": [
+      "Me? Hmm. I'll do my best...",
+      "¿Yo? Mmm. Haré lo que pueda..."
+    ],
+    "90250405": [
+      "Is it time to use my kung-fu?",
+      "¿Es hora de usar mi kung-fu?"
+    ],
+    "90250406": [
+      "If I can just be with my sister...",
+      "Si al menos pudiera estar con mi hermana..."
+    ],
+    "90250561": [
+      "Let's all do our best!",
+      "¡Esforcémonos todas!"
+    ],
+    "90250591": [
+      "Yah!",
+      "¡Ya!"
+    ],
+    "90250592": [
+      "Tyah!!",
+      "¡Hiya!"
+    ],
+    "90250593": [
+      "Goooooo!",
+      "¡Vamooos!"
+    ],
+    "90250594": [
+      "Watch me, big sister!",
+      "¡Mírame, hermana!"
+    ],
+    "90250595": [
+      "I won't forgive you.",
+      "No te perdonaré."
+    ],
+    "90250596": [
+      "I'm gonna use all my power!",
+      "¡Usaré todo mi poder!"
+    ],
+    "90250861": [
+      "I'm amazing, huh?",
+      "Soy increíble, ¿eh?"
+    ],
+    "90250862": [
+      "I think we... won?",
+      "Creo que... ¿ganamos?"
+    ],
+    "90250863": [
+      "More importantly, I'm hungry...",
+      "Y lo más importante: tengo hambre..."
+    ],
+    "90250871": [
+      "Hm? Clear? Is that a tasty food?",
+      "¿Mmm? ¿Superado? ¿Eso se come?"
+    ],
+    "90250872": [
+      "Um... is this good?",
+      "Eh... ¿Esto es bueno?"
+    ],
+    "90250873": [
+      "My sister said she'll give me\nlots of meat buns!",
+      "¡Mi hermana dijo que me daría\nmuchos bollos de carne!"
+    ],
+    "90250881": [
+      "Big sister... where are you...? I'm sorry...",
+      "Hermana... ¿Dónde estás...? Lo siento..."
+    ],
+    "90260401": [
+      "I'll show you what I've got!",
+      "¡Te mostraré de lo que soy capaz!"
+    ],
+    "90260402": [
+      "Look how many achievements I get!",
+      "¡Mira cuántos logros desbloqueo!"
+    ],
+    "90260403": [
+      "Alright, let's roll!",
+      "¡Bien, vamos allá!"
+    ],
+    "90260404": [
+      "Okay!",
+      "¡De acuerdo!"
+    ],
+    "90260405": [
+      "I've got this!",
+      "¡Yo me encargo!"
+    ],
+    "90260406": [
+      "Alright, let's show 'em what we got!",
+      "¡Bien, vamos a mostrarles de qué somos capaces!"
+    ],
+    "90260541": [
+      "Behold the mighty powers\nof the protagonist!",
+      "¡Contemplen el poder formidable\nde la protagonista!"
+    ],
+    "90260591": [
+      "Go, go!",
+      "¡Vamos, vamos!"
+    ],
+    "90260592": [
+      "Fire, fire!",
+      "¡Fuego, fuego!"
+    ],
+    "90260593": [
+      "I'm really feeling it!",
+      "¡Ya le estoy agarrando el ritmo!"
+    ],
+    "90260594": [
+      "I'm ending it with this!",
+      "¡Con esto lo termino!"
+    ],
+    "90260595": [
+      "I'm gonna break the enemy and the game!",
+      "¡Voy a romper al enemigo y al juego!"
+    ],
+    "90260596": [
+      "I'll finish it... with this!!",
+      "¡Lo acabaré... con esto!"
+    ],
+    "90260861": [
+      "We did it!",
+      "¡Lo logramos!"
+    ],
+    "90260862": [
+      "It's over!",
+      "¡Se acabó!"
+    ],
+    "90260863": [
+      "We cleared it. That's all you need to know.",
+      "Superamos la misión. Es todo lo que importa."
+    ],
+    "90260871": [
+      "This is easy work for protags, don't ya think?",
+      "Pan comido para una prota, ¿no crees?"
+    ],
+    "90260872": [
+      "Battles are easy peasy\nwhen you let me handle them! ♪",
+      "¡Las batallas son pan comido\ncuando me dejas a cargo! ♪"
+    ],
+    "90260873": [
+      "Of course I got this!",
+      "¡Claro que pude con esto!"
+    ],
+    "90260881": [
+      "Regretfully, Nepko has been defeated.",
+      "Lamentablemente, Nepko ha sido derrotada."
+    ],
+    "90270404": [
+      "Leave this to me, okay?",
+      "Déjamelo a mí, ¿sí?"
+    ],
+    "90270405": [
+      "I'll meet your expectations.",
+      "Estaré a la altura de tus expectativas."
+    ],
+    "90270406": [
+      "Got it. I'll do my very best.",
+      "Entendido. Daré lo mejor de mí."
+    ],
+    "90280404": [
+      "Leave this to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90280405": [
+      "Big sis is here with you.",
+      "Tu hermana mayor está aquí contigo."
+    ],
+    "90280406": [
+      "Here we go!",
+      "¡Vamos allá!"
+    ],
+    "90290404": [
+      "Okay, I'll handle this!",
+      "¡Está bien, yo me encargo!"
+    ],
+    "90290405": [
+      "Keep your eyes on me!",
+      "¡No me pierdas de vista!"
+    ],
+    "90290406": [
+      "I'm ready to go!",
+      "¡Estoy lista!"
+    ],
+    "90300404": [
+      "San Diego's here!",
+      "¡Aquí está San Diego!"
+    ],
+    "90300405": [
+      "I'll handle this!",
+      "¡Yo me encargo!"
+    ],
+    "90300406": [
+      "Come at me!",
+      "¡Ven por mí!"
+    ],
+    "90310404": [
+      "I'll do what I can...",
+      "Haré lo que pueda..."
+    ],
+    "90310405": [
+      "I can help!",
+      "¡Puedo ayudar!"
+    ],
+    "90310406": [
+      "Here I go!",
+      "¡Allá voy!"
+    ],
+    "90320404": [
+      "Here comes Achilles! ☆",
+      "¡Allá va Achilles! ☆"
+    ],
+    "90320405": [
+      "OK!",
+      "¡De acuerdo!"
+    ],
+    "90320406": [
+      "I'll clean this up quickly! ☆",
+      "¡Terminaré rápido con esto! ☆"
+    ],
+    "90330404": [
+      "Very well!",
+      "¡Muy bien!"
+    ],
+    "90330405": [
+      "Leave this to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90330406": [
+      "You better give Ping Hai a meat bun after this!",
+      "¡Después me darás un bollo de carne!"
+    ],
+    "90410401": [
+      "Now, who will be my opponent?",
+      "Bien, ¿quién quiere enfrentarse a mí?"
+    ],
+    "90410402": [
+      "I'll punish those who don't listen to me, alright?",
+      "Castigaré a quien no me haga caso, ¿está claro?"
+    ],
+    "90410403": [
+      "I will be your opponent.",
+      "Yo seré tu oponente."
+    ],
+    "90410404": [
+      "Alright, I'm going.",
+      "Bien, me pongo en marcha."
+    ],
+    "90410405": [
+      "I'm ready for this.",
+      "Estoy lista."
+    ],
+    "90410406": [
+      "Leave this to your big sister.",
+      "Déjaselo a tu hermana mayor."
+    ],
+    "90410561": [
+      "Can you withstand this?",
+      "¿Puedes aguantar esto?"
+    ],
+    "90410591": [
+      "Let's crush them.",
+      "Vamos a aplastarlos."
+    ],
+    "90410592": [
+      "This is the end!",
+      "¡Este es el fin!"
+    ],
+    "90410593": [
+      "I'll finish with this!",
+      "¡Lo acabaré con esto!"
+    ],
+    "90410594": [
+      "Let's settle this.",
+      "Arreglemos esto de una vez."
+    ],
+    "90410595": [
+      "Okay. Time to sleep.",
+      "Bien. Hora de dormir."
+    ],
+    "90410596": [
+      "Now it's over.",
+      "Ya se acabó."
+    ],
+    "90410861": [
+      "My. Very well done.",
+      "Vaya. Muy bien hecho."
+    ],
+    "90410862": [
+      "A work well done.",
+      "Un trabajo bien hecho."
+    ],
+    "90410863": [
+      "You worked hard.",
+      "Te has esforzado mucho."
+    ],
+    "90410871": [
+      "Oh my. How amazing!",
+      "Vaya, ¡qué maravilla!"
+    ],
+    "90410872": [
+      "How wonderful.",
+      "Qué maravilla."
+    ],
+    "90410873": [
+      "We're getting into the swing of things.",
+      "Ya le estamos tomando el ritmo."
+    ],
+    "90410881": [
+      "Let's try our hardest next time.",
+      "Esforcémonos al máximo la próxima vez."
+    ],
+    "90420401": [
+      "A battle!\nYou can leave this to me!",
+      "¡Un combate!\n¡Puedes dejármelo a mí!"
+    ],
+    "90420402": [
+      "I will not bring shame to the title\r\nof \"The Strongest\" that I was given!",
+      "¡Haré honor al título de «la más fuerte»\r\nque me han concedido!"
+    ],
+    "90420403": [
+      "Allow me to show you...\nthe results of my training!",
+      "Permíteme mostrarte...\n¡el fruto de mi entrenamiento!"
+    ],
+    "90420404": [
+      "Leave this to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90420405": [
+      "I will meet your expectations!",
+      "¡Estaré a la altura de tus expectativas!"
+    ],
+    "90420406": [
+      "I will not disappoint you!",
+      "¡No te decepcionaré!"
+    ],
+    "90420531": [
+      "Heh. Swift death unto evil!",
+      "Je. ¡Muerte fulminante al mal!"
+    ],
+    "90420561": [
+      "I'll go... all out!",
+      "¡Iré... con todo!"
+    ],
+    "90420591": [
+      "I'll defeat you!",
+      "¡Te derrotaré!"
+    ],
+    "90420592": [
+      "I'll annihilate them!",
+      "¡Los aniquilaré!"
+    ],
+    "90420593": [
+      "Prepare yourself!",
+      "¡Prepárate!"
+    ],
+    "90420594": [
+      "This is... the end!",
+      "¡Este es... el fin!"
+    ],
+    "90420595": [
+      "You will regret having\nstood before me!",
+      "¡Te arrepentirás\nde haberte interpuesto!"
+    ],
+    "90420596": [
+      "Witness my full power!",
+      "¡Contempla todo mi poder!"
+    ],
+    "90420861": [
+      "This was an expected victory.",
+      "La victoria era de esperarse."
+    ],
+    "90420862": [
+      "Not bad. I suppose.",
+      "Nada mal, supongo."
+    ],
+    "90420863": [
+      "This will be good, for now.",
+      "Por ahora, esto bastará."
+    ],
+    "90420871": [
+      "That was a brilliant battle result!",
+      "¡Qué brillante resultado!"
+    ],
+    "90420872": [
+      "I would call that a complete victory.",
+      "Yo diría que fue una victoria total."
+    ],
+    "90420873": [
+      "Naturally... that was perfect.",
+      "Naturalmente... fue perfecto."
+    ],
+    "90420881": [
+      "Even though I was here... such failure!",
+      "Y eso que yo estaba aquí... ¡Qué fracaso!"
+    ],
+    "90430401": [
+      "Indy... oops! I mean, everyone... follow me!",
+      "Indy... ¡Uy! Quise decir... ¡Síganme todas!"
+    ],
+    "90430402": [
+      "I'll head out, for Indy's sake!",
+      "¡Saldré al combate por Indy!"
+    ],
+    "90430403": [
+      "I'll get this done right!",
+      "¡Voy a hacerlo bien!"
+    ],
+    "90430404": [
+      "Okaaay!",
+      "¡Está bieeen!"
+    ],
+    "90430405": [
+      "I'll do this!",
+      "¡Yo lo haré!"
+    ],
+    "90430406": [
+      "I'll get this done properly!",
+      "¡Lo haré como se debe!"
+    ],
+    "90430541": [
+      "Indy's so cute. Would you stop getting in the way?!",
+      "Indy es tan adorable. ¡¿Puedes dejar de estorbar?!"
+    ],
+    "90430561": [
+      "Power is overflowing in me right now! Just kidding ♪",
+      "¡Ahora mismo reboso de poder! Es broma ♪"
+    ],
+    "90430591": [
+      "Fire!",
+      "¡Fuego!"
+    ],
+    "90430592": [
+      "Boom!",
+      "¡Bum!"
+    ],
+    "90430593": [
+      "Gooo!",
+      "¡Vamooos!"
+    ],
+    "90430594": [
+      "My feelings for Indy will explode!",
+      "¡Lo que siento por Indy está por estallar!"
+    ],
+    "90430595": [
+      "Full power attaaack!",
+      "¡Ataque a toda potenciaaa!"
+    ],
+    "90430596": [
+      "Indy! This is the true power of your sister!",
+      "¡Indy! ¡Este es el verdadero poder de tu hermana!"
+    ],
+    "90430861": [
+      "We did it, Indy!",
+      "¡Lo logramos, Indy!"
+    ],
+    "90430862": [
+      "Your big sister did her best!",
+      "¡Tu hermana mayor lo dio todo!"
+    ],
+    "90430863": [
+      "Yup!\nIndy really IS cute.",
+      "¡Sí!\nIndy sí que es adorable."
+    ],
+    "90430871": [
+      "Indy's the BEST!",
+      "¡Indy es la MEJOR!"
+    ],
+    "90430872": [
+      "That was perfect!",
+      "¡Salió perfecto!"
+    ],
+    "90430873": [
+      "Perfect!",
+      "¡Perfecto!"
+    ],
+    "90430881": [
+      "Indy...\nI'm sorry...",
+      "Indy...\nLo siento..."
+    ],
+    "90440401": [
+      "All ships, battle positions!",
+      "¡Todas las naves, a sus puestos de combate!"
+    ],
+    "90440402": [
+      "I have no intention of losing.",
+      "No tengo intención de perder."
+    ],
+    "90440403": [
+      "My, I'm always full power during battles.",
+      "Vaya, en combate siempre lo doy todo."
+    ],
+    "90440404": [
+      "You can leave this to me.",
+      "Puedes dejármelo a mí."
+    ],
+    "90440405": [
+      "It's my turn.",
+      "Es mi turno."
+    ],
+    "90440406": [
+      "I won't be holding back.",
+      "No me voy a contener."
+    ],
+    "90440541": [
+      "Deploy shield!",
+      "¡Desplieguen el escudo!"
+    ],
+    "90440591": [
+      "Full power, all out!",
+      "¡A toda potencia, con todo!"
+    ],
+    "90440592": [
+      "I'm going!",
+      "¡Allá voy!"
+    ],
+    "90440593": [
+      "Haah!!",
+      "¡Jaaa!"
+    ],
+    "90440594": [
+      "I'll bet everything on the power I hold.",
+      "Lo apostaré todo a mi poder."
+    ],
+    "90440595": [
+      "It was wrong of you to stand against me.",
+      "Fue un error enfrentarte a mí."
+    ],
+    "90440596": [
+      "Are you prepared?\r\nHave you said your prayers?",
+      "¿Estás listo?\r\n¿Ya rezaste?"
+    ],
+    "90440861": [
+      "Hehe, how was that?",
+      "Je, je. ¿Qué tal estuvo?"
+    ],
+    "90440862": [
+      "This was expected.",
+      "Era de esperarse."
+    ],
+    "90440863": [
+      "I wanted more resistance than that.",
+      "Esperaba que opusieran más resistencia."
+    ],
+    "90440871": [
+      "Es ist perfekt!",
+      "Es ist perfekt!"
+    ],
+    "90440872": [
+      "A complete victory. We've done it.",
+      "Una victoria total. Lo logramos."
+    ],
+    "90440873": [
+      "It's already over.\nI don't think I had enough.",
+      "Ya se acabó.\nCreo que me quedé con ganas de más."
+    ],
+    "90440881": [
+      "I can't believe this happened...",
+      "No puedo creer que haya pasado esto..."
+    ],
+    "90450404": [
+      "I'll be sure to finish this.",
+      "Me aseguraré de acabar con esto."
+    ],
+    "90450405": [
+      "This won't be like last time!",
+      "¡Esto no será como la última vez!"
+    ],
+    "90450406": [
+      "Leave this to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90460404": [
+      "Got it.",
+      "Entendido."
+    ],
+    "90460405": [
+      "Okay.",
+      "De acuerdo."
+    ],
+    "90460406": [
+      "Yes.",
+      "Sí."
+    ],
+    "90470404": [
+      "Got it.",
+      "Entendido."
+    ],
+    "90470405": [
+      "Let me go!",
+      "¡Déjame ir!"
+    ],
+    "90470406": [
+      "O-Okay! I'll do my best!",
+      "¡E-Está bien! ¡Daré lo mejor de mí!"
+    ],
+    "90480404": [
+      "O-Okay.",
+      "E-Está bien."
+    ],
+    "90480405": [
+      "I must do... what I can.",
+      "Debo hacer... lo que pueda."
+    ],
+    "90480406": [
+      "I-I'll try my best!",
+      "¡H-Haré todo lo posible!"
+    ],
+    "90490404": [
+      "T-There's nothing we can do!",
+      "¡N-No podemos hacer nada!"
+    ],
+    "90490405": [
+      "Just leave it to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90490406": [
+      "It look you long enough to ask me!",
+      "¡Ya era hora de que me lo pidieras!"
+    ],
+    "90610401": [
+      "I shall lead everyone\nto victory!",
+      "¡Las guiaré a todas\nhacia la victoria!"
+    ],
+    "90610402": [
+      "It is finally time.",
+      "Por fin ha llegado el momento."
+    ],
+    "90610403": [
+      "All ships, battle positions!",
+      "¡Todas las naves, a sus puestos de combate!"
+    ],
+    "90610404": [
+      "Not a problem.",
+      "Sin problema."
+    ],
+    "90610405": [
+      "I am certain I can do this.",
+      "Estoy segura de que puedo hacerlo."
+    ],
+    "90610406": [
+      "Very well.",
+      "Muy bien."
+    ],
+    "90610561": [
+      "My aim is perfect.",
+      "Mi puntería es perfecta."
+    ],
+    "90610591": [
+      "This is my full power.",
+      "Este es todo mi poder."
+    ],
+    "90610592": [
+      "You will not be forgiven!",
+      "¡No habrá perdón para ti!"
+    ],
+    "90610593": [
+      "All bullets fire!",
+      "¡Fuego con toda la artillería!"
+    ],
+    "90610594": [
+      "You will not escape!",
+      "¡No escaparás!"
+    ],
+    "90610595": [
+      "We shall go gracefully!",
+      "¡Avancemos con elegancia!"
+    ],
+    "90610596": [
+      "I shall lead us to victory!",
+      "¡Las llevaré a la victoria!"
+    ],
+    "90610861": [
+      "Hehe. We have done it.",
+      "Je, je. Lo conseguimos."
+    ],
+    "90610862": [
+      "This was expected.",
+      "Era de esperarse."
+    ],
+    "90610863": [
+      "A successful operation!",
+      "¡Operación exitosa!"
+    ],
+    "90610871": [
+      "A complete victory!",
+      "¡Una victoria total!"
+    ],
+    "90610872": [
+      "This was the optimal result.",
+      "Fue el mejor resultado posible."
+    ],
+    "90610873": [
+      "This was befitting the title of strongest.",
+      "Estuvo a la altura del título de la más fuerte."
+    ],
+    "90610881": [
+      "Ngh... I lacked the strength...",
+      "Mmm... Me faltó fuerza..."
+    ],
+    "90620401": [
+      "Um, yes... whenever you're ready...",
+      "Eh, sí... Cuando quieran..."
+    ],
+    "90620402": [
+      "Rgh... fine, I'll just do it!",
+      "Argh... ¡Bueno, lo haré y ya!"
+    ],
+    "90620403": [
+      "Suruga here. I'll begin.",
+      "Aquí Suruga. Comienzo."
+    ],
+    "90620404": [
+      "I-It's me.",
+      "S-Soy yo."
+    ],
+    "90620405": [
+      "Eek. I can do this... ",
+      "Ay. Puedo hacerlo..."
+    ],
+    "90620406": [
+      "Roger...",
+      "Entendido..."
+    ],
+    "90620541": [
+      "Don't neglect your defense!",
+      "¡No descuides la defensa!"
+    ],
+    "90620561": [
+      "I'll boost you already!",
+      "¡Ya voy a reforzarte!"
+    ],
+    "90620591": [
+      "Haha!",
+      "¡Ja, ja!"
+    ],
+    "90620592": [
+      "Let's go!!",
+      "¡Vamos!"
+    ],
+    "90620593": [
+      "With this...!!",
+      "¡Con esto...!"
+    ],
+    "90620594": [
+      "I won't go easy on you anymore!!",
+      "¡Ya no me voy a contener!"
+    ],
+    "90620595": [
+      "You're gonna regret being here!",
+      "¡Te vas a arrepentir de estar aquí!"
+    ],
+    "90620596": [
+      "I'll blow you awaaay!!",
+      "¡Te mandaré a volaaaar!"
+    ],
+    "90620861": [
+      "I guess that was alright.",
+      "Supongo que estuvo bien."
+    ],
+    "90620862": [
+      "There. It's over...",
+      "Ya. Se acabó..."
+    ],
+    "90620863": [
+      "Is it okay if I go home now?",
+      "¿Ya puedo irme a casa?"
+    ],
+    "90620871": [
+      "Huh? That actually went... well?",
+      "¿Eh? ¿De verdad salió... bien?"
+    ],
+    "90620872": [
+      "No one can complain now, right?",
+      "Ahora nadie puede quejarse, ¿verdad?"
+    ],
+    "90620873": [
+      "Hehe. Well... I suppose this works for me.",
+      "Je, je. Bueno... supongo que así está bien."
+    ],
+    "90620881": [
+      "I need a written apology... right?",
+      "Tengo que disculparme por escrito... ¿verdad?"
+    ],
+    "90630401": [
+      "Show them the might of the Sakura Empire!",
+      "¡Muéstrenles el poder de Sakura Empire!"
+    ],
+    "90630402": [
+      "To battle!",
+      "¡A la batalla!"
+    ],
+    "90630403": [
+      "Everyone, proceed with caution!",
+      "¡Avancen todas con cautela!"
+    ],
+    "90630404": [
+      "Very well.",
+      "Muy bien."
+    ],
+    "90630405": [
+      "Leave it to me.",
+      "Déjamelo a mí."
+    ],
+    "90630406": [
+      "Let's go!",
+      "¡Vamos!"
+    ],
+    "90630531": [
+      "Tremble in fear at the power of the Big Seven!",
+      "¡Tiembla ante el poder de las Big Seven!"
+    ],
+    "90630561": [
+      "I hope this will be of help.",
+      "Espero que esto sea de ayuda."
+    ],
+    "90630591": [
+      "Here we go!!",
+      "¡Allá vamos!"
+    ],
+    "90630592": [
+      "I will fire!!",
+      "¡Abriré fuego!"
+    ],
+    "90630593": [
+      "I will do this!!",
+      "¡Lo haré!"
+    ],
+    "90630594": [
+      "I have nothing against you...\nbut this is fate.",
+      "No tengo nada contra ti...\npero así lo dicta el destino."
+    ],
+    "90630595": [
+      "You will regret\nhaving opposed me.",
+      "Te arrepentirás\nde haberte opuesto a mí."
+    ],
+    "90630596": [
+      "I will blow away your soul!",
+      "¡Arrasaré con tu alma!"
+    ],
+    "90630861": [
+      "I hope this battle will become\nthe foundation for peace...",
+      "Espero que esta batalla\nsiente las bases de la paz..."
+    ],
+    "90630862": [
+      "You endured much for this, everyone!",
+      "¡Todas soportaron mucho para llegar hasta aquí!"
+    ],
+    "90630863": [
+      "The outcome was most excellent.",
+      "El resultado fue excelente."
+    ],
+    "90630871": [
+      "Splendid fruits of battle.",
+      "Magníficos frutos de la batalla."
+    ],
+    "90630872": [
+      "This was a significant battle.",
+      "Esta fue una batalla importante."
+    ],
+    "90630873": [
+      "Perhaps we have come closer\nto an era without war...",
+      "Quizá nos hayamos acercado\na una era sin guerras..."
+    ],
+    "90630881": [
+      "It cannot be... I...",
+      "No puede ser... Yo..."
+    ],
+    "90640401": [
+      "I-I'm scared...\nI-I'll do my best!",
+      "T-Tengo miedo...\n¡H-Haré todo lo que pueda!"
+    ],
+    "90640402": [
+      "Big sister! I'll do my best!",
+      "¡Hermana! ¡Daré lo mejor de mí!"
+    ],
+    "90640403": [
+      "I-I'm gonna go anyway!",
+      "¡I-Iré de todos modos!"
+    ],
+    "90640404": [
+      "I'll do my be— WAHHH! My weapon!",
+      "¡Daré lo mejor de mí...! ¡Aaaah! ¡Mi arma!"
+    ],
+    "90640405": [
+      "Okay! I'm all rea— AHHH!",
+      "¡Bien! Ya estoy lis... ¡Aaaah!"
+    ],
+    "90640406": [
+      "I can help!",
+      "¡Puedo ayudar!"
+    ],
+    "90640531": [
+      "Goooo!",
+      "¡Vamooos!"
+    ],
+    "90640561": [
+      "Do your best, everyone!",
+      "¡Den lo mejor de sí, chicas!"
+    ],
+    "90640591": [
+      "I-I'll do this!",
+      "¡Y-Yo lo haré!"
+    ],
+    "90640592": [
+      "Full power!",
+      "¡A toda potencia!"
+    ],
+    "90640593": [
+      "Please!",
+      "¡Por favor!"
+    ],
+    "90640594": [
+      "How... is this?!",
+      "¡¿Qué... tal esto?!"
+    ],
+    "90640595": [
+      "Ei, ei, eeeei!",
+      "¡Ey, ey, eeey!"
+    ],
+    "90640596": [
+      "C-Come on...!",
+      "¡V-Vamos...!"
+    ],
+    "90640861": [
+      "We did it! We won!",
+      "¡Lo logramos! ¡Ganamos!"
+    ],
+    "90640862": [
+      "I was able to help out!",
+      "¡Pude ayudar!"
+    ],
+    "90640863": [
+      "I did my best!",
+      "¡Lo di todo!"
+    ],
+    "90640871": [
+      "H-Hey, hey, hey!\nAmazing! This is amazing!",
+      "¡O-Oigan, oigan, oigan!\n¡Increíble! ¡Esto es increíble!"
+    ],
+    "90640872": [
+      "I worked hard, right?!\nI did well, right?!",
+      "¡¿Me esforcé mucho, verdad?!\n¡¿Lo hice bien?!"
+    ],
+    "90640873": [
+      "W-We did it, we did it! Yaaay!",
+      "¡L-Lo logramos, lo logramos! ¡Bien!"
+    ],
+    "90640881": [
+      "Big sister... I'm sorry...",
+      "Hermana... Lo siento..."
+    ],
+    "90650401": [
+      "Justice is on our side.",
+      "La justicia está de nuestro lado."
+    ],
+    "90650402": [
+      "The time has finally arrived.",
+      "Por fin ha llegado el momento."
+    ],
+    "90650403": [
+      "Let us go with grace.",
+      "Vayamos con gracia."
+    ],
+    "90650404": [
+      "Not a problem.",
+      "Sin problema."
+    ],
+    "90650405": [
+      "You can always count on me.",
+      "Siempre puedes contar conmigo."
+    ],
+    "90650406": [
+      "Understood.",
+      "Entendido."
+    ],
+    "90650531": [
+      "We shall go with elegance.",
+      "Avanzaremos con elegancia."
+    ],
+    "90650591": [
+      "This is where it truly begins.",
+      "Aquí empieza de verdad."
+    ],
+    "90650592": [
+      "How do you do?",
+      "¿Cómo estás?"
+    ],
+    "90650593": [
+      "Here I go...!",
+      "¡Allá voy...!"
+    ],
+    "90650594": [
+      "You will not be forgiven for standing against us.",
+      "No habrá perdón para quien se enfrente a nosotras."
+    ],
+    "90650595": [
+      "I shall go forth with all of my strength.",
+      "Avanzaré con todas mis fuerzas."
+    ],
+    "90650596": [
+      "My elegance is not merely for show.",
+      "Mi elegancia va más allá de las apariencias."
+    ],
+    "90650861": [
+      "This victory was inevitable.",
+      "Esta victoria era inevitable."
+    ],
+    "90650862": [
+      "It seems we fought well.",
+      "Parece que luchamos bien."
+    ],
+    "90650863": [
+      "I have no objections.",
+      "No tengo objeciones."
+    ],
+    "90650871": [
+      "This victory was quite perfect.",
+      "Una victoria impecable."
+    ],
+    "90650872": [
+      "We obtained the best results\r\nbecause we had the best strategies.",
+      "Logramos los mejores resultados\r\nporque usamos las mejores estrategias."
+    ],
+    "90650873": [
+      "Let us continue at this pace.",
+      "Sigamos a este ritmo."
+    ],
+    "90650881": [
+      "I will make sure to build up my\npower for the next time.",
+      "Me aseguraré de hacerme más fuerte\npara la próxima vez."
+    ],
+    "90660401": [
+      "You may fight me all at once!",
+      "¡Pueden enfrentarme todos a la vez!"
+    ],
+    "90660402": [
+      "Follow me!",
+      "¡Síganme!"
+    ],
+    "90660403": [
+      "Are you prepared?",
+      "¿Estás listo?"
+    ],
+    "90660404": [
+      "My turn!",
+      "¡Mi turno!"
+    ],
+    "90660405": [
+      "I'll show you how I battle.",
+      "Te mostraré cómo lucho."
+    ],
+    "90660406": [
+      "Leave it to me.",
+      "Déjamelo a mí."
+    ],
+    "90660541": [
+      "Let us strengthen our defense.",
+      "Reforcemos nuestra defensa."
+    ],
+    "90660591": [
+      "Pay close attention.",
+      "Presta mucha atención."
+    ],
+    "90660592": [
+      "Don't underestimate me.",
+      "No me subestimes."
+    ],
+    "90660593": [
+      "Try and dodge this.",
+      "Intenta esquivar esto."
+    ],
+    "90660594": [
+      "I'll destroy them.",
+      "Los destruiré."
+    ],
+    "90660595": [
+      "Regrettably,\nit's time to say goodbye.",
+      "Por desgracia,\nes hora de despedirse."
+    ],
+    "90660596": [
+      "Sleep quietly.",
+      "Duerme en paz."
+    ],
+    "90660861": [
+      "Not a bad outcome.",
+      "Nada mal."
+    ],
+    "90660862": [
+      "We'll connect this victory to the next.",
+      "Esta victoria nos llevará a la siguiente."
+    ],
+    "90660863": [
+      "They were rather formidable.",
+      "Eran unos rivales formidables."
+    ],
+    "90660871": [
+      "I expected these results.",
+      "Esperaba un resultado así."
+    ],
+    "90660872": [
+      "It seems I was able to put my\ncombat experience to good use.",
+      "Parece que pude aprovechar bien\nmi experiencia en combate."
+    ],
+    "90660873": [
+      "That was incredible skill.",
+      "Eso fue una muestra de habilidad extraordinaria."
+    ],
+    "90660881": [
+      "How could I let this happen...?",
+      "¿Cómo pude permitir que esto pasara...?"
+    ],
+    "90670404": [
+      "Let me take care of it!",
+      "¡Déjame encargarme!"
+    ],
+    "90670405": [
+      "You can expect great things.",
+      "Puedes esperar grandes cosas."
+    ],
+    "90670406": [
+      "Alright! Let's do this!",
+      "¡Bien! ¡Vamos allá!"
+    ],
+    "90680404": [
+      "Got it! Leave it to me!",
+      "¡Entendido! ¡Déjamelo a mí!"
+    ],
+    "90680405": [
+      "Let's go all out!",
+      "¡Vamos con todo!"
+    ],
+    "90680406": [
+      "I'm so good at using my body!",
+      "¡Sé muy bien cómo usar mi cuerpo!"
+    ],
+    "90690404": [
+      "Leave it to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90690405": [
+      "I will fulfill your expectation.",
+      "Estaré a la altura de tus expectativas."
+    ],
+    "90690406": [
+      "Your confidence in me makes me blush.",
+      "Tu confianza en mí me sonroja."
+    ],
+    "90700404": [
+      "Me?",
+      "¿Yo?"
+    ],
+    "90700405": [
+      "What?!",
+      "¡¿Qué?!"
+    ],
+    "90700406": [
+      "Me...?!",
+      "¡¿Yo...?!"
+    ],
+    "90710404": [
+      "Roger.",
+      "Entendido."
+    ],
+    "90710405": [
+      "Yeah!",
+      "¡Sí!"
+    ],
+    "90710406": [
+      "Let's battle!",
+      "¡A luchar!"
+    ],
+    "90720404": [
+      "Leave it to Rodney!",
+      "¡Déjaselo a Rodney!"
+    ],
+    "90720405": [
+      "I'm up!",
+      "¡Me toca!"
+    ],
+    "90720406": [
+      "Is it my turn?",
+      "¿Es mi turno?"
+    ],
+    "90810401": [
+      "You can all keep on sinking... hahaha...",
+      "Pueden seguir hundiéndose... Ja, ja, ja..."
+    ],
+    "90810402": [
+      "It seems you are worth exterminating.",
+      "Parece que vale la pena exterminarte."
+    ],
+    "90810403": [
+      "Ahahaha!",
+      "¡Ja, ja, ja!"
+    ],
+    "90810404": [
+      "Did you say something?",
+      "¿Dijiste algo?"
+    ],
+    "90810405": [
+      "Right. Leave it to me.",
+      "Bien. Déjamelo a mí."
+    ],
+    "90810406": [
+      "Is it okay if I... sink everyone?",
+      "¿Está bien si... los hundo a todos?"
+    ],
+    "90810561": [
+      "My love is invincible.",
+      "Mi amor es invencible."
+    ],
+    "90810591": [
+      "There!",
+      "¡Ahí!"
+    ],
+    "90810592": [
+      "More!",
+      "¡Más!"
+    ],
+    "90810593": [
+      "Here!",
+      "¡Aquí!"
+    ],
+    "90810594": [
+      "There... there... there!",
+      "¡Ahí... ahí... ahí!"
+    ],
+    "90810595": [
+      "More... more, even more... ahahaha!",
+      "¡Más... más, todavía más... ja, ja, ja!"
+    ],
+    "90810596": [
+      "Let me crush you!",
+      "¡Deja que te aplaste!"
+    ],
+    "90810861": [
+      "Didn't you'd expect us to win?",
+      "¿No esperabas que ganáramos?"
+    ],
+    "90810862": [
+      "It seems I failed to crush a few of them.",
+      "Parece que me faltó aplastar a unos cuantos."
+    ],
+    "90810863": [
+      "This was the expected result.",
+      "Era el resultado esperado."
+    ],
+    "90810871": [
+      "I feel so refreshed.",
+      "Me siento como nueva."
+    ],
+    "90810872": [
+      "It is fine and well to call this perfection.",
+      "A esto bien se le puede llamar perfección."
+    ],
+    "90810873": [
+      "Everyone has sunk... ahaha... this is it.",
+      "Todos se han hundido... Ja, ja... esto es todo."
+    ],
+    "90810881": [
+      "Even while I was here...",
+      "Y eso que yo estaba aquí..."
+    ],
+    "90820401": [
+      "Don't be defeated so easily, alright?",
+      "No caigas tan fácilmente, ¿de acuerdo?"
+    ],
+    "90820402": [
+      "Haha. You seem like an opponent I'll enjoy.",
+      "Ja, ja. Pareces un rival con el que me divertiré."
+    ],
+    "90820403": [
+      "Now, let's exterminate everyone.",
+      "Bien, vamos a exterminarlos a todos."
+    ],
+    "90820404": [
+      "Not a problem.",
+      "Sin problema."
+    ],
+    "90820405": [
+      "You can look forward to my battle.",
+      "Ya verás cómo lucho."
+    ],
+    "90820406": [
+      "Right. Understood.",
+      "Bien. Entendido."
+    ],
+    "90820561": [
+      "Only the strong will be left\nstanding on the battlefield!",
+      "¡Solo los fuertes seguirán\nen pie en el campo de batalla!"
+    ],
+    "90820591": [
+      "There's no time to escape.",
+      "Ya no te queda tiempo para escapar."
+    ],
+    "90820592": [
+      "Dance on the palm of my hand!",
+      "¡Baila en la palma de mi mano!"
+    ],
+    "90820593": [
+      "You may struggle, okay?",
+      "Puedes resistirte, ¿de acuerdo?"
+    ],
+    "90820594": [
+      "Hehe. It's time to destroy everyone.",
+      "Je, je. Hora de destruirlos a todos."
+    ],
+    "90820595": [
+      "Burn into your eyes the sight of the powerful!",
+      "¡Grábate bien en los ojos la imagen de los fuertes!"
+    ],
+    "90820596": [
+      "Weaklings won't be able to withstand this attack.",
+      "Los débiles no aguantarán este ataque."
+    ],
+    "90820861": [
+      "We'll return home safely.",
+      "Volveremos a casa a salvo."
+    ],
+    "90820862": [
+      "There's no place in need of repair,\nbut it would be best to check.",
+      "Nada necesita reparación,\npero será mejor comprobarlo."
+    ],
+    "90820863": [
+      "We'll have to check the\nresults of our battle.",
+      "Tendremos que comprobar\nlos resultados del combate."
+    ],
+    "90820871": [
+      "Now, time for the wonderful, wonderful\nconfirmation of our battle results.",
+      "Bien, llegó el maravilloso, maravilloso\nmomento de comprobar los resultados."
+    ],
+    "90820872": [
+      "Those that are standing here\nhave proved their strength.",
+      "Quienes siguen aquí en pie\nhan demostrado su fuerza."
+    ],
+    "90820873": [
+      "This flavor... can never be tasted\nby those who are weak.",
+      "Este sabor... los débiles\njamás podrán probarlo."
+    ],
+    "90820881": [
+      "Hahaha... I'll make you regret this!",
+      "Ja, ja, ja... ¡Haré que te arrepientas!"
+    ],
+    "90830401": [
+      "For a world where there is no conflict!",
+      "¡Por un mundo sin conflictos!"
+    ],
+    "90830402": [
+      "I wonder how long we must battle...",
+      "Me pregunto cuánto más tendremos que luchar..."
+    ],
+    "90830403": [
+      "Enterprise, engaging!",
+      "¡Enterprise, al combate!"
+    ],
+    "90830404": [
+      "Leave it to me.",
+      "Déjamelo a mí."
+    ],
+    "90830405": [
+      "I'll meet your expectations.",
+      "Estaré a la altura de tus expectativas."
+    ],
+    "90830406": [
+      "Don't hesitate. Let's move.",
+      "No titubees. En marcha."
+    ],
+    "90830531": [
+      "I'll show you true strength!",
+      "¡Te mostraré la verdadera fuerza!"
+    ],
+    "90830591": [
+      "Time to mow down the enemy.",
+      "Hora de arrasar con el enemigo."
+    ],
+    "90830592": [
+      "I'll make the impossible, possible!",
+      "¡Haré posible lo imposible!"
+    ],
+    "90830593": [
+      "All bullets, ready to fire!",
+      "¡Preparen toda la artillería!"
+    ],
+    "90830594": [
+      "I'll show you my full power.",
+      "Te mostraré todo mi poder."
+    ],
+    "90830595": [
+      "Take this!",
+      "¡Toma esto!"
+    ],
+    "90830596": [
+      "With this, it's over!",
+      "¡Con esto se acaba!"
+    ],
+    "90830861": [
+      "We can't be satisfied with this result.",
+      "No podemos conformarnos con este resultado."
+    ],
+    "90830862": [
+      "Let's celebrate this victory together.",
+      "Celebremos juntas esta victoria."
+    ],
+    "90830863": [
+      "Let us utilize this experience for the next time.",
+      "Aprovechemos esta experiencia la próxima vez."
+    ],
+    "90830871": [
+      "With this, we've come closer to\na world without conflict.",
+      "Con esto, nos acercamos\na un mundo sin conflictos."
+    ],
+    "90830872": [
+      "Now, let's proceed to the next battle.",
+      "Bien, pasemos a la siguiente batalla."
+    ],
+    "90830873": [
+      "We were able to achieve the greatest result!",
+      "¡Conseguimos el mejor resultado posible!"
+    ],
+    "90830881": [
+      "Rgh... this is... as far as I go, isn't it?",
+      "Argh... hasta aquí... llegué, ¿verdad?"
+    ],
+    "90840401": [
+      "I wonder what's going to happen today?",
+      "¿Qué pasará hoy?"
+    ],
+    "90840402": [
+      "Woah...they seem kinda strong, you know?",
+      "Vaya... Parecen bastante fuertes, ¿no?"
+    ],
+    "90840403": [
+      "I'll do my best!",
+      "¡Daré lo mejor de mí!"
+    ],
+    "90840404": [
+      "Hi, hi! Saratoga's on the scene!",
+      "¡Hola, hola! ¡Ya llegó Saratoga!"
+    ],
+    "90840405": [
+      "Get ready for this!",
+      "¡Prepárate para esto!"
+    ],
+    "90840406": [
+      "Look at me!",
+      "¡Mírame!"
+    ],
+    "90840531": [
+      "I'll show you my trump card!",
+      "¡Te mostraré mi as bajo la manga!"
+    ],
+    "90840561": [
+      "Everyooone, do your best!",
+      "¡Chicaaas, den lo mejor de sí!"
+    ],
+    "90840591": [
+      "I wonder what's going to happen today?",
+      "¿Qué pasará hoy?"
+    ],
+    "90840592": [
+      "Goooo!",
+      "¡Vamooos!"
+    ],
+    "90840593": [
+      "Look forward to this!",
+      "¡Ya verás lo que viene!"
+    ],
+    "90840594": [
+      "Saratoga's on stage!",
+      "¡Saratoga sube al escenario!"
+    ],
+    "90840595": [
+      "You can let your guard down!",
+      "¡Puedes bajar la guardia!"
+    ],
+    "90840596": [
+      "I'll show you my true power!",
+      "¡Te mostraré mi verdadero poder!"
+    ],
+    "90850401": [
+      "Let's all have a party together!",
+      "¡Hagamos una fiesta entre todas!"
+    ],
+    "90850402": [
+      "I'll really scare you.",
+      "Te voy a dar un buen susto."
+    ],
+    "90850403": [
+      "Hehehe.. I'll give you a shock!",
+      "Je, je, je... ¡Te llevarás un buen sobresalto!"
+    ],
+    "90850404": [
+      "You can see this ghost?!",
+      "¡¿Puedes ver a este fantasma?!"
+    ],
+    "90850405": [
+      "Hey, hey!",
+      "¡Oye, oye!"
+    ],
+    "90850406": [
+      "You're gonna learn to fear me.",
+      "Aprenderás a temerme."
+    ],
+    "90850561": [
+      "Everyone, just a little more!",
+      "¡Chicas, un poco más!"
+    ],
+    "90850571": [
+      "Waah...",
+      "Ay..."
+    ],
+    "90850591": [
+      "Full power mode!",
+      "¡Modo máxima potencia!"
+    ],
+    "90850592": [
+      "I won't forgive you!",
+      "¡No te perdonaré!"
+    ],
+    "90850593": [
+      "Here we go!",
+      "¡Vamos allá!"
+    ],
+    "90850594": [
+      "Long Island, going!",
+      "¡Long Island, en marcha!"
+    ],
+    "90850595": [
+      "Hehe... this is my full power!",
+      "Je, je... ¡Este es todo mi poder!"
+    ],
+    "90850596": [
+      "I won't let you escape!",
+      "¡No dejaré que escapes!"
+    ],
+    "90850861": [
+      "I won. Praise me!",
+      "Gané. ¡Felicítame!"
+    ],
+    "90850862": [
+      "That was good.",
+      "Eso estuvo bien."
+    ],
+    "90850863": [
+      "Hehehe.",
+      "Je, je, je."
+    ],
+    "90850871": [
+      "That was perfect!",
+      "¡Salió perfecto!"
+    ],
+    "90850872": [
+      "Aren't I amazing?",
+      "¿A que soy increíble?"
+    ],
+    "90850873": [
+      "We cleared it!",
+      "¡Superamos la misión!"
+    ],
+    "90850881": [
+      "Oogh. What is this?",
+      "Uf... ¿Qué es esto?"
+    ],
+    "90860401": [
+      "Let us fight for peace.",
+      "Luchemos por la paz."
+    ],
+    "90860402": [
+      "I would like to reduce the chances for duties.",
+      "Quisiera que hiciera falta luchar menos."
+    ],
+    "90860403": [
+      "Peace and love to the oceans...",
+      "Paz y amor para los océanos..."
+    ],
+    "90860404": [
+      "Leave it to me.",
+      "Déjamelo a mí."
+    ],
+    "90860405": [
+      "Understood.",
+      "Entendido."
+    ],
+    "90860406": [
+      "If you'll have me.",
+      "Si aceptas mi ayuda."
+    ],
+    "90860541": [
+      "I shall protect you with holy light!",
+      "¡Te protegeré con la luz sagrada!"
+    ],
+    "90860591": [
+      "Please do not run away.",
+      "Por favor, no huyas."
+    ],
+    "90860592": [
+      "I swear to protect everyone.",
+      "Juro protegerlas a todas."
+    ],
+    "90860593": [
+      "I pull through when most important!",
+      "¡Respondo cuando más importa!"
+    ],
+    "90860594": [
+      "Please become the foundation for peace.",
+      "Por favor, sé la base sobre la que se alce la paz."
+    ],
+    "90860595": [
+      "Change love and light to power! Just kidding. ♪",
+      "¡Amor y luz, transfórmense en poder! Es broma. ♪"
+    ],
+    "90860596": [
+      "I shall be going all out.",
+      "Voy a emplear todo mi poder."
+    ],
+    "90860861": [
+      "Well done.",
+      "Bien hecho."
+    ],
+    "90860862": [
+      "Is your back stiff?\nI shall massage it for you.",
+      "¿Tienes la espalda tensa?\nTe daré un masaje."
+    ],
+    "90860863": [
+      "I am relieved we are safe.",
+      "Me alivia que estemos a salvo."
+    ],
+    "90860871": [
+      "Truly, a job well done.\r\nPlease let me reward you.",
+      "De verdad, un gran trabajo.\r\nPermíteme recompensarte."
+    ],
+    "90860872": [
+      "It seems we've won with\nan excellent condition.",
+      "Parece que ganamos\ny quedamos en excelentes condiciones."
+    ],
+    "90860873": [
+      "You must be tired, yes?\r\nI shall give you a massage.",
+      "Se te nota el cansancio, ¿verdad?\r\nTe daré un masaje."
+    ],
+    "90860881": [
+      "We shall retreat...",
+      "Nos retiraremos..."
+    ],
+    "90870401": [
+      "Leave logistical support to me...",
+      "Déjame el apoyo logístico..."
+    ],
+    "90870402": [
+      "I'll do my best!",
+      "¡Daré lo mejor de mí!"
+    ],
+    "90870403": [
+      "It's finally time...",
+      "Por fin llegó el momento..."
+    ],
+    "90870404": [
+      "Hehe. I'll do my best.",
+      "Je, je. Daré lo mejor de mí."
+    ],
+    "90870405": [
+      "You can count on me. I've got this!",
+      "Puedes contar conmigo. ¡Yo me encargo!"
+    ],
+    "90870406": [
+      "I can handle this!",
+      "¡Puedo con esto!"
+    ],
+    "90870551": [
+      "I'll save you!",
+      "¡Te salvaré!"
+    ],
+    "90870561": [
+      "Just try a little harder...",
+      "Solo un último esfuerzo..."
+    ],
+    "90870591": [
+      "Okay!",
+      "¡Está bien!"
+    ],
+    "90870592": [
+      "I can do this!",
+      "¡Puedo hacerlo!"
+    ],
+    "90870593": [
+      "Full power, from here on out!",
+      "¡De aquí en adelante, a toda potencia!"
+    ],
+    "90870594": [
+      "I won't let you escape!",
+      "¡No dejaré que escapes!"
+    ],
+    "90870595": [
+      "I'll do my best!",
+      "¡Daré lo mejor de mí!"
+    ],
+    "90870596": [
+      "Big sister Illustrious... watch me!",
+      "Hermana Illustrious... ¡mírame!"
+    ],
+    "90870861": [
+      "Hehe, I'm glad...",
+      "Je, je. Qué alegría..."
+    ],
+    "90870862": [
+      "We did our best!",
+      "¡Dimos lo mejor de nosotras!"
+    ],
+    "90870863": [
+      "I was able to help!",
+      "¡Pude ayudar!"
+    ],
+    "90870871": [
+      "That was perfect!",
+      "¡Salió perfecto!"
+    ],
+    "90870872": [
+      "That was an amazing victory!",
+      "¡Fue una victoria increíble!"
+    ],
+    "90870873": [
+      "Ugean, we did it!",
+      "¡Ugean, lo logramos!"
+    ],
+    "90870881": [
+      "Oogh. So disappointing...",
+      "Uf. Qué decepción..."
+    ],
+    "90880404": [
+      "Please leave it to me.",
+      "Por favor, déjamelo a mí."
+    ],
+    "90880405": [
+      "Let's do this.",
+      "Hagámoslo."
+    ],
+    "90880406": [
+      "I will do good work.",
+      "Haré un buen trabajo."
+    ],
+    "90890404": [
+      "Leave it to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90890405": [
+      "Got it!",
+      "¡Entendido!"
+    ],
+    "90890406": [
+      "Roger!",
+      "¡Recibido!"
+    ],
+    "90900404": [
+      "Okay.",
+      "De acuerdo."
+    ],
+    "90900405": [
+      "I'll go too.",
+      "Yo también iré."
+    ],
+    "90900406": [
+      "You need me?",
+      "¿Me necesitas?"
+    ],
+    "90910404": [
+      "Leave it to me.",
+      "Déjamelo a mí."
+    ],
+    "90910405": [
+      "I'll try my best.",
+      "Haré todo lo posible."
+    ],
+    "90910406": [
+      "Maybe I'll sing.",
+      "Quizá cante."
+    ],
+    "90920404": [
+      "Sally up!",
+      "¡A la carga!"
+    ],
+    "90920405": [
+      "I'm always ready!",
+      "¡Siempre estoy lista!"
+    ],
+    "90920406": [
+      "Ark Royal is here!",
+      "¡Aquí está Ark Royal!"
+    ],
+    "90930404": [
+      "Leave it to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "90930405": [
+      "Let's go!",
+      "¡Vamos!"
+    ],
+    "90930406": [
+      "I'm gonna beat you up!",
+      "¡Te voy a dar una paliza!"
+    ],
+    "91010401": [
+      "I am prepared to strengthen myself.",
+      "Estoy preparada para potenciarme."
+    ],
+    "91010402": [
+      "Is it almost over?",
+      "¿Ya casi terminó?"
+    ],
+    "91010403": [
+      "Hee hee hee hee...",
+      "Ji, ji, ji, ji..."
+    ],
+    "91010404": [
+      "Show me good data.",
+      "Muéstrame datos útiles."
+    ],
+    "91010405": [
+      "I have plenty of calculable resources.",
+      "Dispongo de muchos recursos de cálculo."
+    ],
+    "91010406": [
+      "I'll increase the amount of\r\nconcurrent processes.",
+      "Aumentaré la cantidad\r\nde procesos simultáneos."
+    ],
+    "91010531": [
+      "Do not sink from only this much damage, okay?",
+      "No te hundas con tan poco daño, ¿sí?"
+    ],
+    "91010541": [
+      "This is as much to expect from\na world with no fracture mechanics.",
+      "Era de esperarse en un mundo\nsin mecánica de fractura."
+    ],
+    "91010551": [
+      "I have a far greater wealth of experience\r\nwhen it comes to damage control.",
+      "Tengo mucha más experiencia\r\nen el control de averías."
+    ],
+    "91010594": [
+      "Sometimes, I do more than simply\r\nobserve, you know?",
+      "A veces hago más que limitarme\r\na observar, ¿sabes?"
+    ],
+    "91010595": [
+      "I wonder what results I will see.",
+      "Me pregunto qué resultados veré."
+    ],
+    "91010596": [
+      "Please do try and struggle, hee hee.",
+      "Por favor, intenta resistirte. Ji, ji."
+    ],
+    "91020401": [
+      "I can go anytime.",
+      "Puedo ir cuando quieran."
+    ],
+    "91020402": [
+      "Ha ha ha, it's my turn!",
+      "¡Ja, ja, ja, es mi turno!"
+    ],
+    "91020403": [
+      "Aww man, it's gonna be over.",
+      "Ay, no, ya se va a acabar."
+    ],
+    "91020404": [
+      "Ugh. Fine.",
+      "Uf. Está bien."
+    ],
+    "91020405": [
+      "Okay, sure.",
+      "Sí, claro."
+    ],
+    "91020406": [
+      "Hahaha! It's my turn!",
+      "¡Ja, ja, ja! ¡Es mi turno!"
+    ],
+    "91020531": [
+      "I'm gonna use a slightly stronger one!",
+      "¡Usaré uno un poquito más fuerte!"
+    ],
+    "91020541": [
+      "The Main Program will be upset\r\nif this breaks!",
+      "¡El Programa Principal se enojará\r\nsi esto se rompe!"
+    ],
+    "91020551": [
+      "Memory Release!",
+      "¡Liberación de memoria!"
+    ],
+    "91020594": [
+      "Try withstanding this!",
+      "¡Intenta resistir esto!"
+    ],
+    "91020595": [
+      "It's useless to run! This is the end!",
+      "¡De nada sirve correr! ¡Este es el fin!"
+    ],
+    "91020596": [
+      "I'll praise you if you can take this and live!",
+      "¡Te felicitaré si aguantas esto y sobrevives!"
+    ],
+    "91610404": [
+      "I've got this, nya!",
+      "¡Yo me encargo, nya!"
+    ],
+    "91610405": [
+      "Thank you, nya!",
+      "¡Gracias, nya!"
+    ],
+    "91610406": [
+      "Akashi's turn, nya!",
+      "¡Turno de Akashi, nya!"
+    ],
+    "91620404": [
+      "Okay!",
+      "¡Está bien!"
+    ],
+    "91620405": [
+      "Leave the work to me.",
+      "Déjame el trabajo a mí."
+    ],
+    "91620406": [
+      "I'm so pumped!",
+      "¡Qué emoción!"
+    ],
+    "91710404": [
+      "Leave it to me!",
+      "¡Déjamelo a mí!"
+    ],
+    "91710405": [
+      "Got it!",
+      "¡Entendido!"
+    ],
+    "91710406": [
+      "Let's go!",
+      "¡Vamos!"
+    ],
+    "90030531": [
+      "Booom!",
+      "¡Buuum!"
+    ],
+    "90150401": [
+      "If you aren't coming here,\nthen I'll be going to you...!",
+      "Si no vienes aquí,\n¡entonces yo iré por ti...!"
+    ],
+    "90150402": [
+      "Let us go and get rid of these pests~♪",
+      "Vamos a deshacernos de estas alimañas~♪"
+    ],
+    "90150403": [
+      "Now, let us go to battle!",
+      "Bien, ¡a la batalla!"
+    ],
+    "90150404": [
+      "I understand.",
+      "Entiendo."
+    ],
+    "90150405": [
+      "So, you've called for me!",
+      "¡Así que me has llamado!"
+    ],
+    "90150406": [
+      "I've been burning! ♪",
+      "¡Estoy que ardo! ♪"
+    ],
+    "90150531": [
+      "Please expire happily, okay?",
+      "Muere feliz, ¿sí?"
+    ],
+    "90150561": [
+      "My love is invincible!",
+      "¡Mi amor es invencible!"
+    ],
+    "90150591": [
+      "Too bad!",
+      "¡Qué lástima!"
+    ],
+    "90150592": [
+      "Ah ha! ♪",
+      "¡Ajá! ♪"
+    ],
+    "90150593": [
+      "Here I go...!!",
+      "¡Allá voy...!"
+    ],
+    "90150594": [
+      "Everything should just perish! Ah ha ha!!",
+      "¡Que perezca todo! ¡Ja, ja, ja!"
+    ],
+    "90150595": [
+      "Light shining true!",
+      "¡Que brille la luz con todo su esplendor!"
+    ],
+    "90150596": [
+      "You can no longer stop this!!",
+      "¡Ya no puedes detener esto!"
+    ],
+    "90150851": [
+      "大器晩成ですわ♪",
+      "Las grandes figuras tardan en madurar♪"
+    ],
+    "90150852": [
+      "いとをかし。なぁんて！",
+      "Qué deleite. ¡Es broma!"
+    ],
+    "90150853": [
+      "赤城さんには負けませんよぉ～",
+      "Akagi no me va a ganar~"
+    ],
+    "90150861": [
+      "It is all over.",
+      "Todo ha terminado."
+    ],
+    "90150862": [
+      "Things never go quite as expected...",
+      "Las cosas nunca salen del todo como esperaba..."
+    ],
+    "90150863": [
+      "I must persevere…\nFrom now on, I'll devote myself further.",
+      "Debo perseverar...\nDe ahora en adelante, me esforzaré aún más."
+    ],
+    "90150871": [
+      "Nothing feels better than this!",
+      "¡Nada se siente mejor!"
+    ],
+    "90150872": [
+      "A result that truly moves me!",
+      "¡Un resultado que me conmueve de verdad!"
+    ],
+    "90150873": [
+      "This is my normal condition!",
+      "¡Así es como suelo estar!"
+    ],
+    "90240591": [
+      "I won't go easy on you.",
+      "No me voy a contener."
+    ],
+    "90240592": [
+      "It is far too late now.",
+      "Ya es demasiado tarde."
+    ],
+    "90240593": [
+      "I shall go full power!",
+      "¡Iré a toda potencia!"
+    ],
+    "90240594": [
+      "You cannot escape from me.",
+      "No puedes escapar de mí."
+    ],
+    "90240595": [
+      "You are at fault for standing in our way.",
+      "Tú elegiste interponerte en nuestro camino."
+    ],
+    "90240596": [
+      "It is too late for regrets.",
+      "Es demasiado tarde para arrepentirse."
+    ],
+    "90340401": [
+      "Behold a first-class performance.",
+      "Contempla una actuación de primera."
+    ],
+    "90340402": [
+      "Day or night, I shall not lose\nin a naval battle!",
+      "¡De día o de noche, jamás perderé\nun combate naval!"
+    ],
+    "90340403": [
+      "I-I shall go lightly!",
+      "¡I-Iré con cuidado!"
+    ],
+    "90340404": [
+      "Let us go and attain victory.",
+      "Vayamos a conseguir la victoria."
+    ],
+    "90340405": [
+      "Let us go about things smartly.",
+      "Actuemos con inteligencia."
+    ],
+    "90340406": [
+      "I'm pleased to make your acquaintance.",
+      "Es un placer conocerte."
+    ],
+    "90340531": [
+      "I shall not disappoint!",
+      "¡No te decepcionaré!"
+    ],
+    "90340571": [
+      "Stay still!!",
+      "¡Quédate quieto!"
+    ],
+    "90340591": [
+      "With this!",
+      "¡Con esto!"
+    ],
+    "90340592": [
+      "My hidden ace!",
+      "¡Mi as bajo la manga!"
+    ],
+    "90340593": [
+      "Here I go...",
+      "Allá voy..."
+    ],
+    "90340594": [
+      "I shall fill the skies!",
+      "¡Llenaré los cielos!"
+    ],
+    "90340595": [
+      "Dance gracefully!",
+      "¡Baila con gracia!"
+    ],
+    "90340596": [
+      "I'm... not Tyranno!",
+      "¡No soy... Tyranno!"
+    ],
+    "90340851": [
+      "着実に積み重ねていきます",
+      "Seguiré avanzando paso a paso."
+    ],
+    "90340852": [
+      "人として更に成長したいですね",
+      "Quisiera seguir creciendo como persona."
+    ],
+    "90340853": [
+      "皆から尊敬されるように精進しますわ",
+      "Me esforzaré por ganarme el respeto de todos."
+    ],
+    "90340861": [
+      "We've done well.",
+      "Lo hicimos bien."
+    ],
+    "90340862": [
+      "I did what little I could.",
+      "Hice lo poco que pude."
+    ],
+    "90340863": [
+      "It wasn't the best, but…\nIt is past now.",
+      "Pudo haber salido mejor, pero...\nya quedó atrás."
+    ],
+    "90340871": [
+      "This is the most wonderful feeling,\nI'm so glad!",
+      "¡Es una sensación maravillosa!\n¡Qué alegría!"
+    ],
+    "90340872": [
+      "I'm quite pleased with this result!",
+      "¡Estoy muy satisfecha con este resultado!"
+    ],
+    "90340873": [
+      "I'm most grateful that we ended\nwith a wonderful result!",
+      "¡Agradezco mucho que hayamos terminado\ncon un resultado tan bueno!"
+    ],
+    "90500401": [
+      "Let us fulfill our mission!",
+      "¡Cumplamos nuestra misión!"
+    ],
+    "90500402": [
+      "If you want to sink yourself,\nit's now or never!",
+      "Si quieres hundirte por tu cuenta,\n¡es ahora o nunca!"
+    ],
+    "90500403": [
+      "I think it's impossible for you all...",
+      "Creo que es imposible para todos ustedes..."
+    ],
+    "90500404": [
+      "I'm excited to see what happens...",
+      "Me entusiasma ver qué pasará..."
+    ],
+    "90500405": [
+      "Hehe, please leave this to me.",
+      "Je, je, déjamelo a mí, por favor."
+    ],
+    "90500406": [
+      "I see a beautiful view!",
+      "¡Qué hermosa vista!"
+    ],
+    "90500531": [
+      "Mine is a little different from others.",
+      "El mío es un poco distinto de los demás."
+    ],
+    "90500541": [
+      "Mine is a little different from others.",
+      "El mío es un poco distinto de los demás."
+    ],
+    "90500591": [
+      "The time is right!",
+      "¡Es el momento!"
+    ],
+    "90500592": [
+      "Activating rigging!",
+      "¡Activando el equipo naval!"
+    ],
+    "90500593": [
+      "Now!",
+      "¡Ahora!"
+    ],
+    "90500594": [
+      "Did you think you could escape?!",
+      "¡¿Creías que podías escapar?!"
+    ],
+    "90500595": [
+      "You won't get off so easily!",
+      "¡No te librarás tan fácilmente!"
+    ],
+    "90500596": [
+      "I won't forgive you!!",
+      "¡No te perdonaré!"
+    ],
+    "90500851": [
+      "リラックスしていきましょう！",
+      "¡Tomémoslo con calma!"
+    ],
+    "90500852": [
+      "良いニュースですね",
+      "Es una buena noticia."
+    ],
+    "90500853": [
+      "うふふ……嫉妬しちゃっていいんですよ？",
+      "Je, je... Puedes tenerme envidia si quieres, ¿sabes?"
+    ],
+    "90500861": [
+      "Thank you, but you know,\nI'll be aiming even higher.",
+      "Gracias, pero ya sabes,\napuntaré todavía más alto."
+    ],
+    "90500862": [
+      "A disagreeable result...",
+      "Un resultado desagradable..."
+    ],
+    "90500863": [
+      "It was so good until then... Tch.",
+      "Todo iba tan bien hasta ese momento... Tsk."
+    ],
+    "90500871": [
+      "This battle result!\nDo you get it now?",
+      "¡Mira el resultado de la batalla!\n¿Ahora lo entiendes?"
+    ],
+    "90500872": [
+      "Overdoing it was just about perfect!",
+      "¡Excederme resultó casi perfecto!"
+    ],
+    "90500873": [
+      "How was that? Wasn't it\nmuch better than before!",
+      "¿Qué tal?\n¡¿A que salió mucho mejor que antes?!"
+    ],
+    "90550401": [
+      "Here is the fighting of the Le Fantasque class!",
+      "¡Así combate la clase Le Fantasque!"
+    ],
+    "90550402": [
+      "You will see the fantasy that runs on the waves.",
+      "Verás la fantasía que corre sobre las olas."
+    ],
+    "90550403": [
+      "The wicked blade of Vichya. I will go forth.",
+      "Soy la espada malvada de Vichya. Avanzaré."
+    ],
+    "90550404": [
+      "I am the wicked blade of Vichya Dominion...",
+      "Soy la espada malvada de Vichya Dominion..."
+    ],
+    "90550405": [
+      "Behold the power of the Le Fantasque class!",
+      "¡Contempla el poder de la clase Le Fantasque!"
+    ],
+    "90550406": [
+      "(Aahh, I want to go home alreadyyy...)",
+      "(Aaaaay, ya quiero irme a casaaa...)"
+    ],
+    "90550531": [
+      "I'll aim and fire full-power!",
+      "¡Apuntaré y dispararé a toda potencia!"
+    ],
+    "90550571": [
+      "This will hurt!",
+      "¡Esto va a doler!"
+    ],
+    "90550591": [
+      "My ultimate technique!",
+      "¡Mi técnica definitiva!"
+    ],
+    "90550592": [
+      "This is goodbye.",
+      "Aquí nos despedimos."
+    ],
+    "90550593": [
+      "Here I go...",
+      "Allá voy..."
+    ],
+    "90550594": [
+      "I'll make you fall apart!",
+      "¡Te haré pedazos!"
+    ],
+    "90550595": [
+      "There, there, there!",
+      "¡Ahí, ahí y ahí!"
+    ],
+    "90550596": [
+      "I'll end this elegantly.",
+      "Acabaré con esto con elegancia."
+    ],
+    "90550851": [
+      "強さはともかく休暇も欲しい……",
+      "Dejando de lado la fuerza, también quiero vacaciones..."
+    ],
+    "90550852": [
+      "感謝申し上げる",
+      "Te doy las gracias."
+    ],
+    "90550853": [
+      "仕事は今より増やしませんよ？",
+      "No vas a darme más trabajo del que ya tengo, ¿verdad?"
+    ],
+    "90550861": [
+      "I have no interest in the assessment.",
+      "No me interesa la evaluación."
+    ],
+    "90550862": [
+      "Is it alright for me to go home now?",
+      "¿Ya puedo irme a casa?"
+    ],
+    "90550863": [
+      "It was just a little more...",
+      "Solo faltaba un poco más..."
+    ],
+    "90550871": [
+      "Hehe! Well, that about does it.",
+      "¡Je, je! Bueno, con eso basta."
+    ],
+    "90550872": [
+      "Heck yeah...",
+      "Sí, señor..."
+    ],
+    "90550873": [
+      "This victory was for Vichya Dominion!",
+      "¡Esta victoria fue para el Vichya Dominion!"
+    ],
+    "90730401": [
+      "This battle is quite simple.",
+      "Este combate es bastante sencillo."
+    ],
+    "90730402": [
+      "I will show you my strength.",
+      "Te mostraré mi fuerza."
+    ],
+    "90730403": [
+      "Is it time for cleaning?",
+      "¿Es hora de hacer la limpieza?"
+    ],
+    "90730404": [
+      "Very well.",
+      "Muy bien."
+    ],
+    "90730405": [
+      "I will not waste time!",
+      "¡No perderé tiempo!"
+    ],
+    "90730406": [
+      "As you wish.",
+      "Como desees."
+    ],
+    "90730531": [
+      "For the glory of the Royal Navy!",
+      "¡Por la gloria de la Royal Navy!"
+    ],
+    "90730561": [
+      "You will not hurt the ones I protect!\n(I will not give you the Master's maid!)",
+      "¡No dañarás a quienes protejo!\n(¡No te entregaré a la doncella del amo!)"
+    ],
+    "90730591": [
+      "This is goodbye!",
+      "¡Aquí nos despedimos!"
+    ],
+    "90730592": [
+      "I've seen though it!",
+      "¡No me engañas!"
+    ],
+    "90730593": [
+      "I'm very serious.",
+      "Voy muy en serio."
+    ],
+    "90730594": [
+      "Seiyaah!!",
+      "¡Seiyaaa!"
+    ],
+    "90730595": [
+      "I shall hit you!",
+      "¡Te alcanzaré!"
+    ],
+    "90730596": [
+      "Goodbye!!",
+      "¡Adiós!"
+    ],
+    "90730851": [
+      "この卑しきメイドには勿体ない栄誉です……",
+      "Es demasiado honor para una doncella tan humilde..."
+    ],
+    "90730852": [
+      "まだまだ強くなれそうですね！",
+      "¡Parece que aún puedo hacerme más fuerte!"
+    ],
+    "90730853": [
+      "シリアス……強くなります！",
+      "Sirius... ¡se hará más fuerte!"
+    ],
+    "90730861": [
+      "I am not a Royal Maid who would be\nsatisfied with a passing grade.",
+      "Soy una doncella de la Royal Navy.\nNo me conformaré con apenas aprobar."
+    ],
+    "90730862": [
+      "It seems I underestimated things.",
+      "Parece que subestimé la situación."
+    ],
+    "90730863": [
+      "I will recover this next time.",
+      "Lo compensaré la próxima vez."
+    ],
+    "90730871": [
+      "An honorable result for\nmy honorable Master!",
+      "¡Un resultado digno\nde mi honorable amo!"
+    ],
+    "90730872": [
+      "The battle has ended. A perfect result!",
+      "La batalla ha terminado. ¡Un resultado perfecto!"
+    ],
+    "90730873": [
+      "This is thanks to everyone!",
+      "¡Esto es gracias a todas!"
+    ],
+    "90810531": [
+      "There!",
+      "¡Ahí!"
+    ],
+    "90820531": [
+      "Weaklings won't be able to withstand this attack.",
+      "Los débiles no aguantarán este ataque."
+    ],
+    "90840861": [
+      "Good work!",
+      "¡Buen trabajo!"
+    ],
+    "90840862": [
+      "That was pretty alright, don't you think?",
+      "Estuvo bastante bien, ¿no crees?"
+    ],
+    "90840863": [
+      "It's over, so I'll be going now.",
+      "Ya terminó, así que me voy."
+    ],
+    "90840871": [
+      "That was pretty great!",
+      "¡Estuvo genial!"
+    ],
+    "90840872": [
+      "As expected of me!",
+      "¡No se podía esperar menos de mí!"
+    ],
+    "90840873": [
+      "No one can compare to me.",
+      "Nadie se compara conmigo."
+    ],
+    "90840881": [
+      "Awww...",
+      "Ay..."
+    ]
+  }
+}
